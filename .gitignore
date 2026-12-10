@@ -1,0 +1,20 @@
+# kicad junk
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+_autosave-*
+fp-info-cache
+*.lck
+~*.lck
+
+# autorouter files
+*.dsn
+*.ses
+
+# os + editor stuff
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
