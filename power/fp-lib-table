@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "anion_power")(type "KiCad")(uri "${KIPRJMOD}/../lib/footprints/anion_power.pretty")(options "")(descr ""))
+  (lib (name "anion_connector")(type "KiCad")(uri "${KIPRJMOD}/../lib/footprints/anion_connector.pretty")(options "")(descr ""))
+)
