@@ -9448,16 +9448,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "@FIX: go to VSYS"
-		(exclude_from_sim no)
-		(at 221.742 51.308 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "329c5206-2545-459e-b1dd-7025ff2cb807")
-	)
 	(text "hystersis"
 		(exclude_from_sim no)
 		(at 221.996 311.912 0)
@@ -9477,16 +9467,6 @@
 			)
 		)
 		(uuid "3e3cdb74-ad40-4285-8170-b59ee4fa9930")
-	)
-	(text "@FIX: go to LTC"
-		(exclude_from_sim no)
-		(at 293.878 202.692 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "40561e1f-cb5e-4790-835f-02216ffaf153")
 	)
 	(text "ILIM = 2.9A"
 		(exclude_from_sim no)
@@ -14751,6 +14731,16 @@
 		)
 		(uuid "053ae340-2bd0-4262-9194-36903c73263d")
 	)
+	(label "BAT_GAUGE"
+		(at 215.9 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "059093d7-7782-4aaf-8a45-bd2f230ed48a")
+	)
 	(label "VC4"
 		(at 148.59 85.09 0)
 		(effects
@@ -14951,16 +14941,6 @@
 		)
 		(uuid "223603f6-083b-41b4-8017-a0ca82d9805b")
 	)
-	(label "VSYS"
-		(at 279.4 205.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "24b6e62f-e6b9-4f90-bf99-3253912a0962")
-	)
 	(label "IBAT"
 		(at 279.4 290.83 180)
 		(effects
@@ -15040,16 +15020,6 @@
 			(justify left bottom)
 		)
 		(uuid "3090b076-8cff-443b-955c-383543366d2a")
-	)
-	(label "VSYS"
-		(at 302.26 226.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3222e25b-8396-41a5-8ff8-d827a1e79944")
 	)
 	(label "D+"
 		(at 80.01 54.61 180)
@@ -15241,7 +15211,7 @@
 		)
 		(uuid "54356348-d971-49df-9ec1-6660154aceb0")
 	)
-	(label "PACK+"
+	(label "BAT_GAUGE"
 		(at 341.63 226.06 180)
 		(effects
 			(font
@@ -16020,16 +15990,6 @@
 			(justify right bottom)
 		)
 		(uuid "f2663094-0258-47f9-a3d9-db7e9feec9a6")
-	)
-	(label "VSYS"
-		(at 281.94 264.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f42b853f-1401-498d-96fd-b995289934bb")
 	)
 	(label "CBI"
 		(at 193.04 90.17 180)
@@ -19265,83 +19225,6 @@
 			(project "power"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
 					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 215.9 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "232177d9-b52b-4842-b752-3689c5995e1b")
-		(property "Reference" "#PWR08"
-			(at 215.9 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 212.09 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 215.9 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db9c4a15-1e4f-46f0-94fa-27705fba9b48")
-		)
-		(instances
-			(project "power"
-				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
-					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -28729,6 +28612,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VDD")
+		(at 281.94 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cac6525-53bc-4af9-9677-f6eef9b9349e")
+		(property "Reference" "#PWR076"
+			(at -11.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at -12.954 140.462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d7d64e1-76ba-4494-bd27-e7cc6c63b500")
+		)
+		(instances
+			(project "power"
+				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 208.28 232.41 180)
 		(unit 1)
@@ -30528,6 +30489,84 @@
 			(project "power"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 302.26 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5a67bad-0e5b-4e6c-ab3e-4904a3b78f9a")
+		(property "Reference" "#PWR077"
+			(at -11.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at -12.954 140.462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14cecfc0-0cac-4204-a59d-bc49495949e7")
+		)
+		(instances
+			(project "power"
+				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -33819,6 +33858,84 @@
 			(project "power"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 279.4 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c995aed9-2e94-4ce0-bab6-02bfa600b3cd")
+		(property "Reference" "#PWR078"
+			(at -11.43 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at -12.954 140.462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at -11.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3dc78de5-59c3-489a-9162-d674811af692")
+		)
+		(instances
+			(project "power"
+				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
