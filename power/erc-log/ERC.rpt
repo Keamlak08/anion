@@ -1,0 +1,385 @@
+ERC report (2026-12-10T18:55:16, Encoding UTF8)
+Report includes: Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-52.07 mm, 57.15 mm): Symbol D4 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-52.07 mm, 63.50 mm): Symbol D5 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-52.07 mm, 69.85 mm): Symbol D6 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-52.07 mm, 76.20 mm): Symbol D7 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-52.07 mm, 82.55 mm): Symbol D8 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-43.18 mm, 57.15 mm): Symbol R59 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-43.18 mm, 63.50 mm): Symbol R60 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-43.18 mm, 69.85 mm): Symbol R61 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-43.18 mm, 76.20 mm): Symbol R62 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-43.18 mm, 82.55 mm): Symbol R63 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-27.94 mm, 26.67 mm): Symbol R58 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-17.78 mm, 36.83 mm): Symbol R64 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-12.70 mm, 39.37 mm): Symbol R65 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-7.62 mm, 163.83 mm): Symbol R13 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-5.08 mm, 168.91 mm): Symbol R57 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(-2.54 mm, 163.83 mm): Symbol R14 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(3.81 mm, 148.59 mm): Symbol R71 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(3.81 mm, 153.67 mm): Symbol R72 [R_Small]
+[footprint_link_issues]: Footprint 'ESP32-S3-MINI-1' not found in library 'RF_Module'
+    ; warning
+    @(5.08 mm, 54.61 mm): Symbol U5 [ESP32-S3-MINI-1]
+[lib_symbol_mismatch]: Symbol 'ESP32-S3-MINI-1' doesn't match copy in library 'RF_Module'
+    ; warning
+    @(5.08 mm, 54.61 mm): Symbol U5 [ESP32-S3-MINI-1]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(22.86 mm, 90.17 mm): Label 'USB_VBUS'
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(24.13 mm, 125.73 mm): Symbol R50 [R_Small]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(31.75 mm, 29.21 mm): Label 'TXD0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(31.75 mm, 31.75 mm): Label 'RXD0'
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(34.29 mm, 125.73 mm): Symbol R51 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(45.72 mm, 151.13 mm): Symbol R12 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(54.61 mm, 76.20 mm): Symbol R1 [R_Small]
+[lib_symbol_mismatch]: Symbol 'USB_C_Receptacle_USB2.0_16P' doesn't match copy in library 'Connector'
+    ; warning
+    @(58.42 mm, 52.07 mm): Symbol J1 [USB_C_Receptacle_USB2.0_16P]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(78.74 mm, 143.51 mm): Symbol R11 [R_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(78.74 mm, 148.59 mm): Symbol D14 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(80.01 mm, 36.83 mm): Symbol R2 [R_Small]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(98.812 mm, 168.91 mm): Horizontal Wire, length 0.248 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(92.71 mm, 168.91 mm): Horizontal Wire, length 6.102 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(98.812 mm, 168.91 mm): Symbol #PWR05 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(104.14 mm, 36.83 mm): Symbol U1 Pin 1 [VIN, Unspecified, Line]
+    @(86.36 mm, 36.83 mm): Symbol C1 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(104.14 mm, 39.37 mm): Symbol U1 Pin 2 [D+, Unspecified, Line]
+    @(73.66 mm, 54.61 mm): Symbol J1 Pin A6 [D+, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(104.14 mm, 41.91 mm): Symbol U1 Pin 3 [D-, Unspecified, Line]
+    @(73.66 mm, 49.53 mm): Symbol J1 Pin A7 [D-, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(104.14 mm, 44.45 mm): Symbol U1 Pin 4 [CC1, Unspecified, Line]
+    @(73.66 mm, 41.91 mm): Symbol J1 Pin A5 [CC1, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(104.14 mm, 46.99 mm): Symbol U1 Pin 5 [CC2, Unspecified, Line]
+    @(73.66 mm, 44.45 mm): Symbol J1 Pin B5 [CC2, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(116.84 mm, 54.61 mm): Symbol U1 Pin 11 [GND, Unspecified, Line]
+    @(116.84 mm, 54.61 mm): Symbol #PWR03 Pin 1 [Power input, Line]
+[lib_symbol_mismatch]: Symbol 'Battery_Cell' doesn't match copy in library 'Device'
+    ; warning
+    @(123.19 mm, 168.91 mm): Symbol BT1 [Battery_Cell]
+[lib_symbol_mismatch]: Symbol 'Battery_Cell' doesn't match copy in library 'Device'
+    ; warning
+    @(123.19 mm, 176.53 mm): Symbol BT2 [Battery_Cell]
+[lib_symbol_mismatch]: Symbol 'Battery_Cell' doesn't match copy in library 'Device'
+    ; warning
+    @(123.19 mm, 184.15 mm): Symbol BT3 [Battery_Cell]
+[lib_symbol_mismatch]: Symbol 'Battery_Cell' doesn't match copy in library 'Device'
+    ; warning
+    @(123.19 mm, 191.77 mm): Symbol BT4 [Battery_Cell]
+[multiple_net_names]: Both GNDPWR and C0 are attached to the same items; GNDPWR will be used in the netlist
+    ; warning
+    @(121.92 mm, 133.35 mm): Symbol #PWR021 Pin 1 [Power input, Line]
+    @(123.19 mm, 194.31 mm): Label 'C0'
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(128.27 mm, 116.84 mm): Symbol R21 [R_Small]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 36.83 mm): Symbol U1 Pin 10 [GATE, Unspecified, Line]
+    @(129.54 mm, 36.83 mm): Symbol R3 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 39.37 mm): Symbol U1 Pin 9 [ISET, Unspecified, Line]
+    @(139.70 mm, 39.37 mm): Symbol R5 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 41.91 mm): Symbol U1 Pin 8 [VSET, Unspecified, Line]
+    @(135.89 mm, 41.91 mm): Symbol R6 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Input are connected
+    ; warning
+    @(129.54 mm, 44.45 mm): Symbol U1 Pin 7 [SCL, Unspecified, Line]
+    @(259.08 mm, 45.72 mm): Symbol U2 Pin 4 [SCL, Input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(129.54 mm, 46.99 mm): Symbol U1 Pin 6 [SDA, Unspecified, Line]
+    @(34.29 mm, 128.27 mm): Symbol R51 Pin 1 [Passive, Line]
+[lib_symbol_mismatch]: Symbol 'R_Shunt' doesn't match copy in library 'Device'
+    ; warning
+    @(130.81 mm, 133.35 mm): Symbol R20 [R_Shunt]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(132.08 mm, 30.48 mm): Symbol R4 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(132.08 mm, 36.83 mm): Symbol R3 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(133.35 mm, 116.84 mm): Symbol R22 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(133.35 mm, 163.83 mm): Symbol R10 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(133.35 mm, 171.45 mm): Symbol R15 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(133.35 mm, 179.07 mm): Symbol R16 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(133.35 mm, 186.69 mm): Symbol R17 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(133.35 mm, 194.31 mm): Symbol R18 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(138.43 mm, 41.91 mm): Symbol R6 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(138.43 mm, 44.45 mm): Symbol R7 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(142.24 mm, 39.37 mm): Symbol R5 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(144.78 mm, 111.76 mm): Symbol R29 [R_Small]
+[multiple_net_names]: Both VC4 and VC5 are attached to the same items; VC4 will be used in the netlist
+    ; warning
+    @(213.36 mm, 165.10 mm): Label 'VC4'
+    @(148.59 mm, 87.63 mm): Label 'VC5'
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(148.59 mm, 129.54 mm): Symbol R25 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(153.67 mm, 111.76 mm): Symbol R30 [R_Small]
+[lib_symbol_mismatch]: Symbol 'CSD18534Q5A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(153.67 mm, 130.81 mm): Symbol Q2 [CSD18534Q5A]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(156.21 mm, 303.53 mm): Symbol R48 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(166.37 mm, 303.53 mm): Symbol R49 [R_Small]
+[lib_symbol_mismatch]: Symbol 'CSD18534Q5A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(171.45 mm, 130.81 mm): Symbol Q3 [CSD18534Q5A]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(176.53 mm, 303.53 mm): Symbol R54 [R_Small]
+[multiple_net_names]: Both C4 and PACK+ are attached to the same items; C4 will be used in the netlist
+    ; warning
+    @(184.15 mm, 165.10 mm): Label 'C4'
+    @(180.34 mm, 48.26 mm): Label 'PACK+'
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(180.34 mm, 229.87 mm): Symbol R33 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(181.61 mm, 129.54 mm): Symbol R26 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(189.23 mm, 50.80 mm): Symbol R19 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(193.04 mm, 76.20 mm): Symbol R23 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(193.04 mm, 165.10 mm): Symbol R66 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(193.04 mm, 171.45 mm): Symbol R67 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(193.04 mm, 177.80 mm): Symbol R68 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(193.04 mm, 184.15 mm): Symbol R69 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(194.31 mm, 280.67 mm): Symbol R42 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(194.31 mm, 285.75 mm): Symbol R43 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(196.85 mm, 100.33 mm): Symbol R31 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(196.85 mm, 129.54 mm): Symbol R28 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(198.12 mm, 90.17 mm): Symbol R32 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(198.12 mm, 232.41 mm): Symbol R35 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(199.39 mm, 78.74 mm): Symbol R24 [R_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(201.93 mm, 165.10 mm): Symbol D9 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(201.93 mm, 171.45 mm): Symbol D10 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(201.93 mm, 177.80 mm): Symbol D11 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(201.93 mm, 184.15 mm): Symbol D12 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(201.93 mm, 274.32 mm): Symbol R44 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Shunt' doesn't match copy in library 'Device'
+    ; warning
+    @(203.20 mm, 226.06 mm): Symbol R34 [R_Shunt]
+[lib_symbol_mismatch]: Symbol 'Thermistor_NTC' doesn't match copy in library 'Device'
+    ; warning
+    @(205.74 mm, 102.87 mm): Symbol TH1 [Thermistor_NTC]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(207.01 mm, 297.18 mm): Symbol R47 [R_Small]
+[multiple_net_names]: Both GND and PACK- are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(58.42 mm, 81.28 mm): Symbol #PWR01 Pin 1 [Power input, Line]
+    @(208.28 mm, 133.35 mm): Label 'PACK-'
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(208.28 mm, 232.41 mm): Symbol R36 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(210.82 mm, 78.74 mm): Symbol R27 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(214.63 mm, 303.53 mm): Symbol R45 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(214.63 mm, 308.61 mm): Symbol R46 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Shunt' doesn't match copy in library 'Device'
+    ; warning
+    @(227.33 mm, 40.64 mm): Symbol R9 [R_Shunt]
+[lib_symbol_mismatch]: Symbol 'CSD18534Q5A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(237.49 mm, 228.60 mm): Symbol Q4 [CSD18534Q5A]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(245.11 mm, 52.07 mm): Symbol U2 Hidden pin 9 [EPAD, Unspecified, Line]
+    @(245.11 mm, 52.07 mm): Symbol #PWR012 Pin 1 [Power input, Line]
+[lib_symbol_mismatch]: Symbol 'CSD18534Q5A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(247.65 mm, 231.14 mm): Symbol Q5 [CSD18534Q5A]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(250.19 mm, 72.39 mm): Symbol R70 [R_Small]
+[lib_symbol_mismatch]: Symbol 'LED_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(250.19 mm, 81.28 mm): Symbol D13 [LED_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(259.08 mm, 33.02 mm): Symbol R8 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(276.86 mm, 311.15 mm): Symbol R53 [R_Small]
+[lib_symbol_mismatch]: Symbol 'CSD18534Q5A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(278.13 mm, 231.14 mm): Symbol Q6 [CSD18534Q5A]
+[lib_symbol_mismatch]: Symbol 'CSD18534Q5A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(290.83 mm, 228.60 mm): Symbol Q7 [CSD18534Q5A]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(295.91 mm, 290.83 mm): Symbol R55 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(295.91 mm, 295.91 mm): Symbol R56 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(295.91 mm, 311.15 mm): Symbol R52 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(317.50 mm, 284.48 mm): Symbol R40 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(317.50 mm, 292.10 mm): Symbol R41 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(322.58 mm, 243.84 mm): Symbol R38 [R_Small]
+[lib_symbol_mismatch]: Symbol 'R_Shunt' doesn't match copy in library 'Device'
+    ; warning
+    @(327.66 mm, 226.06 mm): Symbol R37 [R_Shunt]
+[lib_symbol_mismatch]: Symbol 'R_Small' doesn't match copy in library 'Device'
+    ; warning
+    @(332.74 mm, 243.84 mm): Symbol R39 [R_Small]
+
+ ** ERC messages: 119  Errors 0  Warnings 119
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

@@ -9468,7 +9468,7 @@
 		)
 		(uuid "3bd4d605-bde5-4ee0-9d64-0f8251064e92")
 	)
-	(text "5A max"
+	(text "10A max"
 		(exclude_from_sim no)
 		(at 206.248 43.434 0)
 		(effects
@@ -24676,7 +24676,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10mΩ SHUNT FMF25FPJR010-LH"
+		(property "Value" "5mΩ SHUNT FMF25FPJR005-LH"
 			(at 224.536 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24720,7 +24720,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105366"
+		(property "LCSC" "C371096"
 			(at 220.98 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -34430,7 +34430,7 @@
 				)
 			)
 		)
-		(property "Value" "15mΩ SHUNT RLP25FEER015"
+		(property "Value" "4mΩ SHUNT RLP25FEER004"
 			(at 130.81 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34473,7 +34473,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C393085"
+		(property "LCSC" "C393086"
 			(at 130.81 137.16 0)
 			(hide yes)
 			(show_name no)
