@@ -999,6 +999,261 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic_MountingPin:Conn_01x04_MountingPin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_MountingPin"
+				(at 1.27 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_MountingPin_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -7.112) (xy 1.016 -7.112)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -6.731 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic_MountingPin:Conn_01x06_MountingPin"
 			(pin_names
 				(offset 1.016)
@@ -10368,6 +10623,10 @@
 		(uuid "e14f5e48-87a1-4709-8748-5b138b51126a")
 	)
 	(no_connect
+		(at 11.43 118.11)
+		(uuid "e9d184c1-9a17-4050-a5be-51a98594ccc9")
+	)
+	(no_connect
 		(at 20.32 77.47)
 		(uuid "ebf59d87-f8b9-46f9-8962-478fb7a9f769")
 	)
@@ -11813,6 +12072,16 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 125.73) (xy 21.59 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51ca3bde-b7da-4776-876d-992a71a60747")
+	)
+	(wire
+		(pts
 			(xy 73.66 36.83) (xy 74.93 36.83)
 		)
 		(stroke
@@ -12170,6 +12439,16 @@
 			(type default)
 		)
 		(uuid "627620dd-c3f6-411c-a1bf-8bc2bc885c4e")
+	)
+	(wire
+		(pts
+			(xy 21.59 125.73) (xy 21.59 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6360bc87-c197-4a14-b385-c92887fd7078")
 	)
 	(wire
 		(pts
@@ -13163,6 +13442,16 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 123.19) (xy 19.05 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9fda7b2-0456-4162-9da0-6c97750c9497")
+	)
+	(wire
+		(pts
 			(xy 144.78 311.15) (xy 176.53 311.15)
 		)
 		(stroke
@@ -13350,6 +13639,16 @@
 			(type default)
 		)
 		(uuid "b81a84f4-6763-4b86-9993-d914f2056390")
+	)
+	(wire
+		(pts
+			(xy 19.05 123.19) (xy 19.05 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8c8e480-e786-4040-aec9-93e08862a722")
 	)
 	(wire
 		(pts
@@ -14791,6 +15090,16 @@
 		)
 		(uuid "0c5145e4-6c61-4570-960f-801e3757df0c")
 	)
+	(label "CHRG_OK"
+		(at 19.05 113.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e553900-b645-4a9a-b0b8-fd14e921df1a")
+	)
 	(label "IO0"
 		(at -38.1 104.14 0)
 		(effects
@@ -15990,6 +16299,16 @@
 			(justify right bottom)
 		)
 		(uuid "f2663094-0258-47f9-a3d9-db7e9feec9a6")
+	)
+	(label "PROCHOT_N"
+		(at 21.59 113.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4a5a81f-b702-445e-94c1-c44461053eee")
 	)
 	(label "CBI"
 		(at 193.04 90.17 180)
@@ -30415,8 +30734,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 11.43 130.81 180)
+		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
+		(at 11.43 128.27 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30446,7 +30765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
 			(at 11.43 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -30468,7 +30787,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "i2c + charger status out to the carrier EC"
 			(at 11.43 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -30484,6 +30803,15 @@
 		)
 		(pin "2"
 			(uuid "6f938b5a-4145-4190-8cd7-75e38d0a9c79")
+		)
+		(pin "3"
+			(uuid "2e72d2e9-7e76-4826-8aa6-6e1e8bdfb4ea")
+		)
+		(pin "4"
+			(uuid "f71cbe43-ad6d-48ad-a114-87f84e5a5ea6")
+		)
+		(pin "MP"
+			(uuid "23666eb1-7f7c-4acd-a39b-f8873bd1a029")
 		)
 		(instances
 			(project "power"
