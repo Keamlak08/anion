@@ -802,13 +802,17 @@
         "uuid": "f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
       }
     ],
-    "used_designators": "#PWR10",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "f6ef1cf7-e202-4cf7-a9a2-de51d726791c",
       "carrier"
+    ],
+    [
+      "5cf85ae2-733e-5580-abc3-9f7c82e6b4ac",
+      "EC / system"
     ]
   ],
   "text_variables": {},
