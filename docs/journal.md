@@ -1,6 +1,6 @@
 # anion journal
 
-#### dec 9, 2026
+### dec 9, 2026
 
 **time spent:** 5.5h
 
@@ -40,7 +40,7 @@ i also picked an RP2350 to handle the keyboard, touchpad and webcam mics, and fr
 
 **restarting the repo.** i had a generated kicad carrier project with 14 sheets already laid out. it looked done, but i didn't understand half of it and couldn't have fixed it if something was wrong. so at the end of the night i deleted the old repo. from here i'm rebuilding one step at a time, and every file that goes in is something i actually went through.
 
-#### dec 10, 2026
+### dec 10, 2026
 
 **time spent:** 6h
 
@@ -85,7 +85,7 @@ that's every power board change i planned.
 
 next: update symbols from library to clear the warnings, check every net against the last commit so nothing broke, then move on to the carrier.
 
-#### dec 11, 2026
+### dec 11, 2026
 
 **time spent:** 6h
 
