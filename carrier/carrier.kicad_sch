@@ -13227,6 +13227,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 238.76) (xy 203.2 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "168192b4-b6b0-57e1-b7f9-5f2d92231b85")
+	)
+	(wire
+		(pts
 			(xy 459.74 289.56) (xy 459.74 287.02)
 		)
 		(stroke
@@ -15834,6 +15844,16 @@
 			(type default)
 		)
 		(uuid "b5c5c598-1a5c-5e9f-9bd7-9129da5bfa75")
+	)
+	(wire
+		(pts
+			(xy 157.48 241.3) (xy 203.2 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b658760f-d051-5d93-9738-69a2969635bf")
 	)
 	(wire
 		(pts
@@ -39811,6 +39831,584 @@
 		(pin "CB_RESET#" input
 			(at 81.28 259.08 0)
 			(uuid "f3d26a01-0405-5f29-97eb-9615d2097af9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 236.22)
+		(size 30.48 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "99121156-212c-514c-8f7b-3ec0155e4ab3")
+		(property "Sheetname" "PCIE-EKEY"
+			(at 203.2 235.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wifi.kicad_sch"
+			(at 203.2 264.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "WLAN_REFCLK_P" input
+			(at 203.2 238.76 180)
+			(uuid "a06027c2-e767-5e54-bb7b-cfcde6d6da57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WLAN_REFCLK_N" input
+			(at 203.2 241.3 180)
+			(uuid "689a48d4-c8ad-5363-98b9-ff60d9494d83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CB_RESET#" input
+			(at 233.68 238.76 0)
+			(uuid "3466b84b-d30e-5e29-af3d-7a6218d38b30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WAKE0#" output
+			(at 233.68 241.3 0)
+			(uuid "c60320cd-9c91-510c-9f96-64fe03284177")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX4_P" input
+			(at 233.68 243.84 0)
+			(uuid "f31bef14-6fc1-5c99-9698-a10ebe2ede5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX4_N" input
+			(at 233.68 246.38 0)
+			(uuid "f6faad38-8d2a-597c-912a-88f3b60f73e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX4_P" output
+			(at 233.68 248.92 0)
+			(uuid "6c828b48-8e12-596a-a93f-42f5c0308a05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX4_N" output
+			(at 233.68 251.46 0)
+			(uuid "55930328-cd9e-56d9-bde0-02689a0308ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WLAN_USB_P" bidirectional
+			(at 233.68 254 0)
+			(uuid "593adc25-9735-544b-b3f5-e8f335eb1f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WLAN_USB_N" bidirectional
+			(at 233.68 256.54 0)
+			(uuid "a94f7170-5435-5b65-93c2-60842bc118cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WLAN_DISABLE#" input
+			(at 233.68 259.08 0)
+			(uuid "4a603d8f-816b-57b7-94a5-72c65b914af7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BT_DISABLE#" input
+			(at 233.68 261.62 0)
+			(uuid "775ae07a-d172-577e-b831-d1b3e6a52b38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(sheet
+		(at 127 236.22)
+		(size 30.48 93.98)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cc00ca7d-3617-5685-ad85-1a002fcdcf37")
+		(property "Sheetname" "PCIE-MKEY"
+			(at 127 235.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage.kicad_sch"
+			(at 127 330.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CB_RESET#" input
+			(at 127 238.76 180)
+			(uuid "acf1bcef-f0be-5f1a-89b2-2b8628ba5129")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WAKE0#" output
+			(at 127 241.3 180)
+			(uuid "455c59fa-cfa7-5231-8b27-e1281e5a07f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX0_P" input
+			(at 127 243.84 180)
+			(uuid "8fa4c431-9ea0-5873-b0ac-eae18fb1ed14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX0_N" input
+			(at 127 246.38 180)
+			(uuid "fc0391fd-077b-585d-8cb2-a2a696e229e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX0_P" output
+			(at 127 248.92 180)
+			(uuid "ea6e856f-d67f-5269-b7ad-b36efea114f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX0_N" output
+			(at 127 251.46 180)
+			(uuid "ff1b9a7e-99b6-56ae-b3ea-f85384eceb8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX1_P" input
+			(at 127 254 180)
+			(uuid "127e7699-d1de-5f2c-bc5e-6b0373690fcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX1_N" input
+			(at 127 256.54 180)
+			(uuid "70f90be4-b954-5bcc-83e7-89db5ecd5758")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX1_P" output
+			(at 127 259.08 180)
+			(uuid "7d9449e8-70cb-5c09-a2e3-05f43d07a350")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX1_N" output
+			(at 127 261.62 180)
+			(uuid "2f105521-18d2-5052-b664-8637ead4f6b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX2_P" input
+			(at 127 264.16 180)
+			(uuid "518858c8-2ac4-53eb-a1d3-40a699e1885f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX2_N" input
+			(at 127 266.7 180)
+			(uuid "90625f5d-92f4-59d0-ba08-a92096c7bfa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX2_P" output
+			(at 127 269.24 180)
+			(uuid "6974dcf7-4e99-566b-a781-de2142ec9663")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX2_N" output
+			(at 127 271.78 180)
+			(uuid "af182dae-a1da-541e-9fc4-5ec9242b9ded")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX3_P" input
+			(at 127 274.32 180)
+			(uuid "43c58f24-93d7-5eba-a89b-7710e55ca360")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX3_N" input
+			(at 127 276.86 180)
+			(uuid "66c227f1-f949-5a9f-9f02-c5214c5a0ce4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX3_P" output
+			(at 127 279.4 180)
+			(uuid "2017a87f-9c81-57dc-91b7-b2e4f9a81126")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX3_N" output
+			(at 127 281.94 180)
+			(uuid "286f6009-c182-5460-81d9-e2a2235b7997")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX0_P" input
+			(at 127 284.48 180)
+			(uuid "3cd43b6c-7cd8-5ba1-a47f-194f561db905")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX0_N" input
+			(at 127 287.02 180)
+			(uuid "f258e0d8-ceea-5b9c-acf2-16ca4e7272e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX0_P" output
+			(at 127 289.56 180)
+			(uuid "832fe991-f96f-5546-aeef-53d00c473bdc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX0_N" output
+			(at 127 292.1 180)
+			(uuid "5f5d200f-4500-5dfd-91c3-32aafb742ab5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX1_P" input
+			(at 127 294.64 180)
+			(uuid "def66b9c-2b01-5eca-bc98-2a28e48d77c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX1_N" input
+			(at 127 297.18 180)
+			(uuid "4eb7d0f6-e24d-5d19-b8ea-626cfa63a2ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX1_P" output
+			(at 127 299.72 180)
+			(uuid "8b3f5ede-c8df-54e9-94cc-28a4f3f707cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX1_N" output
+			(at 127 302.26 180)
+			(uuid "bbf9445e-0a79-59dd-87b5-99ff16ea73fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX2_P" input
+			(at 127 304.8 180)
+			(uuid "60585098-6aad-56e6-b319-429008ae9a56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX2_N" input
+			(at 127 307.34 180)
+			(uuid "40cdfe23-aaf5-5e6f-a55f-39199ad5cef9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX2_P" output
+			(at 127 309.88 180)
+			(uuid "bca2c769-cb1a-504e-b191-dbd3b9ae858c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX2_N" output
+			(at 127 312.42 180)
+			(uuid "f5c65d60-4c87-5c36-a52a-3a316eb9e5f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX3_P" input
+			(at 127 314.96 180)
+			(uuid "4fda410e-1276-5d1f-9fcb-0e94b383a2c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_TX3_N" input
+			(at 127 317.5 180)
+			(uuid "86f8fadd-ec6d-5b0f-9d42-98a996975199")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX3_P" output
+			(at 127 320.04 180)
+			(uuid "fe1e4e50-f89d-526a-a38c-027f3218012a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PEG_RX3_N" output
+			(at 127 322.58 180)
+			(uuid "1fd4e9fe-3b56-56f5-a612-adb36b061974")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_CLK_REF_P" input
+			(at 127 325.12 180)
+			(uuid "67c8c06c-9375-516c-9c9c-cf7504d668ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_CLK_REF_N" input
+			(at 127 327.66 180)
+			(uuid "e7919f34-55f5-5ee4-b2b7-efe7a62beebf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WLAN_REFCLK_P" output
+			(at 157.48 238.76 0)
+			(uuid "45bdae82-a1d2-5212-9189-e4136cddc6a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WLAN_REFCLK_N" output
+			(at 157.48 241.3 0)
+			(uuid "0a957e6e-6fee-59dd-8177-6ce110de691a")
 			(effects
 				(font
 					(size 1.27 1.27)

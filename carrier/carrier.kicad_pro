@@ -813,6 +813,14 @@
     [
       "5cf85ae2-733e-5580-abc3-9f7c82e6b4ac",
       "EC / system"
+    ],
+    [
+      "cc00ca7d-3617-5685-ad85-1a002fcdcf37",
+      "PCIE-MKEY"
+    ],
+    [
+      "99121156-212c-514c-8f7b-3ec0155e4ab3",
+      "PCIE-EKEY"
     ]
   ],
   "text_variables": {},
