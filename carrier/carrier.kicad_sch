@@ -9616,7 +9616,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 1.27 0)
+				(at 0 21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -9626,7 +9626,7 @@
 				)
 			)
 			(property "Value" "LM61460"
-				(at 0 -1.27 0)
+				(at 0 19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -10290,7 +10290,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 22.86 0)
+				(at 0 24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -10300,7 +10300,7 @@
 				)
 			)
 			(property "Value" "TPS552892"
-				(at 0 -25.4 0)
+				(at 0 21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -10744,7 +10744,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 1.27 0)
+				(at 0 13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -10754,7 +10754,7 @@
 				)
 			)
 			(property "Value" "TPS56A37"
-				(at 0 -1.27 0)
+				(at 0 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -15977,6 +15977,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 256.54) (xy 254 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf6002b3-113e-5e67-9b90-48b63fa63e0a")
+	)
+	(wire
+		(pts
 			(xy 547.37 139.7) (xy 552.45 139.7)
 		)
 		(stroke
@@ -16034,6 +16044,16 @@
 			(type default)
 		)
 		(uuid "c2fd66e1-2c20-5cb2-8315-0d54623f1f00")
+	)
+	(wire
+		(pts
+			(xy 233.68 254) (xy 254 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c390ff16-92d2-55a1-b85d-4a20bf645f8f")
 	)
 	(wire
 		(pts
@@ -17792,6 +17812,16 @@
 		)
 		(uuid "2130f379-dfee-55b9-b7ca-42d42d9b3a24")
 	)
+	(label "EC_USB_P"
+		(at 254 259.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26968694-aa24-5612-9ae6-20592f75086e")
+	)
 	(label "PG_12V"
 		(at 466.09 224.79 180)
 		(effects
@@ -17801,6 +17831,16 @@
 			(justify right bottom)
 		)
 		(uuid "27252a77-dde2-568b-a366-7957d4265d4e")
+	)
+	(label "EC_USB_N"
+		(at 81.28 231.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3024b17c-f1e6-53dc-a113-940d4667fe4d")
 	)
 	(label "EN_SSD1"
 		(at 45.72 241.3 180)
@@ -17881,6 +17921,16 @@
 			(justify right bottom)
 		)
 		(uuid "7a72b466-52d1-52e7-a31e-c5ea7d95ff4c")
+	)
+	(label "EC_USB_N"
+		(at 254 261.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d853409-d78c-5569-8263-8f5605e23b85")
 	)
 	(label "EN_12V"
 		(at 466.09 194.31 180)
@@ -17971,6 +18021,16 @@
 			(justify right bottom)
 		)
 		(uuid "e6debf9b-d481-5aca-9f78-c4d4f5a55fef")
+	)
+	(label "EC_USB_P"
+		(at 81.28 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe5de15a-d6d4-5090-9181-5aab7575f0a2")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -22483,7 +22543,7 @@
 		(dnp no)
 		(uuid "2dde4053-28ee-59cb-ba41-193c87c11718")
 		(property "Reference" "U5"
-			(at 496.57 97.79 0)
+			(at 496.57 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22493,7 +22553,7 @@
 			)
 		)
 		(property "Value" "TPS56A37"
-			(at 496.57 100.33 0)
+			(at 496.57 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30817,7 +30877,7 @@
 		(dnp no)
 		(uuid "a53a8940-01f8-5ded-b215-e29bfa057c0e")
 		(property "Reference" "U1"
-			(at 496.57 184.15 0)
+			(at 496.57 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30827,7 +30887,7 @@
 			)
 		)
 		(property "Value" "TPS552892"
-			(at 496.57 232.41 0)
+			(at 496.57 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32371,7 +32431,7 @@
 		(dnp no)
 		(uuid "b96e2ee4-f390-5093-8c5d-87c834435073")
 		(property "Reference" "U4"
-			(at 496.57 148.59 0)
+			(at 496.57 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32381,7 +32441,7 @@
 			)
 		)
 		(property "Value" "LM61460"
-			(at 496.57 151.13 0)
+			(at 496.57 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39597,7 +39657,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "ec.kicad_sch"
+		(property "Sheetfile" "ec_system.kicad_sch"
 			(at 50.8 262.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39866,7 +39926,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "wifi.kicad_sch"
+		(property "Sheetfile" "pcie3_ekey.kicad_sch"
 			(at 203.2 264.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39999,6 +40059,254 @@
 		)
 	)
 	(sheet
+		(at 254 251.46)
+		(size 30.48 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bc03de92-dce7-5109-ada6-1b2dae8bd7dc")
+		(property "Sheetname" "USB2-HUB"
+			(at 254 250.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb2_hub.kicad_sch"
+			(at 254 264.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "WLAN_USB_P" bidirectional
+			(at 254 254 180)
+			(uuid "271dabbe-93fd-52e6-b149-067d68007e14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WLAN_USB_N" bidirectional
+			(at 254 256.54 180)
+			(uuid "f4c5602d-1a50-53d7-b472-14bee887e90e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EC_USB_P" bidirectional
+			(at 254 259.08 180)
+			(uuid "0b844ad2-d4b6-521e-961d-fd308641fafa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EC_USB_N" bidirectional
+			(at 254 261.62 180)
+			(uuid "862b1c0f-8041-5a8a-8503-95764e1b05ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HUB_USB_P" bidirectional
+			(at 284.48 254 0)
+			(uuid "f46fc903-eca7-5a0c-a5e9-d6c519602c34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HUB_USB_N" bidirectional
+			(at 284.48 256.54 0)
+			(uuid "be732e1d-61f5-5adc-808b-d838a2296e71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(sheet
+		(at 317.5 236.22)
+		(size 30.48 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c43b5f88-6b56-594d-8181-7623924401f2")
+		(property "Sheetname" "EDP"
+			(at 317.5 235.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "edp.kicad_sch"
+			(at 317.5 267.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EDP_TX0_P" input
+			(at 317.5 238.76 180)
+			(uuid "6d33229c-7656-5b0d-85a7-9fcdd826f503")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX0_N" input
+			(at 317.5 241.3 180)
+			(uuid "09390858-d1a1-5b50-bac4-24acd242a2df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX1_P" input
+			(at 317.5 243.84 180)
+			(uuid "1b411146-0d53-597d-af44-58822391a188")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX1_N" input
+			(at 317.5 246.38 180)
+			(uuid "7f00160f-c87c-5fb8-847c-9d54865fa4df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX2_P" input
+			(at 317.5 248.92 180)
+			(uuid "164e9a6e-7f67-5c4f-9479-1f300282fbde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX2_N" input
+			(at 317.5 251.46 180)
+			(uuid "7cdfebf1-5b98-5c3f-a7fa-1a358d14ccd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX3_P" input
+			(at 317.5 254 180)
+			(uuid "b8c80bec-447b-5835-9d42-de58addd4b7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_TX3_N" input
+			(at 317.5 256.54 180)
+			(uuid "7363cc85-00d9-5750-ba1a-a9f09a10ca5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_AUX_P" input
+			(at 317.5 259.08 180)
+			(uuid "bc75965c-8e01-5243-a69f-cc8c7716ea8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_AUX_N" input
+			(at 317.5 261.62 180)
+			(uuid "5bf479fc-5f25-5d3a-b585-3e6e7da87996")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_HPD" output
+			(at 317.5 264.16 180)
+			(uuid "11f461a3-cd37-5a13-abcc-9bfd3e4ceda1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(sheet
 		(at 127 236.22)
 		(size 30.48 93.98)
 		(exclude_from_sim no)
@@ -40025,7 +40333,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "storage.kicad_sch"
+		(property "Sheetfile" "pcie4_mkey.kicad_sch"
 			(at 127 330.78 0)
 			(show_name no)
 			(do_not_autoplace no)

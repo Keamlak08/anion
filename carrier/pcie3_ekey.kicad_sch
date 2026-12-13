@@ -2227,13 +2227,13 @@
 				(type default)
 			)
 		)
-		(column_widths 27.94 63.5)
+		(column_widths 27.94 50.038)
 		(row_heights 3.175 3.175 3.175 3.175 3.175 3.175 3.175)
 		(uuid "1c38b20d-22b8-5dfd-a052-5a04e58dfc1d")
 		(cells
 			(table_cell "signal"
 				(exclude_from_sim no)
-				(at 190.5 25.4 0)
+				(at 195.326 89.916 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2250,8 +2250,8 @@
 			)
 			(table_cell "what"
 				(exclude_from_sim no)
-				(at 218.44 25.4 0)
-				(size 63.5 3.175)
+				(at 223.266 89.916 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -2267,7 +2267,7 @@
 			)
 			(table_cell "PCIE_TX/RX4"
 				(exclude_from_sim no)
-				(at 190.5 28.57 0)
+				(at 195.326 93.091 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2284,8 +2284,8 @@
 			)
 			(table_cell "wifi, COMe pcie lane 4"
 				(exclude_from_sim no)
-				(at 218.44 28.57 0)
-				(size 63.5 3.175)
+				(at 223.266 93.091 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -2301,7 +2301,7 @@
 			)
 			(table_cell "WLAN_USB"
 				(exclude_from_sim no)
-				(at 190.5 31.75 0)
+				(at 195.326 96.266 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2318,8 +2318,8 @@
 			)
 			(table_cell "bluetooth, usb 2 to the hub (qcncm865, verify)"
 				(exclude_from_sim no)
-				(at 218.44 31.75 0)
-				(size 63.5 3.175)
+				(at 223.266 96.266 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -2335,7 +2335,7 @@
 			)
 			(table_cell "WLAN_REFCLK"
 				(exclude_from_sim no)
-				(at 190.5 34.92 0)
+				(at 195.326 99.441 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2352,8 +2352,8 @@
 			)
 			(table_cell "from the clock buffer on the storage sheet"
 				(exclude_from_sim no)
-				(at 218.44 34.92 0)
-				(size 63.5 3.175)
+				(at 223.266 99.441 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -2369,7 +2369,7 @@
 			)
 			(table_cell "*_DISABLE#"
 				(exclude_from_sim no)
-				(at 190.5 38.1 0)
+				(at 195.326 102.616 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2386,8 +2386,8 @@
 			)
 			(table_cell "radio kill, 10k up = on, ec can pull low"
 				(exclude_from_sim no)
-				(at 218.44 38.1 0)
-				(size 63.5 3.175)
+				(at 223.266 102.616 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -2403,7 +2403,7 @@
 			)
 			(table_cell "uart/pcm/sdio"
 				(exclude_from_sim no)
-				(at 190.5 41.27 0)
+				(at 195.326 105.791 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2420,8 +2420,8 @@
 			)
 			(table_cell "not used by the qcncm865, left open"
 				(exclude_from_sim no)
-				(at 218.44 41.27 0)
-				(size 63.5 3.175)
+				(at 223.266 105.791 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -2437,7 +2437,7 @@
 			)
 			(table_cell "SUSCLK"
 				(exclude_from_sim no)
-				(at 190.5 44.45 0)
+				(at 195.326 108.966 0)
 				(size 27.94 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2454,8 +2454,8 @@
 			)
 			(table_cell "not needed for pcie cards"
 				(exclude_from_sim no)
-				(at 218.44 44.45 0)
-				(size 63.5 3.175)
+				(at 223.266 108.966 0)
+				(size 50.038 3.175)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
