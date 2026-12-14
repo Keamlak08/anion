@@ -802,7 +802,7 @@
         "uuid": "f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR45-46,C167-171",
     "variants": []
   },
   "sheets": [
@@ -829,6 +829,14 @@
     [
       "c43b5f88-6b56-594d-8181-7623924401f2",
       "EDP"
+    ],
+    [
+      "790f1398-d80c-56ab-8580-c1d9ee238823",
+      "USB-C"
+    ],
+    [
+      "41328d06-daae-5536-964a-f00eacdd42db",
+      "USB-C 3 CHARGE"
     ]
   ],
   "text_variables": {},
