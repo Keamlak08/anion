@@ -3157,7 +3157,7 @@
 				)
 				(uuid "9d27041e-6f63-5a38-b7ef-38e2d597b75c")
 			)
-			(table_cell "AMP_SCL/SDA"
+			(table_cell "EC_SCL/SDA"
 				(exclude_from_sim no)
 				(at 102.362 89.154 0)
 				(size 25.4 3.175)
@@ -3174,7 +3174,7 @@
 				)
 				(uuid "64a1e8d0-0971-5fd7-801c-f75190dc485b")
 			)
-			(table_cell "tpa2016d2 @ 0x58, goes on the ec i2c bus"
+			(table_cell "tpa2016d2 @ 0x58 on the shared ec bus, pull-ups are on the usb-c sheet"
 				(exclude_from_sim no)
 				(at 127.762 89.154 0)
 				(size 61.722 3.175)
@@ -3295,7 +3295,7 @@
 			)
 		)
 	)
-	(hierarchical_label "AMP_SDA"
+	(hierarchical_label "EC_SDA"
 		(shape bidirectional)
 		(at 125.73 66.04 0)
 		(effects
@@ -3317,8 +3317,8 @@
 		)
 		(uuid "5afb4c6f-698b-50b4-82bc-d66636f57eb8")
 	)
-	(hierarchical_label "AMP_SCL"
-		(shape input)
+	(hierarchical_label "EC_SCL"
+		(shape bidirectional)
 		(at 125.73 63.5 0)
 		(effects
 			(font

@@ -4799,16 +4799,6 @@
 		)
 		(uuid "040eb3b9-e70a-584f-973b-df4ea29248e6")
 	)
-	(label "PB_SCL"
-		(at 77.47 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "04b8a560-3f75-5242-8213-955667a7b09e")
-	)
 	(label "FAN1_TACH"
 		(at 80.01 116.84 180)
 		(effects
@@ -4919,16 +4909,6 @@
 		)
 		(uuid "51c06535-dbfd-5296-8915-4a7b1e06321d")
 	)
-	(label "PB_SDA"
-		(at 77.47 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "53b35504-a9c6-5b38-94b3-60b14fa0dcca")
-	)
 	(label "FAN0_TACH"
 		(at 77.47 90.17 180)
 		(effects
@@ -4948,16 +4928,6 @@
 			(justify left bottom)
 		)
 		(uuid "58143d7a-e246-5d92-bd58-cd041868012a")
-	)
-	(label "PB_SCL"
-		(at 129.54 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "59963258-61a3-5d1c-8a33-bc8a06b8cf23")
 	)
 	(label "FAN1_PWM_DRV"
 		(at 101.6 148.59 180)
@@ -5089,16 +5059,6 @@
 		)
 		(uuid "ba6a7077-3362-5eef-a7cb-cbaae18955fd")
 	)
-	(label "PB_SDA"
-		(at 129.54 116.84 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c29373e5-21d8-5b42-ba7e-a97f9c0e1b76")
-	)
 	(label "PB_CHRG_OK"
 		(at 129.54 124.46 180)
 		(effects
@@ -5188,6 +5148,17 @@
 			(justify left bottom)
 		)
 		(uuid "f5a0cdf1-ac8a-503c-9fff-6cb384b2b146")
+	)
+	(hierarchical_label "EC_SCL"
+		(shape bidirectional)
+		(at 77.47 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04b8a560-3f75-5242-8213-955667a7b09e")
 	)
 	(hierarchical_label "BATLOW#"
 		(shape output)
@@ -5288,6 +5259,17 @@
 		)
 		(uuid "44ee1159-90fc-5154-8a8d-445e40cbda01")
 	)
+	(hierarchical_label "EC_SDA"
+		(shape bidirectional)
+		(at 77.47 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "53b35504-a9c6-5b38-94b3-60b14fa0dcca")
+	)
 	(hierarchical_label "EN_5V_SW"
 		(shape output)
 		(at 77.47 62.23 180)
@@ -5331,6 +5313,17 @@
 			(justify left)
 		)
 		(uuid "57902738-f75a-5661-95b2-eb5d88026435")
+	)
+	(hierarchical_label "EC_SCL"
+		(shape bidirectional)
+		(at 129.54 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59963258-61a3-5d1c-8a33-bc8a06b8cf23")
 	)
 	(hierarchical_label "EN_3V3_SW"
 		(shape output)
@@ -5387,6 +5380,17 @@
 		)
 		(uuid "9756915e-1fda-56e4-bc18-801552110445")
 	)
+	(hierarchical_label "EC_SDA"
+		(shape bidirectional)
+		(at 129.54 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c29373e5-21d8-5b42-ba7e-a97f9c0e1b76")
+	)
 	(hierarchical_label "PG_5V_ALW"
 		(shape input)
 		(at 77.47 80.01 180)
@@ -5398,8 +5402,8 @@
 		)
 		(uuid "cb608dff-7177-5b30-bc8d-933029f417f6")
 	)
-	(hierarchical_label "EN_PANEL"
-		(shape output)
+	(hierarchical_label "PD_IRQ#"
+		(shape input)
 		(at 77.47 74.93 180)
 		(effects
 			(font

@@ -8299,7 +8299,7 @@
 				)
 				(uuid "d9a2ae6e-7ebb-5e6f-a3ce-7fbd7fa3661e")
 			)
-			(table_cell "PD_SCL/SDA/IRQ#"
+			(table_cell "EC_SCL/SDA, PD_IRQ#"
 				(exclude_from_sim no)
 				(at 295.148 220.091 0)
 				(size 33.02 3.175)
@@ -8316,7 +8316,7 @@
 				)
 				(uuid "72c78428-0edf-55ac-a545-90fc9ae77cf3")
 			)
-			(table_cell "i2c1 host bus to the ec (to hook up), ec can drop the 5V limit"
+			(table_cell "i2c1 on the shared ec bus @ 0x20 + 0x24, irq to ec IO12, ec can drop the 5V limit"
 				(exclude_from_sim no)
 				(at 328.168 220.091 0)
 				(size 72.39 3.175)
@@ -9131,7 +9131,7 @@
 		)
 		(uuid "fe1e2bd8-110e-5b0b-806a-a481fec8276b")
 	)
-	(hierarchical_label "PD_SCL"
+	(hierarchical_label "EC_SCL"
 		(shape bidirectional)
 		(at 222.25 158.75 0)
 		(effects
@@ -9417,7 +9417,7 @@
 		)
 		(uuid "c5d55d01-9d7b-50eb-a14c-9924d31c7ddd")
 	)
-	(hierarchical_label "PD_SDA"
+	(hierarchical_label "EC_SDA"
 		(shape bidirectional)
 		(at 222.25 161.29 0)
 		(effects

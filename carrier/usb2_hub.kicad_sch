@@ -4959,7 +4959,7 @@
 			)
 		)
 		(property "Value" "15pF"
-			(at 54.864 39.624 0)
+			(at 54.864 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6722,7 +6722,7 @@
 		(dnp no)
 		(uuid "8aeb8095-2281-5284-a3dd-74b1316485b5")
 		(property "Reference" "Y1"
-			(at 45.72 41.91 0)
+			(at 58.42 38.735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6733,7 +6733,7 @@
 			)
 		)
 		(property "Value" "24MHz"
-			(at 45.72 43.815 0)
+			(at 58.42 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
