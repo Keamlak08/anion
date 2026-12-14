@@ -16669,7 +16669,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -17277,7 +17277,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72038"
+		(property "LCSC" "C2286"
 			(at 247.65 79.9464 0)
 			(hide yes)
 			(show_name no)
@@ -18344,7 +18344,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18459,7 +18459,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18913,7 +18913,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2856796"
+		(property "LCSC" "C160405"
 			(at 106.68 77.8255 0)
 			(hide yes)
 			(show_name no)
@@ -18960,7 +18960,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23882,7 +23882,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72038"
+		(property "LCSC" "C2286"
 			(at 82.55 148.5264 0)
 			(hide yes)
 			(show_name no)
@@ -24390,6 +24390,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 74.93 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 74.93 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -29646,7 +29657,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -31160,6 +31171,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 69.85 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1cf321d-2520-53c6-a5c2-98caa91d62fa")
 		)
@@ -31771,6 +31793,17 @@
 			)
 		)
 		(property "Description" "i2c + charger status out to the carrier EC"
+			(at 36.83 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160404"
 			(at 36.83 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -33297,6 +33330,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C81007"
+			(at 307.975 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "4"
 			(uuid "30c50d9f-6ff4-4dd1-98ba-96ffd533f8fc")
 		)
@@ -33757,7 +33802,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -35763,7 +35808,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C563981"
 			(at 71.12 42.2655 0)
 			(hide yes)
 			(show_name no)
@@ -38766,7 +38811,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
