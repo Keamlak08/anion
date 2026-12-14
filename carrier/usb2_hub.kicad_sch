@@ -2612,10 +2612,6 @@
 		(uuid "2d3016d0-d5be-50a0-ba2e-a5688f1db27d")
 	)
 	(no_connect
-		(at 187.96 63.5)
-		(uuid "3069b254-646e-5d89-b938-3eb1b2ee080b")
-	)
-	(no_connect
 		(at 100.33 160.02)
 		(uuid "34cd31da-a987-5e4c-9ec3-69857a1bc74b")
 	)
@@ -2690,10 +2686,6 @@
 	(no_connect
 		(at 187.96 33.02)
 		(uuid "d3e4a681-98ab-52b0-8b09-0def1922e8f3")
-	)
-	(no_connect
-		(at 187.96 60.96)
-		(uuid "e078f572-b9c1-53da-a0d0-0d69c0ea001c")
 	)
 	(no_connect
 		(at 64.77 149.86)
@@ -3556,7 +3548,7 @@
 				)
 				(uuid "097a031d-57d6-598c-8233-07d0d5399076")
 			)
-			(table_cell "jst sh 6p, anyon_e pinout: 1 gnd, 4 d+, 5 d-, 6 5V"
+			(table_cell "jst sh 6p, anyon_e pinout: 1 gnd, 4 d+, 5 d-, 6 5V. webcam J14 adds 2 scl, 3 sda for the lid light sensor"
 				(exclude_from_sim no)
 				(at 204.216 138.176 0)
 				(size 54.61 3.175)
@@ -9468,5 +9460,47 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 187.96 60.96) (xy 182.88 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc82b178-941c-555e-a739-185cd526956e")
+	)
+	(hierarchical_label "EC_SCL"
+		(shape bidirectional)
+		(at 182.88 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28998269-d2dc-5a5a-afe7-25842e6f3e2a")
+	)
+	(wire
+		(pts
+			(xy 187.96 63.5) (xy 182.88 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "338e0ed8-1990-5cf9-b22e-d0b61630086c")
+	)
+	(hierarchical_label "EC_SDA"
+		(shape bidirectional)
+		(at 182.88 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b31e27d7-17a0-5819-9baa-da4df66fb3b6")
 	)
 )

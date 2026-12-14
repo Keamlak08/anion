@@ -4461,7 +4461,7 @@
 				)
 				(uuid "a9b192fe-0320-5f35-99a0-95cb043d24f6")
 			)
-			(table_cell "PWRBTN# SYS_RESET#"
+			(table_cell "PWRBTN# SYS_RESET# THRM#"
 				(exclude_from_sim no)
 				(at 188.214 95.758 0)
 				(size 24.13 3.175)
@@ -4478,7 +4478,7 @@
 				)
 				(uuid "03d48abb-6711-52e6-8fa9-7e928365d6da")
 			)
-			(table_cell "open drain to the module, module has the pullups"
+			(table_cell "open drain to the module, module has the pullups. THRM# low = throttle (battery power cap)"
 				(exclude_from_sim no)
 				(at 212.344 95.758 0)
 				(size 62.23 3.175)
@@ -4648,7 +4648,7 @@
 				)
 				(uuid "70a64e61-a640-5d2c-8ddd-7ea8d6a02c61")
 			)
-			(table_cell "power board J5: i2c + charger PROCHOT_N + CHRG_OK, 3.3 V"
+			(table_cell "power board J5: charger PROCHOT_N + CHRG_OK, 3.3 V. its i2c is EC_SDA/EC_SCL"
 				(exclude_from_sim no)
 				(at 212.344 113.792 0)
 				(size 62.23 5.08)
@@ -4919,13 +4919,14 @@
 		)
 		(uuid "58077601-639f-5319-8e22-183ec081d2a5")
 	)
-	(label "EC_RXD"
+	(hierarchical_label "THRM#"
+		(shape output)
 		(at 144.78 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "58143d7a-e246-5d92-bd58-cd041868012a")
 	)
@@ -4949,13 +4950,14 @@
 		)
 		(uuid "7701dc8d-934b-5a95-9c05-ab1e8356a0cf")
 	)
-	(label "EC_RXD"
+	(hierarchical_label "THRM#"
+		(shape output)
 		(at 118.11 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
 		(uuid "83e68bac-4e50-57d5-850b-e31bd28580d2")
 	)
@@ -10034,7 +10036,7 @@
 				)
 			)
 		)
-		(property "Value" "EC_RXD"
+		(property "Value" "THRM#"
 			(at 160.02 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)

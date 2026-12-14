@@ -14970,7 +14970,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 197.358 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18876,7 +18876,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 201.168 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
