@@ -4919,17 +4919,6 @@
 		)
 		(uuid "58077601-639f-5319-8e22-183ec081d2a5")
 	)
-	(hierarchical_label "THRM#"
-		(shape output)
-		(at 144.78 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "58143d7a-e246-5d92-bd58-cd041868012a")
-	)
 	(label "FAN1_PWM_DRV"
 		(at 101.6 148.59 180)
 		(effects
@@ -4949,17 +4938,6 @@
 			(justify left bottom)
 		)
 		(uuid "7701dc8d-934b-5a95-9c05-ab1e8356a0cf")
-	)
-	(hierarchical_label "THRM#"
-		(shape output)
-		(at 118.11 41.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "83e68bac-4e50-57d5-850b-e31bd28580d2")
 	)
 	(label "PWR_OK"
 		(at 144.78 78.74 0)
@@ -5316,6 +5294,17 @@
 		)
 		(uuid "57902738-f75a-5661-95b2-eb5d88026435")
 	)
+	(hierarchical_label "THRM#"
+		(shape output)
+		(at 144.78 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58143d7a-e246-5d92-bd58-cd041868012a")
+	)
 	(hierarchical_label "EC_SCL"
 		(shape bidirectional)
 		(at 129.54 119.38 180)
@@ -5359,6 +5348,17 @@
 			(justify left)
 		)
 		(uuid "732cfe03-af25-5154-beb9-64633c83dbb0")
+	)
+	(hierarchical_label "THRM#"
+		(shape output)
+		(at 118.11 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83e68bac-4e50-57d5-850b-e31bd28580d2")
 	)
 	(hierarchical_label "SYS_RESET#"
 		(shape output)
