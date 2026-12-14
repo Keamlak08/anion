@@ -802,7 +802,7 @@
         "uuid": "f6ef1cf7-e202-4cf7-a9a2-de51d726791c"
       }
     ],
-    "used_designators": "#PWR45-46,C167-171",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -811,12 +811,12 @@
       "carrier"
     ],
     [
-      "5cf85ae2-733e-5580-abc3-9f7c82e6b4ac",
-      "EC / system"
-    ],
-    [
       "cc00ca7d-3617-5685-ad85-1a002fcdcf37",
       "PCIE-MKEY"
+    ],
+    [
+      "5cf85ae2-733e-5580-abc3-9f7c82e6b4ac",
+      "EC / system"
     ],
     [
       "99121156-212c-514c-8f7b-3ec0155e4ab3",
@@ -829,6 +829,10 @@
     [
       "c43b5f88-6b56-594d-8181-7623924401f2",
       "EDP"
+    ],
+    [
+      "9920c0d0-521f-56ad-b92c-87c3b2125572",
+      "AUDIO"
     ],
     [
       "790f1398-d80c-56ab-8580-c1d9ee238823",
