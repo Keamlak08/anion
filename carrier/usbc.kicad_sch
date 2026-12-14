@@ -3331,7 +3331,7 @@
 					)
 				)
 			)
-			(property "Footprint" "anion_carrier:Texas_RNQ0040A_WQFN-40_4x6mm"
+			(property "Footprint" "Package_DFN_QFN:Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm_ThermalVias"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -16515,7 +16515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "anion_carrier:Texas_RNQ0040A_WQFN-40_4x6mm"
+		(property "Footprint" "Package_DFN_QFN:Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm_ThermalVias"
 			(at 304.8 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -18634,7 +18634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "anion_carrier:Texas_RNQ0040A_WQFN-40_4x6mm"
+		(property "Footprint" "Package_DFN_QFN:Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm_ThermalVias"
 			(at 85.09 80.01 0)
 			(hide yes)
 			(show_name no)

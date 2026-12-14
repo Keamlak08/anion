@@ -3974,7 +3974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "anion_carrier:TE_3-1827233-6_COMe_Plug_5mm"
 			(at 69.85 66.04 0)
 			(hide yes)
 			(show_name no)

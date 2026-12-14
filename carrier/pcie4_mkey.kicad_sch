@@ -1100,7 +1100,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "anion_carrier:TE_1-2199119-5_M.2_KeyM_3.2mm"
 				(at 0 26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5117,7 +5117,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "anion_carrier:TE_1-2199119-5_M.2_KeyM_3.2mm"
 			(at 120.65 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6577,7 +6577,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "anion_carrier:TE_1-2199119-5_M.2_KeyM_3.2mm"
 			(at 227.33 48.26 0)
 			(hide yes)
 			(show_name no)
