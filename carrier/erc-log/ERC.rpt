@@ -1,0 +1,803 @@
+ERC report (2026-12-14T15:08:07, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[duplicate_reference]: Duplicate items #PWR13
+
+    ; error
+    @(193.04 mm, 370.84 mm): Symbol #PWR13 [GND]
+    @(54.61 mm, 139.70 mm): Symbol #PWR13 [GND]
+[duplicate_reference]: Duplicate items #PWR11
+
+    ; error
+    @(567.69 mm, 330.20 mm): Symbol #PWR11 [GND]
+    @(66.04 mm, 128.27 mm): Symbol #PWR11 [GND]
+[duplicate_reference]: Duplicate items #PWR9
+
+    ; error
+    @(24.13 mm, 120.65 mm): Symbol #PWR9 [VDD]
+    @(62.23 mm, 81.28 mm): Symbol #PWR9 [VDD]
+[duplicate_reference]: Duplicate items #PWR10
+
+    ; error
+    @(35.56 mm, 125.73 mm): Symbol #PWR10 [GND]
+    @(82.55 mm, 58.42 mm): Symbol #PWR10 [GND]
+[duplicate_reference]: Duplicate items #PWR15
+
+    ; error
+    @(49.53 mm, 154.94 mm): Symbol #PWR15 [VDD]
+    @(57.15 mm, 116.84 mm): Symbol #PWR15 [GND]
+[duplicate_reference]: Duplicate items #PWR13
+
+    ; error
+    @(54.61 mm, 139.70 mm): Symbol #PWR13 [GND]
+    @(62.23 mm, 101.60 mm): Symbol #PWR13 [GND]
+[duplicate_reference]: Duplicate items #PWR14
+
+    ; error
+    @(57.15 mm, 152.40 mm): Symbol #PWR14 [GND]
+    @(57.15 mm, 111.76 mm): Symbol #PWR14 [GND]
+[duplicate_reference]: Duplicate items #PWR11
+
+    ; error
+    @(66.04 mm, 128.27 mm): Symbol #PWR11 [GND]
+    @(57.15 mm, 91.44 mm): Symbol #PWR11 [GND]
+[duplicate_reference]: Duplicate items #PWR4
+
+    ; error
+    @(72.39 mm, 30.48 mm): Symbol #PWR4 [VDD]
+    @(34.29 mm, 45.72 mm): Symbol #PWR4 [VDD]
+[duplicate_reference]: Duplicate items #PWR12
+
+    ; error
+    @(74.93 mm, 187.96 mm): Symbol #PWR12 [GND]
+    @(57.15 mm, 96.52 mm): Symbol #PWR12 [GND]
+[duplicate_reference]: Duplicate items #PWR1
+
+    ; error
+    @(78.74 mm, 19.05 mm): Symbol #PWR1 [VDD]
+    @(158.75 mm, 38.10 mm): Symbol #PWR1 [VDD]
+[duplicate_reference]: Duplicate items #PWR16
+
+    ; error
+    @(96.52 mm, 180.34 mm): Symbol #PWR16 [GND]
+    @(90.17 mm, 160.02 mm): Symbol #PWR16 [GND]
+[duplicate_reference]: Duplicate items #PWR2
+
+    ; error
+    @(111.76 mm, 24.13 mm): Symbol #PWR2 [GND]
+    @(121.92 mm, 59.69 mm): Symbol #PWR2 [GND]
+[duplicate_reference]: Duplicate items #PWR3
+
+    ; error
+    @(120.65 mm, 123.19 mm): Symbol #PWR3 [GND]
+    @(127.00 mm, 158.75 mm): Symbol #PWR3 [GND]
+[duplicate_reference]: Duplicate items #PWR8
+
+    ; error
+    @(179.07 mm, 30.48 mm): Symbol #PWR8 [VDD]
+    @(57.15 mm, 76.20 mm): Symbol #PWR8 [GND]
+[duplicate_reference]: Duplicate items #PWR5
+
+    ; error
+    @(189.23 mm, 19.05 mm): Symbol #PWR5 [VDD]
+    @(158.75 mm, 87.63 mm): Symbol #PWR5 [VDD]
+[duplicate_reference]: Duplicate items #PWR6
+
+    ; error
+    @(220.98 mm, 24.13 mm): Symbol #PWR6 [GND]
+    @(34.29 mm, 53.34 mm): Symbol #PWR6 [GND]
+[duplicate_reference]: Duplicate items #PWR7
+
+    ; error
+    @(227.33 mm, 123.19 mm): Symbol #PWR7 [GND]
+    @(69.85 mm, 50.80 mm): Symbol #PWR7 [GND]
+[duplicate_reference]: Duplicate items #PWR4
+
+    ; error
+    @(86.36 mm, 69.85 mm): Symbol #PWR4 [VDD]
+    @(54.61 mm, 35.56 mm): Symbol #PWR4 [GND]
+[duplicate_reference]: Duplicate items #PWR1
+
+    ; error
+    @(93.98 mm, 54.61 mm): Symbol #PWR1 [VDD]
+    @(26.67 mm, 20.32 mm): Symbol #PWR1 [VDD]
+[duplicate_reference]: Duplicate items #PWR2
+
+    ; error
+    @(121.92 mm, 59.69 mm): Symbol #PWR2 [GND]
+    @(156.21 mm, 43.18 mm): Symbol #PWR2 [GND]
+[duplicate_reference]: Duplicate items #PWR3
+
+    ; error
+    @(127.00 mm, 158.75 mm): Symbol #PWR3 [GND]
+    @(57.15 mm, 45.72 mm): Symbol #PWR3 [GND]
+[duplicate_reference]: Duplicate items #PWR5
+
+    ; error
+    @(158.75 mm, 87.63 mm): Symbol #PWR5 [VDD]
+    @(59.69 mm, 35.56 mm): Symbol #PWR5 [GND]
+[duplicate_reference]: Duplicate items #PWR6
+
+    ; error
+    @(160.02 mm, 100.33 mm): Symbol #PWR6 [VDD]
+    @(220.98 mm, 24.13 mm): Symbol #PWR6 [GND]
+[duplicate_reference]: Duplicate items #PWR4
+
+    ; error
+    @(54.61 mm, 35.56 mm): Symbol #PWR4 [GND]
+    @(41.91 mm, 63.50 mm): Symbol #PWR4 [GND]
+[duplicate_reference]: Duplicate items #PWR3
+
+    ; error
+    @(57.15 mm, 45.72 mm): Symbol #PWR3 [GND]
+    @(74.93 mm, 26.67 mm): Symbol #PWR3 [GND]
+[duplicate_reference]: Duplicate items #PWR8
+
+    ; error
+    @(57.15 mm, 76.20 mm): Symbol #PWR8 [GND]
+    @(82.55 mm, 53.34 mm): Symbol #PWR8 [GND]
+[duplicate_reference]: Duplicate items #PWR10
+
+    ; error
+    @(57.15 mm, 86.36 mm): Symbol #PWR10 [VDD]
+    @(35.56 mm, 125.73 mm): Symbol #PWR10 [GND]
+[duplicate_reference]: Duplicate items #PWR11
+
+    ; error
+    @(57.15 mm, 91.44 mm): Symbol #PWR11 [GND]
+    @(44.45 mm, 104.14 mm): Symbol #PWR11 [GND]
+[duplicate_reference]: Duplicate items #PWR12
+
+    ; error
+    @(57.15 mm, 96.52 mm): Symbol #PWR12 [GND]
+    @(46.99 mm, 104.14 mm): Symbol #PWR12 [GND]
+[duplicate_reference]: Duplicate items #PWR14
+
+    ; error
+    @(57.15 mm, 111.76 mm): Symbol #PWR14 [GND]
+    @(52.07 mm, 104.14 mm): Symbol #PWR14 [GND]
+[duplicate_reference]: Duplicate items #PWR15
+
+    ; error
+    @(57.15 mm, 116.84 mm): Symbol #PWR15 [GND]
+    @(82.55 mm, 38.10 mm): Symbol #PWR15 [GND]
+[duplicate_reference]: Duplicate items #PWR5
+
+    ; error
+    @(59.69 mm, 35.56 mm): Symbol #PWR5 [GND]
+    @(27.94 mm, 63.50 mm): Symbol #PWR5 [GND]
+[duplicate_reference]: Duplicate items #PWR6
+
+    ; error
+    @(62.23 mm, 68.58 mm): Symbol #PWR6 [VDD]
+    @(160.02 mm, 100.33 mm): Symbol #PWR6 [VDD]
+[duplicate_reference]: Duplicate items #PWR7
+
+    ; error
+    @(62.23 mm, 71.12 mm): Symbol #PWR7 [VDD]
+    @(227.33 mm, 123.19 mm): Symbol #PWR7 [GND]
+[duplicate_reference]: Duplicate items #PWR9
+
+    ; error
+    @(62.23 mm, 81.28 mm): Symbol #PWR9 [VDD]
+    @(69.85 mm, 55.88 mm): Symbol #PWR9 [GND]
+[duplicate_reference]: Duplicate items #PWR13
+
+    ; error
+    @(62.23 mm, 101.60 mm): Symbol #PWR13 [GND]
+    @(49.53 mm, 104.14 mm): Symbol #PWR13 [GND]
+[duplicate_reference]: Duplicate items #PWR16
+
+    ; error
+    @(90.17 mm, 160.02 mm): Symbol #PWR16 [GND]
+    @(82.55 mm, 43.18 mm): Symbol #PWR16 [GND]
+[duplicate_reference]: Duplicate items #PWR2
+
+    ; error
+    @(156.21 mm, 43.18 mm): Symbol #PWR2 [GND]
+    @(69.85 mm, 121.92 mm): Symbol #PWR2 [GND]
+[duplicate_reference]: Duplicate items #PWR1
+
+    ; error
+    @(158.75 mm, 38.10 mm): Symbol #PWR1 [VDD]
+    @(93.98 mm, 54.61 mm): Symbol #PWR1 [VDD]
+[duplicate_reference]: Duplicate items #PWR18
+
+    ; error
+    @(168.91 mm, 69.85 mm): Symbol #PWR18 [VDD]
+    @(105.41 mm, 71.12 mm): Symbol #PWR18 [GND]
+[duplicate_reference]: Duplicate items #PWR28
+
+    ; error
+    @(168.91 mm, 100.33 mm): Symbol #PWR28 [VDD]
+    @(309.88 mm, 140.97 mm): Symbol #PWR28 [GND]
+[duplicate_reference]: Duplicate items #PWR20
+
+    ; error
+    @(173.99 mm, 74.93 mm): Symbol #PWR20 [GND]
+    @(177.80 mm, 96.52 mm): Symbol #PWR20 [GND]
+[duplicate_reference]: Duplicate items #PWR30
+
+    ; error
+    @(173.99 mm, 105.41 mm): Symbol #PWR30 [GND]
+    @(259.08 mm, 148.59 mm): Symbol #PWR30 [GND]
+[duplicate_reference]: Duplicate items #PWR19
+
+    ; error
+    @(182.88 mm, 74.93 mm): Symbol #PWR19 [GND]
+    @(107.95 mm, 71.12 mm): Symbol #PWR19 [GND]
+[duplicate_reference]: Duplicate items #PWR29
+
+    ; error
+    @(182.88 mm, 105.41 mm): Symbol #PWR29 [GND]
+    @(355.60 mm, 140.97 mm): Symbol #PWR29 [GND]
+[duplicate_reference]: Duplicate items #PWR17
+
+    ; error
+    @(184.15 mm, 57.15 mm): Symbol #PWR17 [GND]
+    @(102.87 mm, 71.12 mm): Symbol #PWR17 [GND]
+[duplicate_reference]: Duplicate items #PWR27
+
+    ; error
+    @(184.15 mm, 87.63 mm): Symbol #PWR27 [GND]
+    @(264.16 mm, 140.97 mm): Symbol #PWR27 [GND]
+[duplicate_reference]: Duplicate items #PWR21
+
+    ; error
+    @(191.77 mm, 74.93 mm): Symbol #PWR21 [GND]
+    @(120.65 mm, 25.40 mm): Symbol #PWR21 [GND]
+[duplicate_reference]: Duplicate items #PWR31
+
+    ; error
+    @(191.77 mm, 105.41 mm): Symbol #PWR31 [GND]
+    @(259.08 mm, 153.67 mm): Symbol #PWR31 [GND]
+[duplicate_reference]: Duplicate items #PWR23
+
+    ; error
+    @(219.71 mm, 69.85 mm): Symbol #PWR23 [VDD]
+    @(125.73 mm, 60.96 mm): Symbol #PWR23 [VDD]
+[duplicate_reference]: Duplicate items #PWR33
+
+    ; error
+    @(219.71 mm, 100.33 mm): Symbol #PWR33 [VDD]
+    @(138.43 mm, 173.99 mm): Symbol #PWR33 [GND]
+[duplicate_reference]: Duplicate items #PWR25
+
+    ; error
+    @(224.79 mm, 74.93 mm): Symbol #PWR25 [GND]
+    @(138.43 mm, 58.42 mm): Symbol #PWR25 [GND]
+[duplicate_reference]: Duplicate items #PWR35
+
+    ; error
+    @(224.79 mm, 105.41 mm): Symbol #PWR35 [GND]
+    @(138.43 mm, 212.09 mm): Symbol #PWR35 [GND]
+[duplicate_reference]: Duplicate items #PWR24
+
+    ; error
+    @(233.68 mm, 74.93 mm): Symbol #PWR24 [GND]
+    @(138.43 mm, 43.18 mm): Symbol #PWR24 [GND]
+[duplicate_reference]: Duplicate items #PWR22
+
+    ; error
+    @(234.95 mm, 57.15 mm): Symbol #PWR22 [GND]
+    @(95.25 mm, 27.94 mm): Symbol #PWR22 [GND]
+[duplicate_reference]: Duplicate items #PWR26
+
+    ; error
+    @(242.57 mm, 74.93 mm): Symbol #PWR26 [GND]
+    @(271.78 mm, 68.58 mm): Symbol #PWR26 [GND]
+[duplicate_reference]: Duplicate items #PWR3
+
+    ; error
+    @(21.59 mm, 58.42 mm): Symbol #PWR3 [VDD]
+    @(34.29 mm, 43.18 mm): Symbol #PWR3 [VDD]
+[duplicate_reference]: Duplicate items #PWR5
+
+    ; error
+    @(27.94 mm, 63.50 mm): Symbol #PWR5 [GND]
+    @(34.29 mm, 50.80 mm): Symbol #PWR5 [GND]
+[duplicate_reference]: Duplicate items #PWR4
+
+    ; error
+    @(41.91 mm, 63.50 mm): Symbol #PWR4 [GND]
+    @(29.21 mm, 97.79 mm): Symbol #PWR4 [GND]
+[duplicate_reference]: Duplicate items #PWR1
+
+    ; error
+    @(57.15 mm, 124.46 mm): Symbol #PWR1 [GND]
+    @(52.07 mm, 21.59 mm): Symbol #PWR1 [GND]
+[duplicate_reference]: Duplicate items #PWR2
+
+    ; error
+    @(69.85 mm, 121.92 mm): Symbol #PWR2 [GND]
+    @(31.75 mm, 25.40 mm): Symbol #PWR2 [GND]
+[duplicate_reference]: Duplicate items #PWR1
+
+    ; error
+    @(26.67 mm, 20.32 mm): Symbol #PWR1 [VDD]
+    @(57.15 mm, 124.46 mm): Symbol #PWR1 [GND]
+[duplicate_reference]: Duplicate items #PWR2
+
+    ; error
+    @(31.75 mm, 25.40 mm): Symbol #PWR2 [GND]
+    @(63.50 mm, 21.59 mm): Symbol #PWR2 [GND]
+[duplicate_reference]: Duplicate items #PWR3
+
+    ; error
+    @(34.29 mm, 43.18 mm): Symbol #PWR3 [VDD]
+    @(120.65 mm, 123.19 mm): Symbol #PWR3 [GND]
+[duplicate_reference]: Duplicate items #PWR4
+
+    ; error
+    @(34.29 mm, 45.72 mm): Symbol #PWR4 [VDD]
+    @(86.36 mm, 69.85 mm): Symbol #PWR4 [VDD]
+[duplicate_reference]: Duplicate items #PWR5
+
+    ; error
+    @(34.29 mm, 50.80 mm): Symbol #PWR5 [GND]
+    @(57.15 mm, 120.65 mm): Symbol #PWR5 [GND]
+[duplicate_reference]: Duplicate items #PWR6
+
+    ; error
+    @(34.29 mm, 53.34 mm): Symbol #PWR6 [GND]
+    @(85.09 mm, 113.03 mm): Symbol #PWR6 [GND]
+[duplicate_reference]: Duplicate items #PWR11
+
+    ; error
+    @(44.45 mm, 104.14 mm): Symbol #PWR11 [GND]
+    @(44.45 mm, 140.97 mm): Symbol #PWR11 [GND]
+[duplicate_reference]: Duplicate items #PWR12
+
+    ; error
+    @(46.99 mm, 104.14 mm): Symbol #PWR12 [GND]
+    @(90.17 mm, 140.97 mm): Symbol #PWR12 [GND]
+[duplicate_reference]: Duplicate items #PWR13
+
+    ; error
+    @(49.53 mm, 104.14 mm): Symbol #PWR13 [GND]
+    @(135.89 mm, 140.97 mm): Symbol #PWR13 [GND]
+[duplicate_reference]: Duplicate items #PWR14
+
+    ; error
+    @(52.07 mm, 104.14 mm): Symbol #PWR14 [GND]
+    @(38.10 mm, 148.59 mm): Symbol #PWR14 [GND]
+[duplicate_reference]: Duplicate items #PWR9
+
+    ; error
+    @(69.85 mm, 55.88 mm): Symbol #PWR9 [GND]
+    @(113.03 mm, 87.63 mm): Symbol #PWR9 [GND]
+[duplicate_reference]: Duplicate items #PWR15
+
+    ; error
+    @(82.55 mm, 38.10 mm): Symbol #PWR15 [GND]
+    @(38.10 mm, 153.67 mm): Symbol #PWR15 [GND]
+[duplicate_reference]: Duplicate items #PWR16
+
+    ; error
+    @(82.55 mm, 43.18 mm): Symbol #PWR16 [GND]
+    @(269.24 mm, 21.59 mm): Symbol #PWR16 [GND]
+[duplicate_reference]: Duplicate items #PWR8
+
+    ; error
+    @(82.55 mm, 53.34 mm): Symbol #PWR8 [GND]
+    @(144.78 mm, 41.91 mm): Symbol #PWR8 [GND]
+[duplicate_reference]: Duplicate items #PWR10
+
+    ; error
+    @(82.55 mm, 58.42 mm): Symbol #PWR10 [GND]
+    @(146.05 mm, 68.58 mm): Symbol #PWR10 [GND]
+[duplicate_reference]: Duplicate items #PWR22
+
+    ; error
+    @(95.25 mm, 27.94 mm): Symbol #PWR22 [GND]
+    @(304.80 mm, 113.03 mm): Symbol #PWR22 [GND]
+[duplicate_reference]: Duplicate items #PWR17
+
+    ; error
+    @(102.87 mm, 71.12 mm): Symbol #PWR17 [GND]
+    @(279.40 mm, 21.59 mm): Symbol #PWR17 [GND]
+[duplicate_reference]: Duplicate items #PWR18
+
+    ; error
+    @(105.41 mm, 71.12 mm): Symbol #PWR18 [GND]
+    @(289.56 mm, 26.67 mm): Symbol #PWR18 [GND]
+[duplicate_reference]: Duplicate items #PWR19
+
+    ; error
+    @(107.95 mm, 71.12 mm): Symbol #PWR19 [GND]
+    @(248.92 mm, 97.79 mm): Symbol #PWR19 [GND]
+[duplicate_reference]: Duplicate items #PWR21
+
+    ; error
+    @(120.65 mm, 25.40 mm): Symbol #PWR21 [GND]
+    @(172.72 mm, 99.06 mm): Symbol #PWR21 [GND]
+[duplicate_reference]: Duplicate items #PWR20
+
+    ; error
+    @(125.73 mm, 20.32 mm): Symbol #PWR20 [VDD]
+    @(173.99 mm, 74.93 mm): Symbol #PWR20 [GND]
+[duplicate_reference]: Duplicate items #PWR23
+
+    ; error
+    @(125.73 mm, 60.96 mm): Symbol #PWR23 [VDD]
+    @(226.06 mm, 55.88 mm): Symbol #PWR23 [GND]
+[duplicate_reference]: Duplicate items #PWR24
+
+    ; error
+    @(138.43 mm, 43.18 mm): Symbol #PWR24 [GND]
+    @(364.49 mm, 41.91 mm): Symbol #PWR24 [GND]
+[duplicate_reference]: Duplicate items #PWR25
+
+    ; error
+    @(138.43 mm, 58.42 mm): Symbol #PWR25 [GND]
+    @(326.39 mm, 97.79 mm): Symbol #PWR25 [GND]
+[duplicate_reference]: Duplicate items #PWR4
+
+    ; error
+    @(29.21 mm, 97.79 mm): Symbol #PWR4 [GND]
+    @(26.67 mm, 124.46 mm): Symbol #PWR4 [GND]
+[duplicate_reference]: Duplicate items #PWR14
+
+    ; error
+    @(38.10 mm, 148.59 mm): Symbol #PWR14 [GND]
+    @(175.26 mm, 63.50 mm): Symbol #PWR14 [GND]
+[duplicate_reference]: Duplicate items #PWR15
+
+    ; error
+    @(38.10 mm, 153.67 mm): Symbol #PWR15 [GND]
+    @(175.26 mm, 76.20 mm): Symbol #PWR15 [GND]
+[duplicate_reference]: Duplicate items #PWR11
+
+    ; error
+    @(44.45 mm, 140.97 mm): Symbol #PWR11 [GND]
+    @(54.61 mm, 165.10 mm): Symbol #PWR11 [GND]
+[duplicate_reference]: Duplicate items #PWR1
+
+    ; error
+    @(52.07 mm, 21.59 mm): Symbol #PWR1 [GND]
+    @(49.53 mm, 48.26 mm): Symbol #PWR1 [GND]
+[duplicate_reference]: Duplicate items #PWR5
+
+    ; error
+    @(62.23 mm, 90.17 mm): Symbol #PWR5 [VDD]
+    @(189.23 mm, 19.05 mm): Symbol #PWR5 [VDD]
+[duplicate_reference]: Duplicate items #PWR2
+
+    ; error
+    @(63.50 mm, 21.59 mm): Symbol #PWR2 [GND]
+    @(60.96 mm, 48.26 mm): Symbol #PWR2 [GND]
+[duplicate_reference]: Duplicate items #PWR3
+
+    ; error
+    @(74.93 mm, 26.67 mm): Symbol #PWR3 [GND]
+    @(76.20 mm, 53.34 mm): Symbol #PWR3 [GND]
+[duplicate_reference]: Duplicate items #PWR6
+
+    ; error
+    @(85.09 mm, 113.03 mm): Symbol #PWR6 [GND]
+    @(52.07 mm, 40.64 mm): Symbol #PWR6 [VDD]
+[duplicate_reference]: Duplicate items #PWR12
+
+    ; error
+    @(90.17 mm, 140.97 mm): Symbol #PWR12 [GND]
+    @(100.33 mm, 165.10 mm): Symbol #PWR12 [GND]
+[duplicate_reference]: Duplicate items #PWR10
+
+    ; error
+    @(113.03 mm, 100.33 mm): Symbol #PWR10 [VDD]
+    @(57.15 mm, 86.36 mm): Symbol #PWR10 [VDD]
+[duplicate_reference]: Duplicate items #PWR32
+
+    ; error
+    @(130.81 mm, 168.91 mm): Symbol #PWR32 [VDD]
+    @(234.95 mm, 87.63 mm): Symbol #PWR32 [GND]
+[duplicate_reference]: Duplicate items #PWR36
+
+    ; error
+    @(130.81 mm, 179.07 mm): Symbol #PWR36 [VDD]
+    @(242.57 mm, 105.41 mm): Symbol #PWR36 [GND]
+[duplicate_reference]: Duplicate items #PWR34
+
+    ; error
+    @(130.81 mm, 207.01 mm): Symbol #PWR34 [VDD]
+    @(233.68 mm, 105.41 mm): Symbol #PWR34 [GND]
+[duplicate_reference]: Duplicate items #PWR13
+
+    ; error
+    @(135.89 mm, 140.97 mm): Symbol #PWR13 [GND]
+    @(146.05 mm, 165.10 mm): Symbol #PWR13 [GND]
+[duplicate_reference]: Duplicate items #PWR37
+
+    ; error
+    @(135.89 mm, 184.15 mm): Symbol #PWR37 [GND]
+    @(205.74 mm, 43.18 mm): Symbol #PWR37 [GND]
+[duplicate_reference]: Duplicate items #PWR41
+
+    ; error
+    @(140.97 mm, 194.31 mm): Symbol #PWR41 [GND]
+    @(208.28 mm, 111.76 mm): Symbol #PWR41 [GND]
+[duplicate_reference]: Duplicate items #PWR8
+
+    ; error
+    @(144.78 mm, 41.91 mm): Symbol #PWR8 [GND]
+    @(78.74 mm, 127.00 mm): Symbol #PWR8 [GND]
+[duplicate_reference]: Duplicate items #PWR7
+
+    ; error
+    @(148.59 mm, 36.83 mm): Symbol #PWR7 [VDD]
+    @(62.23 mm, 71.12 mm): Symbol #PWR7 [VDD]
+[duplicate_reference]: Duplicate items #PWR19
+
+    ; error
+    @(248.92 mm, 97.79 mm): Symbol #PWR19 [GND]
+    @(177.80 mm, 88.90 mm): Symbol #PWR19 [GND]
+[duplicate_reference]: Duplicate items #PWR30
+
+    ; error
+    @(259.08 mm, 148.59 mm): Symbol #PWR30 [GND]
+    @(228.60 mm, 66.04 mm): Symbol #PWR30 [GND]
+[duplicate_reference]: Duplicate items #PWR16
+
+    ; error
+    @(269.24 mm, 21.59 mm): Symbol #PWR16 [GND]
+    @(182.88 mm, 76.20 mm): Symbol #PWR16 [GND]
+[duplicate_reference]: Duplicate items #PWR17
+
+    ; error
+    @(279.40 mm, 21.59 mm): Symbol #PWR17 [GND]
+    @(182.88 mm, 78.74 mm): Symbol #PWR17 [GND]
+[duplicate_reference]: Duplicate items #PWR20
+
+    ; error
+    @(281.94 mm, 90.17 mm): Symbol #PWR20 [VDD]
+    @(125.73 mm, 20.32 mm): Symbol #PWR20 [VDD]
+[duplicate_reference]: Duplicate items #PWR21
+
+    ; error
+    @(281.94 mm, 92.71 mm): Symbol #PWR21 [VDD]
+    @(191.77 mm, 74.93 mm): Symbol #PWR21 [GND]
+[duplicate_reference]: Duplicate items #PWR18
+
+    ; error
+    @(289.56 mm, 26.67 mm): Symbol #PWR18 [GND]
+    @(182.88 mm, 86.36 mm): Symbol #PWR18 [GND]
+[duplicate_reference]: Duplicate items #PWR22
+
+    ; error
+    @(304.80 mm, 113.03 mm): Symbol #PWR22 [GND]
+    @(220.98 mm, 55.88 mm): Symbol #PWR22 [GND]
+[duplicate_reference]: Duplicate items #PWR28
+
+    ; error
+    @(309.88 mm, 140.97 mm): Symbol #PWR28 [GND]
+    @(218.44 mm, 66.04 mm): Symbol #PWR28 [GND]
+[duplicate_reference]: Duplicate items #PWR25
+
+    ; error
+    @(326.39 mm, 97.79 mm): Symbol #PWR25 [GND]
+    @(264.16 mm, 68.58 mm): Symbol #PWR25 [GND]
+[duplicate_reference]: Duplicate items #PWR26
+
+    ; error
+    @(332.74 mm, 90.17 mm): Symbol #PWR26 [VDD]
+    @(242.57 mm, 74.93 mm): Symbol #PWR26 [GND]
+[duplicate_reference]: Duplicate items #PWR29
+
+    ; error
+    @(355.60 mm, 140.97 mm): Symbol #PWR29 [GND]
+    @(223.52 mm, 66.04 mm): Symbol #PWR29 [GND]
+[duplicate_reference]: Duplicate items #PWR24
+
+    ; error
+    @(364.49 mm, 41.91 mm): Symbol #PWR24 [GND]
+    @(231.14 mm, 55.88 mm): Symbol #PWR24 [GND]
+[duplicate_reference]: Duplicate items #PWR23
+
+    ; error
+    @(368.30 mm, 36.83 mm): Symbol #PWR23 [VDD]
+    @(219.71 mm, 69.85 mm): Symbol #PWR23 [VDD]
+[duplicate_reference]: Duplicate items #PWR9
+
+    ; error
+    @(151.13 mm, 63.50 mm): Symbol #PWR9 [VDD]
+    @(24.13 mm, 120.65 mm): Symbol #PWR9 [VDD]
+[duplicate_reference]: Duplicate items #PWR36
+
+    ; error
+    @(198.12 mm, 40.64 mm): Symbol #PWR36 [VDD]
+    @(130.81 mm, 179.07 mm): Symbol #PWR36 [VDD]
+[duplicate_reference]: Duplicate items #PWR27
+
+    ; error
+    @(236.22 mm, 60.96 mm): Symbol #PWR27 [VDD]
+    @(184.15 mm, 87.63 mm): Symbol #PWR27 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(50.80 mm, 104.14 mm): Symbol J3 [COMe_Type6]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 224.536 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 227.076 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 229.616 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 232.156 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 234.696 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 237.236 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 239.776 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 242.316 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 244.856 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 247.396 mm): Horizontal Wire, length 4.826 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.306 mm, 249.936 mm): Horizontal Wire, length 4.826 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(165.10 mm, 104.14 mm): Symbol J3 [COMe_Type6]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(279.40 mm, 104.14 mm): Symbol J3 [COMe_Type6]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(358.14 mm, 224.79 mm): Symbol U4 [LM61460AANRJRR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(358.14 mm, 369.57 mm): Symbol U6 [TPS22976DPUR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(368.30 mm, 281.94 mm): Symbol U5 [TPS56A37RPAR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(393.70 mm, 104.14 mm): Symbol J3 [COMe_Type6]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(429.26 mm, 372.11 mm): Symbol U7 [TPS22976DPUR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(511.81 mm, 279.40 mm): Symbol U1 [TPS552892RYQR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(85.09 mm, 80.01 mm): Symbol U12 [TUSB1046-DCI]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(171.45 mm, 209.55 mm): Symbol U20 [TPS65988DHRSHR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(304.80 mm, 80.01 mm): Symbol U16 [TUSB1046-DCI]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(92.71 mm, 99.06 mm): Symbol U24 [TUSB1142RNQR]
+[footprint_link_issues]: The current configuration does not include the footprint library 'anion_carrier'
+    ; warning
+    @(198.12 mm, 76.20 mm): Symbol U28 [TPS25751DREFR]
+
+***** Sheet /PCIE-MKEY/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(71.12 mm, 130.81 mm): Symbol U10 Pin 5 [VDDA, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(73.66 mm, 130.81 mm): Symbol U10 Pin 10 [VDDCLK, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(74.93 mm, 187.96 mm): Symbol #PWR12 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(95.25 mm, 31.75 mm): Symbol J8 Pin 50 [~{PERST}, Output, Line]
+    @(201.93 mm, 31.75 mm): Symbol J9 Pin 50 [~{PERST}, Output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(95.25 mm, 110.49 mm): Symbol J8 Pin 55 [REFCLKp, Output, Line]
+    @(90.17 mm, 144.78 mm): Symbol U10 Pin 12 [CLK0_P, Output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(95.25 mm, 113.03 mm): Symbol J8 Pin 53 [REFCLKn, Output, Line]
+    @(90.17 mm, 147.32 mm): Symbol U10 Pin 13 [CLK0_N, Output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(201.93 mm, 31.75 mm): Symbol J9 Pin 50 [~{PERST}, Output, Line]
+    @(101.60 mm, 67.31 mm): Symbol J10 Pin 52 [~{PERST0}, Output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(201.93 mm, 110.49 mm): Symbol J9 Pin 55 [REFCLKp, Output, Line]
+    @(90.17 mm, 154.94 mm): Symbol U10 Pin 17 [CLK1_N, Output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(201.93 mm, 113.03 mm): Symbol J9 Pin 53 [REFCLKn, Output, Line]
+    @(90.17 mm, 152.40 mm): Symbol U10 Pin 16 [CLK1_P, Output, Line]
+
+***** Sheet /EC / system/
+
+***** Sheet /PCIE-EKEY/
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(101.60 mm, 146.05 mm): Symbol J10 Pin 47 [REFCLKp0, Output, Line]
+    @(90.17 mm, 160.02 mm): Symbol U10 Pin 19 [CLK2_P, Output, Line]
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(101.60 mm, 148.59 mm): Symbol J10 Pin 49 [REFCLKn0, Output, Line]
+    @(90.17 mm, 162.56 mm): Symbol U10 Pin 20 [CLK2_N, Output, Line]
+
+***** Sheet /USB2-HUB/
+
+***** Sheet /EDP/
+
+***** Sheet /AUDIO/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(100.33 mm, 30.48 mm): Symbol U23 Pin 13 [AVDD, Power input, Line]
+
+***** Sheet /USB-C/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(148.59 mm, 158.75 mm): Symbol U20 Pin 13 [VBUS1, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(148.59 mm, 196.85 mm): Symbol U20 Pin 3 [VBUS2, Power input, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(224.79 mm, 212.09 mm): Symbol U21 Pin 3 [~{WP}/IO_{2}, Bidirectional, Line]
+    @(516.89 mm, 330.20 mm): Symbol #FLG14 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(224.79 mm, 214.63 mm): Symbol U21 Pin 7 [~{HOLD}/~{RESET}/IO_{3}, Bidirectional, Line]
+    @(516.89 mm, 330.20 mm): Symbol #FLG14 Pin 1 [Power output, Line]
+
+***** Sheet /USB-C 3 CHARGE/
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(69.85 mm, 111.76 mm): Symbol U24 Pin 22 [AEQENZ/SDA, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(185.42 mm, 76.20 mm): Symbol U28 Pin 26 [GPIO4/USB_P, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(185.42 mm, 78.74 mm): Symbol U28 Pin 27 [GPIO5/USB_N, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(210.82 mm, 93.98 mm): Symbol U28 Pin 7 [GPIO2, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(210.82 mm, 96.52 mm): Symbol U28 Pin 19 [GPIO3, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(210.82 mm, 99.06 mm): Symbol U28 Pin 37 [GPIO6, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(210.82 mm, 101.60 mm): Symbol U28 Pin 36 [GPIO7, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(210.82 mm, 104.14 mm): Symbol U28 Pin 13 [GPIO11, Bidirectional, Line]
+    @(567.69 mm, 330.20 mm): Symbol #FLG12 Pin 1 [Power output, Line]
+
+ ** ERC messages: 171  Errors 136  Warnings 35
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

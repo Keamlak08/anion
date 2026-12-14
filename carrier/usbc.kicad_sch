@@ -4439,6 +4439,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VDD"
 			(power global)
 			(pin_numbers
@@ -9591,7 +9706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "anion_carrier:Texas_RSH0056_VQFN-56_7x7mm"
 			(at 171.45 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -9827,12 +9942,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "05a90264-8794-51c9-98c5-2e4ffbfc26cd")
-		(property "Reference" "#PWR25"
+		(property "Reference" "#PWR231"
 			(at 326.39 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9892,7 +10007,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR25")
+					(reference "#PWR231")
 					(unit 1)
 				)
 			)
@@ -9929,7 +10044,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
 			(at 263.525 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10007,12 +10122,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c20ee18-549b-51f3-80ef-026c1eba0fc6")
-		(property "Reference" "#PWR39"
+		(property "Reference" "#PWR232"
 			(at 119.38 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -10072,7 +10187,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR39")
+					(reference "#PWR232")
 					(unit 1)
 				)
 			)
@@ -10190,7 +10305,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
 			(at 354.965 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10428,12 +10543,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fac40fb-f2aa-5434-a75f-f442ac60e0ca")
-		(property "Reference" "#PWR26"
+		(property "Reference" "#PWR233"
 			(at 332.74 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10493,7 +10608,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR26")
+					(reference "#PWR233")
 					(unit 1)
 				)
 			)
@@ -10575,6 +10690,85 @@
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
 					(reference "C151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 222.25 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "112ef706-835a-5f33-97fe-7520077c96b5")
+		(property "Reference" "R87"
+			(at 222.25 222.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 224.028 222.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 222.25 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 222.25 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4a85d43-3ab6-5068-b6b3-a43e76f16c47")
+		)
+		(pin "2"
+			(uuid "b54d46e8-b2dc-563f-91ca-f5d28a0c8e12")
+		)
+		(instances
+			(project "carrier"
+				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -10748,12 +10942,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "169125d6-76ab-5069-aa61-1bd35c7450de")
-		(property "Reference" "#PWR44"
+		(property "Reference" "#PWR234"
 			(at 127 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -10813,7 +11007,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR44")
+					(reference "#PWR234")
 					(unit 1)
 				)
 			)
@@ -10825,12 +11019,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "174a296a-b7e5-5232-86bb-adc7926a4a19")
-		(property "Reference" "#PWR51"
+		(property "Reference" "#PWR235"
 			(at 219.71 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10890,7 +11084,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR51")
+					(reference "#PWR235")
 					(unit 1)
 				)
 			)
@@ -10983,12 +11177,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "18c524e8-8f8e-5dc4-97f9-abf2a791af22")
-		(property "Reference" "#PWR57"
+		(property "Reference" "#PWR236"
 			(at 248.92 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -11048,7 +11242,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR57")
+					(reference "#PWR236")
 					(unit 1)
 				)
 			)
@@ -11060,12 +11254,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "19db2023-144c-50f1-947b-2b9b2000d1cb")
-		(property "Reference" "#PWR33"
+		(property "Reference" "#PWR237"
 			(at 138.43 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11125,7 +11319,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR33")
+					(reference "#PWR237")
 					(unit 1)
 				)
 			)
@@ -11162,7 +11356,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm"
 			(at 234.95 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -11475,12 +11669,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "24f0855d-81de-5c36-9342-a7c6f396d530")
-		(property "Reference" "#PWR41"
+		(property "Reference" "#PWR238"
 			(at 140.97 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -11540,7 +11734,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR41")
+					(reference "#PWR238")
 					(unit 1)
 				)
 			)
@@ -11552,12 +11746,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "2605acdf-133b-588c-8ca7-9e3ead858f17")
-		(property "Reference" "#PWR15"
+		(property "Reference" "#PWR239"
 			(at 44.45 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -11617,7 +11811,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR15")
+					(reference "#PWR239")
 					(unit 1)
 				)
 			)
@@ -11710,12 +11904,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "2deb260f-cb6a-532e-8ed9-8a408e550054")
-		(property "Reference" "#PWR21"
+		(property "Reference" "#PWR240"
 			(at 285.75 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11775,7 +11969,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR21")
+					(reference "#PWR240")
 					(unit 1)
 				)
 			)
@@ -12271,12 +12465,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "344134c3-28d7-5a8a-9505-a879561aee12")
-		(property "Reference" "#PWR29"
+		(property "Reference" "#PWR241"
 			(at 355.6 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12336,7 +12530,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR29")
+					(reference "#PWR241")
 					(unit 1)
 				)
 			)
@@ -12348,12 +12542,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "35625a9b-b197-5998-a003-ea85aec851aa")
-		(property "Reference" "#PWR38"
+		(property "Reference" "#PWR242"
 			(at 118.11 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -12413,7 +12607,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR38")
+					(reference "#PWR242")
 					(unit 1)
 				)
 			)
@@ -12587,12 +12781,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d2e390f-3015-5f7a-9981-68a9ed3f7855")
-		(property "Reference" "#PWR23"
+		(property "Reference" "#PWR243"
 			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12652,7 +12846,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR23")
+					(reference "#PWR243")
 					(unit 1)
 				)
 			)
@@ -12745,12 +12939,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "441b8212-7335-52db-a92b-86e301729b03")
-		(property "Reference" "#PWR8"
+		(property "Reference" "#PWR244"
 			(at 144.78 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12810,7 +13004,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR8")
+					(reference "#PWR244")
 					(unit 1)
 				)
 			)
@@ -12822,12 +13016,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "4462e7d3-7df0-538e-a9c1-3f1e62b0fd39")
-		(property "Reference" "#PWR56"
+		(property "Reference" "#PWR245"
 			(at 234.95 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -12887,7 +13081,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR56")
+					(reference "#PWR245")
 					(unit 1)
 				)
 			)
@@ -13705,12 +13899,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "56c5e279-2b4b-57c8-aada-1b067d1f52c4")
-		(property "Reference" "#PWR11"
+		(property "Reference" "#PWR246"
 			(at 44.45 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -13770,7 +13964,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR11")
+					(reference "#PWR246")
 					(unit 1)
 				)
 			)
@@ -13782,12 +13976,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "5eda8005-beed-5224-a8b0-c21dcb43a591")
-		(property "Reference" "#PWR58"
+		(property "Reference" "#PWR247"
 			(at 234.95 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13847,7 +14041,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR58")
+					(reference "#PWR247")
 					(unit 1)
 				)
 			)
@@ -13940,12 +14134,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "61467a58-65d6-5185-bdf1-ce6c06ca6521")
-		(property "Reference" "#PWR6"
+		(property "Reference" "#PWR248"
 			(at 85.09 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14005,7 +14199,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR6")
+					(reference "#PWR248")
 					(unit 1)
 				)
 			)
@@ -14017,12 +14211,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "63453bfe-b413-54af-9758-96fb5bfefeff")
-		(property "Reference" "#PWR7"
+		(property "Reference" "#PWR249"
 			(at 148.59 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -14082,7 +14276,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR7")
+					(reference "#PWR249")
 					(unit 1)
 				)
 			)
@@ -14094,12 +14288,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "640a665e-1808-5a8e-a52e-eb1949020bc9")
-		(property "Reference" "#PWR16"
+		(property "Reference" "#PWR250"
 			(at 269.24 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -14159,7 +14353,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR16")
+					(reference "#PWR250")
 					(unit 1)
 				)
 			)
@@ -14171,12 +14365,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "65266fda-34d6-57f1-a698-58ff182dad2d")
-		(property "Reference" "#PWR22"
+		(property "Reference" "#PWR251"
 			(at 304.8 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -14236,7 +14430,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR22")
+					(reference "#PWR251")
 					(unit 1)
 				)
 			)
@@ -14322,17 +14516,94 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 148.59 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "680c74b1-43a0-50b5-93c0-6e2817cd22b8")
+		(property "Reference" "#FLG010"
+			(at 148.59 156.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 148.59 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "159fec89-4005-5969-b869-c0a57c0e9688")
+		)
+		(instances
+			(project "carrier"
+				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 146.05 262.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b99fa86-fc67-56b8-81e0-c2fc6fc5842b")
-		(property "Reference" "#PWR50"
+		(property "Reference" "#PWR252"
 			(at 146.05 269.24 0)
 			(hide yes)
 			(show_name no)
@@ -14392,7 +14663,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR50")
+					(reference "#PWR252")
 					(unit 1)
 				)
 			)
@@ -14404,12 +14675,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c17ed03-9f20-5872-8ca2-a3784c290168")
-		(property "Reference" "#PWR36"
+		(property "Reference" "#PWR253"
 			(at 134.62 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -14469,7 +14740,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR36")
+					(reference "#PWR253")
 					(unit 1)
 				)
 			)
@@ -14481,12 +14752,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f77ebd2-422a-53dd-b572-dd224421f648")
-		(property "Reference" "#PWR10"
+		(property "Reference" "#PWR254"
 			(at 116.84 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14546,7 +14817,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR10")
+					(reference "#PWR254")
 					(unit 1)
 				)
 			)
@@ -14797,12 +15068,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "75f54195-c86b-58a2-af05-e9af7eec9330")
-		(property "Reference" "#PWR61"
+		(property "Reference" "#PWR255"
 			(at 161.29 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -14862,7 +15133,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR61")
+					(reference "#PWR255")
 					(unit 1)
 				)
 			)
@@ -15436,12 +15707,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "806a7c5b-d3b6-558a-ac06-e71c7af559c2")
-		(property "Reference" "#PWR59"
+		(property "Reference" "#PWR256"
 			(at 156.21 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -15501,7 +15772,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR59")
+					(reference "#PWR256")
 					(unit 1)
 				)
 			)
@@ -15538,7 +15809,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
 			(at 74.93 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -15699,12 +15970,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "888a6447-7a9f-5638-b01d-34f0b5a04acb")
-		(property "Reference" "#PWR31"
+		(property "Reference" "#PWR257"
 			(at 265.43 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -15764,7 +16035,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR31")
+					(reference "#PWR257")
 					(unit 1)
 				)
 			)
@@ -15801,7 +16072,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
 			(at 289.56 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -15906,7 +16177,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
 			(at 43.815 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -15984,12 +16255,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ec74a04-a6ce-5a15-bfb1-fb24fb73b81e")
-		(property "Reference" "#PWR18"
+		(property "Reference" "#PWR258"
 			(at 289.56 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -16049,7 +16320,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR18")
+					(reference "#PWR258")
 					(unit 1)
 				)
 			)
@@ -16142,12 +16413,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "93bbc88c-d7ea-5c2f-a5eb-0211a3fc995e")
-		(property "Reference" "#PWR5"
+		(property "Reference" "#PWR259"
 			(at 66.04 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -16207,7 +16478,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR5")
+					(reference "#PWR259")
 					(unit 1)
 				)
 			)
@@ -16244,7 +16515,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "anion_carrier:Texas_RNQ0040A_WQFN-40_4x6mm"
 			(at 304.8 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -16426,12 +16697,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "94e28342-9cfd-5641-a664-c011b08cd3df")
-		(property "Reference" "#PWR2"
+		(property "Reference" "#PWR260"
 			(at 63.5 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -16491,7 +16762,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR2")
+					(reference "#PWR260")
 					(unit 1)
 				)
 			)
@@ -16584,12 +16855,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "98676309-17e6-5cba-8879-69d505c2f088")
-		(property "Reference" "#PWR17"
+		(property "Reference" "#PWR261"
 			(at 279.4 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -16649,7 +16920,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR17")
+					(reference "#PWR261")
 					(unit 1)
 				)
 			)
@@ -16661,12 +16932,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "99c9bb48-4284-59c8-81b7-c6adf0785417")
-		(property "Reference" "#PWR13"
+		(property "Reference" "#PWR262"
 			(at 135.89 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -16726,7 +16997,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR13")
+					(reference "#PWR262")
 					(unit 1)
 				)
 			)
@@ -16981,12 +17252,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ff67d74-e1a0-5e01-8b16-1c1e976682fb")
-		(property "Reference" "#PWR14"
+		(property "Reference" "#PWR263"
 			(at 44.45 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17046,7 +17317,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR14")
+					(reference "#PWR263")
 					(unit 1)
 				)
 			)
@@ -17137,12 +17408,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4b3bb01-7da9-510f-9803-76a049ef5261")
-		(property "Reference" "#PWR4"
+		(property "Reference" "#PWR264"
 			(at 29.21 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -17202,7 +17473,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR4")
+					(reference "#PWR264")
 					(unit 1)
 				)
 			)
@@ -17239,7 +17510,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
 			(at 89.535 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -17396,12 +17667,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a83bc723-f2c5-50a7-9a6e-cc706974b467")
-		(property "Reference" "#PWR34"
+		(property "Reference" "#PWR265"
 			(at 134.62 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -17461,7 +17732,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR34")
+					(reference "#PWR265")
 					(unit 1)
 				)
 			)
@@ -17473,12 +17744,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa8fdcb9-cf66-5c59-81e4-2f177d3e2766")
-		(property "Reference" "#PWR43"
+		(property "Reference" "#PWR266"
 			(at 143.51 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -17538,7 +17809,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR43")
+					(reference "#PWR266")
 					(unit 1)
 				)
 			)
@@ -17550,12 +17821,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1164539-7142-5995-955c-e3175a88a84b")
-		(property "Reference" "#PWR42"
+		(property "Reference" "#PWR267"
 			(at 134.62 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -17615,7 +17886,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR42")
+					(reference "#PWR267")
 					(unit 1)
 				)
 			)
@@ -17708,12 +17979,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b224c21c-a19f-50ca-bc52-f700645ec4fc")
-		(property "Reference" "#PWR60"
+		(property "Reference" "#PWR268"
 			(at 158.75 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -17773,7 +18044,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR60")
+					(reference "#PWR268")
 					(unit 1)
 				)
 			)
@@ -17785,12 +18056,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6ccd914-cc95-5a9e-b900-680ffdf3e8eb")
-		(property "Reference" "#PWR35"
+		(property "Reference" "#PWR269"
 			(at 138.43 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -17850,7 +18121,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR35")
+					(reference "#PWR269")
 					(unit 1)
 				)
 			)
@@ -17862,12 +18133,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6d9ed6a-3ef7-5edf-862d-b99e742585f2")
-		(property "Reference" "#PWR1"
+		(property "Reference" "#PWR270"
 			(at 52.07 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -17927,7 +18198,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR1")
+					(reference "#PWR270")
 					(unit 1)
 				)
 			)
@@ -18020,12 +18291,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb7fd1a5-2775-561e-8f34-459aa56a0061")
-		(property "Reference" "#PWR54"
+		(property "Reference" "#PWR271"
 			(at 217.17 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -18085,7 +18356,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR54")
+					(reference "#PWR271")
 					(unit 1)
 				)
 			)
@@ -18363,7 +18634,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "anion_carrier:Texas_RNQ0040A_WQFN-40_4x6mm"
 			(at 85.09 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -18705,12 +18976,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c40f2601-8cd2-58eb-bc95-5b3befa2db9b")
-		(property "Reference" "#PWR19"
+		(property "Reference" "#PWR272"
 			(at 248.92 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -18770,7 +19041,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR19")
+					(reference "#PWR272")
 					(unit 1)
 				)
 			)
@@ -19102,12 +19373,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9869ab3-a23b-5e32-8207-f781a5177f21")
-		(property "Reference" "#PWR53"
+		(property "Reference" "#PWR273"
 			(at 217.17 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -19167,7 +19438,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR53")
+					(reference "#PWR273")
 					(unit 1)
 				)
 			)
@@ -19258,12 +19529,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca6dd00f-7046-5bc4-aa60-c615b17aee08")
-		(property "Reference" "#PWR40"
+		(property "Reference" "#PWR274"
 			(at 134.62 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -19323,7 +19594,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR40")
+					(reference "#PWR274")
 					(unit 1)
 				)
 			)
@@ -19573,17 +19844,94 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 148.59 196.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfcb146b-1698-5751-9047-4794c4b3cbf5")
+		(property "Reference" "#FLG011"
+			(at 148.59 194.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 148.59 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06b02544-c60c-5663-a1af-0413e908042a")
+		)
+		(instances
+			(project "carrier"
+				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
+					(reference "#FLG011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 364.49 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d2451583-ffdc-575b-88c6-888dfa3420e3")
-		(property "Reference" "#PWR24"
+		(property "Reference" "#PWR275"
 			(at 364.49 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19643,7 +19991,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR24")
+					(reference "#PWR275")
 					(unit 1)
 				)
 			)
@@ -19734,12 +20082,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "d51340d0-2521-5451-a84f-308d5d5d89c7")
-		(property "Reference" "#PWR28"
+		(property "Reference" "#PWR276"
 			(at 309.88 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -19799,7 +20147,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR28")
+					(reference "#PWR276")
 					(unit 1)
 				)
 			)
@@ -19915,7 +20263,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
 			(at 309.245 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -19993,12 +20341,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "da835718-2c33-5c74-aaf9-bf20a1f093ec")
-		(property "Reference" "#PWR20"
+		(property "Reference" "#PWR277"
 			(at 285.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -20058,7 +20406,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR20")
+					(reference "#PWR277")
 					(unit 1)
 				)
 			)
@@ -20226,17 +20574,17 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 222.25 219.71 180)
+		(at 222.25 224.79 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbc8ab38-a666-5953-8f99-5d748aac6dfd")
-		(property "Reference" "#PWR55"
-			(at 222.25 215.9 0)
+		(property "Reference" "#PWR278"
+			(at 222.25 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20247,7 +20595,7 @@
 			)
 		)
 		(property "Value" "3V3_ALW"
-			(at 222.25 223.266 0)
+			(at 222.25 228.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20257,7 +20605,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 219.71 0)
+			(at 222.25 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20268,7 +20616,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 219.71 0)
+			(at 222.25 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20279,7 +20627,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 219.71 0)
+			(at 222.25 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20295,7 +20643,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR55")
+					(reference "#PWR278")
 					(unit 1)
 				)
 			)
@@ -20628,12 +20976,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e510ee16-4bfc-560d-b4ce-ad3dd5035cf9")
-		(property "Reference" "#PWR30"
+		(property "Reference" "#PWR279"
 			(at 265.43 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -20693,7 +21041,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR30")
+					(reference "#PWR279")
 					(unit 1)
 				)
 			)
@@ -20786,12 +21134,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e913bc07-4ba5-5cb4-bd0d-881048c5a956")
-		(property "Reference" "#PWR37"
+		(property "Reference" "#PWR280"
 			(at 135.89 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20851,7 +21199,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR37")
+					(reference "#PWR280")
 					(unit 1)
 				)
 			)
@@ -20944,12 +21292,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb06eb42-a59f-516f-8dbb-fae9d1687915")
-		(property "Reference" "#PWR9"
+		(property "Reference" "#PWR281"
 			(at 106.68 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -21009,7 +21357,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR9")
+					(reference "#PWR281")
 					(unit 1)
 				)
 			)
@@ -21021,12 +21369,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee33def8-a06a-5b65-a437-9a8cba0b4e29")
-		(property "Reference" "#PWR12"
+		(property "Reference" "#PWR282"
 			(at 90.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -21086,7 +21434,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR12")
+					(reference "#PWR282")
 					(unit 1)
 				)
 			)
@@ -21260,12 +21608,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f43db1c0-fb7c-5b3d-8d07-9a55f060c485")
-		(property "Reference" "#PWR27"
+		(property "Reference" "#PWR283"
 			(at 264.16 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -21325,7 +21673,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR27")
+					(reference "#PWR283")
 					(unit 1)
 				)
 			)
@@ -21416,12 +21764,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8fb8ace-6558-54f6-be4e-2748ea66f108")
-		(property "Reference" "#PWR32"
+		(property "Reference" "#PWR284"
 			(at 134.62 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -21481,7 +21829,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR32")
+					(reference "#PWR284")
 					(unit 1)
 				)
 			)
@@ -21599,7 +21947,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
 			(at 135.255 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -21677,12 +22025,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc21847c-790d-5171-a310-a0052a28f396")
-		(property "Reference" "#PWR3"
+		(property "Reference" "#PWR285"
 			(at 74.93 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21742,7 +22090,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR3")
+					(reference "#PWR285")
 					(unit 1)
 				)
 			)
@@ -21754,12 +22102,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcc4f040-f29f-5224-ab63-c2dc60ae468f")
-		(property "Reference" "#PWR52"
+		(property "Reference" "#PWR286"
 			(at 201.93 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -21819,7 +22167,7 @@
 		(instances
 			(project "carrier"
 				(path "/f6ef1cf7-e202-4cf7-a9a2-de51d726791c/790f1398-d80c-56ab-8580-c1d9ee238823"
-					(reference "#PWR52")
+					(reference "#PWR286")
 					(unit 1)
 				)
 			)

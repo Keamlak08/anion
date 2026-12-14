@@ -1805,7 +1805,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 0 -10.16 90)
 				(length 5.08) hide
 				(name "EPAD"
