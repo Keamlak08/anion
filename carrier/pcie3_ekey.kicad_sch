@@ -2482,7 +2482,7 @@
 		)
 		(uuid "0ee70552-2ed5-57b1-a6ff-7387e6251700")
 	)
-	(hierarchical_label "PCIE_TX4_P"
+	(hierarchical_label "PCIE_TX4_N"
 		(shape input)
 		(at 101.6 77.47 180)
 		(effects
@@ -2548,7 +2548,7 @@
 		)
 		(uuid "91a77294-2c69-5e3b-ba32-28021e3bc495")
 	)
-	(hierarchical_label "PCIE_TX4_N"
+	(hierarchical_label "PCIE_TX4_P"
 		(shape input)
 		(at 101.6 80.01 180)
 		(effects
