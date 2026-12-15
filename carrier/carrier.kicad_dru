@@ -5,6 +5,7 @@
 (rule "pair skew"
   (condition "A.inDiffPair('*') && (A.hasNetclass('PCIE_85') || A.hasNetclass('USB_90') || A.hasNetclass('DP_100'))")
   (constraint skew (max 0.13mm))
+  (constraint diff_pair_gap (min 0.1mm) (max 0.7mm))
   (constraint max_uncoupled (max 3mm)))
 
 # usb 2 only needs to be within 1 mm
