@@ -501,7 +501,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.4mm_EP2.4x2.4mm"
+			(property "Footprint" "Package_DFN_QFN:WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8550,7 +8550,7 @@
 			)
 		)
 		(property "Value" "3V3_SW"
-			(at 92.71 194.31 0)
+			(at 92.71 194.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

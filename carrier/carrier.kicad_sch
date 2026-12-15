@@ -14116,10 +14116,6 @@
 		(uuid "c4a875e3-44b3-5c29-9535-edb925b372da")
 	)
 	(no_connect
-		(at 171.45 93.98)
-		(uuid "c4de7896-76cd-5d86-aaca-580e672fdd5f")
-	)
-	(no_connect
 		(at 171.45 76.2)
 		(uuid "c4f4223c-f618-5071-b4e6-54015d65adc7")
 	)
@@ -14482,6 +14478,16 @@
 			(type default)
 		)
 		(uuid "05b1d2e1-c0dd-58ac-b3b5-de90adb8be55")
+	)
+	(wire
+		(pts
+			(xy 162.56 252.73) (xy 157.48 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05d07639-010f-5672-a6af-df26bff0cbf6")
 	)
 	(wire
 		(pts
@@ -15155,6 +15161,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 353.06) (xy 195.58 353.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dcc6a3c-d8ee-5e7f-9951-e2eea4f16e9d")
+	)
+	(wire
+		(pts
 			(xy 73.66 236.22) (xy 78.74 236.22)
 		)
 		(stroke
@@ -15312,6 +15328,16 @@
 			(type default)
 		)
 		(uuid "24cb3e80-250f-5742-af83-abeeac4bdbba")
+	)
+	(wire
+		(pts
+			(xy 154.94 330.2) (xy 149.86 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "255d51db-ba30-5d4a-844a-a875c96d5cbc")
 	)
 	(wire
 		(pts
@@ -15592,6 +15618,26 @@
 			(type default)
 		)
 		(uuid "33a0fae5-2f39-54b6-8b7f-4cf7d5e75e33")
+	)
+	(wire
+		(pts
+			(xy 200.66 342.9) (xy 195.58 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3456134b-3dd4-56ef-ac72-0ca9ff192f7c")
+	)
+	(wire
+		(pts
+			(xy 200.66 340.36) (xy 195.58 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "345a9773-a810-50fa-9f76-39d37ac08ef2")
 	)
 	(wire
 		(pts
@@ -18245,6 +18291,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 347.98) (xy 195.58 347.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "945ea4f2-6c99-5b49-bf22-ede1fd65fb55")
+	)
+	(wire
+		(pts
 			(xy 154.94 327.66) (xy 149.86 327.66)
 		)
 		(stroke
@@ -18602,6 +18658,16 @@
 			(type default)
 		)
 		(uuid "a33edcbf-6290-5b5e-b52c-f4ed4974e1bc")
+	)
+	(wire
+		(pts
+			(xy 154.94 332.74) (xy 149.86 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a362c7b5-08a4-589a-81fc-93dab7aaed7e")
 	)
 	(wire
 		(pts
@@ -19005,6 +19071,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 345.44) (xy 195.58 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2413e5a-5065-594d-b78c-a48f11032c43")
+	)
+	(wire
+		(pts
 			(xy 57.15 149.86) (xy 62.23 149.86)
 		)
 		(stroke
@@ -19322,6 +19398,16 @@
 			(type default)
 		)
 		(uuid "beabe8cb-482f-50cd-86bf-754c828ab203")
+	)
+	(wire
+		(pts
+			(xy 171.45 93.98) (xy 182.88 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf4c94aa-bc7e-5d1c-b9da-3c99566c48f9")
 	)
 	(wire
 		(pts
@@ -20522,6 +20608,16 @@
 			(type default)
 		)
 		(uuid "ec38c61b-172c-540b-9282-17a1fb634575")
+	)
+	(wire
+		(pts
+			(xy 200.66 350.52) (xy 195.58 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec92273c-a359-50b6-a1f2-d74b02d607ea")
 	)
 	(wire
 		(pts
@@ -22436,6 +22532,16 @@
 		)
 		(uuid "3553e82a-ccaa-51b1-9310-1002aa34245a")
 	)
+	(label "CAM_USB_P"
+		(at 195.58 340.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "363ba6a8-3b6a-59cd-9c24-40fbd00e6a91")
+	)
 	(label "EDP_AUX_N"
 		(at 157.48 247.65 180)
 		(effects
@@ -22926,6 +23032,16 @@
 		)
 		(uuid "66c8d0ed-41e2-5a2a-a59e-93a1a7cbfa2b")
 	)
+	(label "EC_SDA"
+		(at 195.58 353.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67e7e73d-60af-5bde-9191-c192823bde41")
+	)
 	(label "EC_SCL"
 		(at 270.51 312.42 180)
 		(effects
@@ -23056,7 +23172,7 @@
 		)
 		(uuid "7d141f4e-bbd4-5913-8928-10bb09dfac52")
 	)
-	(label "EC_SCL"
+	(label "CAM_USB_P"
 		(at 149.86 325.12 180)
 		(effects
 			(font
@@ -23095,6 +23211,16 @@
 			(justify left bottom)
 		)
 		(uuid "7e42122f-028d-5cfb-bf3e-f076c0b334d4")
+	)
+	(label "CAM_USB_N"
+		(at 195.58 342.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e5d6fe1-7612-585f-8df2-dde325a1e39e")
 	)
 	(label "USB_SSTX2_N"
 		(at 270.51 360.68 180)
@@ -23176,6 +23302,16 @@
 		)
 		(uuid "8541705c-43a9-5434-a6b2-4d443bac63eb")
 	)
+	(label "EC_SCL"
+		(at 195.58 350.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "87cfed35-7ca0-5155-85ed-f19fad71bb28")
+	)
 	(label "PEG_RX1_P"
 		(at 35.56 360.68 180)
 		(effects
@@ -23255,6 +23391,16 @@
 			(justify right bottom)
 		)
 		(uuid "8d87a9ee-36bc-5e2c-ab18-ce5ceef94931")
+	)
+	(label "MIC_USB_N"
+		(at 149.86 332.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8dc78f2d-baae-5f6d-a524-531749aa514e")
 	)
 	(label "DDI1_PAIR1_P"
 		(at 270.51 241.3 180)
@@ -23576,6 +23722,16 @@
 		)
 		(uuid "a5360a4d-df78-57d3-a571-4b5f6105fb8b")
 	)
+	(label "MIC_USB_N"
+		(at 195.58 347.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7112e31-b4e0-5090-9e27-e013f77d2ec4")
+	)
 	(label "DDI3_PAIR2_P"
 		(at 267.97 149.86 180)
 		(effects
@@ -23595,6 +23751,16 @@
 			(justify right bottom)
 		)
 		(uuid "ab7ea398-8e9f-532d-becb-679403d1b36b")
+	)
+	(label "EDP_BKLT_EN"
+		(at 157.48 252.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac35e750-a8c1-5dad-890d-e9acaf2ef18f")
 	)
 	(label "DDI3_PAIR0_P"
 		(at 267.97 132.08 180)
@@ -23776,6 +23942,16 @@
 		)
 		(uuid "bfd92aab-af92-5033-a0d8-46b9d9057c83")
 	)
+	(label "MIC_USB_P"
+		(at 149.86 330.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c0ebf2c6-9843-569d-baa3-ed0ee49400b4")
+	)
 	(label "EDP_TX1_P"
 		(at 151.13 78.74 180)
 		(effects
@@ -23805,6 +23981,16 @@
 			(justify right bottom)
 		)
 		(uuid "c3a64e50-74eb-567a-a1f6-8447630f23d4")
+	)
+	(label "EDP_BKLT_EN"
+		(at 182.88 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7209dbe-5161-54cc-a2a2-d7437c92ba39")
 	)
 	(label "USB_SSTX1_N"
 		(at 290.83 48.26 0)
@@ -24386,7 +24572,7 @@
 		)
 		(uuid "f3e02926-38d3-5710-951b-0cb118b39ed0")
 	)
-	(label "EC_SDA"
+	(label "CAM_USB_N"
 		(at 149.86 327.66 180)
 		(effects
 			(font
@@ -24475,6 +24661,16 @@
 			(justify right bottom)
 		)
 		(uuid "fee6d384-079d-550b-88df-7fcd78f0dc36")
+	)
+	(label "MIC_USB_P"
+		(at 195.58 345.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ff7f9dcf-77ce-5686-9453-2aa1e91022a8")
 	)
 	(label "PCIE_RX3_P"
 		(at 182.88 40.64 0)
@@ -51417,6 +51613,105 @@
 		)
 	)
 	(sheet
+		(at 200.66 337.82)
+		(size 30.48 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4ff994ab-0b8f-5577-b8b9-f6e6ed2b2187")
+		(property "Sheetname" "CAMERA"
+			(at 200.66 337.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "camera.kicad_sch"
+			(at 200.66 356.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CAM_USB_P" bidirectional
+			(at 200.66 340.36 180)
+			(uuid "52f95ce7-64b7-5cd3-9633-cc212bc594be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_USB_N" bidirectional
+			(at 200.66 342.9 180)
+			(uuid "1cced741-715e-5ec1-bd99-41a8f1bb4f66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_USB_P" bidirectional
+			(at 200.66 345.44 180)
+			(uuid "9e787db6-50de-5ca0-a8c2-8e3cf9b87dfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_USB_N" bidirectional
+			(at 200.66 347.98 180)
+			(uuid "12b298d1-6eef-56d5-920c-94ecba6570b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EC_SCL" bidirectional
+			(at 200.66 350.52 180)
+			(uuid "4edec6d2-12b5-577c-931a-67a1b0483fb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EC_SDA" bidirectional
+			(at 200.66 353.06 180)
+			(uuid "794c859a-a995-581c-ac4e-b052b0471bd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(sheet
 		(at 43.18 220.98)
 		(size 30.48 40.64)
 		(exclude_from_sim no)
@@ -52363,7 +52658,7 @@
 	)
 	(sheet
 		(at 154.94 312.42)
-		(size 30.48 17.78)
+		(size 30.48 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -52388,7 +52683,7 @@
 			)
 		)
 		(property "Sheetfile" "usb2_hub.kicad_sch"
-			(at 154.94 330.962 0)
+			(at 154.94 336.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52398,7 +52693,7 @@
 				(justify left top)
 			)
 		)
-		(pin "EC_SCL" bidirectional
+		(pin "CAM_USB_P" bidirectional
 			(at 154.94 325.12 180)
 			(uuid "fe4ec363-89be-5247-8214-f65d09080352")
 			(effects
@@ -52408,7 +52703,7 @@
 				(justify left)
 			)
 		)
-		(pin "EC_SDA" bidirectional
+		(pin "CAM_USB_N" bidirectional
 			(at 154.94 327.66 180)
 			(uuid "1d499b22-1547-57a6-acee-a01678fe338b")
 			(effects
@@ -52498,10 +52793,30 @@
 				(justify right)
 			)
 		)
+		(pin "MIC_USB_P" bidirectional
+			(at 154.94 330.2 180)
+			(uuid "25562836-ad97-5484-9125-8bf1f90b0ea8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_USB_N" bidirectional
+			(at 154.94 332.74 180)
+			(uuid "60b4aa13-5553-55d9-9689-49c78296b252")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(sheet
 		(at 162.56 222.25)
-		(size 30.48 30.48)
+		(size 30.48 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -52527,7 +52842,7 @@
 			)
 		)
 		(property "Sheetfile" "edp.kicad_sch"
-			(at 162.56 253.31 0)
+			(at 162.56 255.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52640,6 +52955,16 @@
 		(pin "EDP_HPD" output
 			(at 162.56 250.19 180)
 			(uuid "11f461a3-cd37-5a13-abcc-9bfd3e4ceda1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EDP_BKLT_EN" input
+			(at 162.56 252.73 180)
+			(uuid "62ee47e4-e308-5f40-9ce8-f2d613ec9d2e")
 			(effects
 				(font
 					(size 1.27 1.27)
