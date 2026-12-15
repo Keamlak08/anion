@@ -1,0 +1,36 @@
+(version 1)
+# anion carrier custom rules. board setup holds the jlc minimums, these add the signal stuff on top
+
+# pcie gen4 / usb3 / dp: 5 mil inside a pair, keep the uncoupled bits short
+(rule "pair skew"
+  (condition "A.inDiffPair('*') && (A.hasNetclass('PCIE_85') || A.hasNetclass('USB_90') || A.hasNetclass('DP_100'))")
+  (constraint skew (max 0.13mm))
+  (constraint max_uncoupled (max 3mm)))
+
+# usb 2 only needs to be within 1 mm
+(rule "usb2 skew"
+  (condition "A.inDiffPair('*') && A.hasNetclass('USB_90') && !(A.NetName == '/USB_SS*')")
+  (constraint skew (max 1mm)))
+
+# high speed stays on the outer layers over solid gnd (L2 / L5), only via through when it has to
+(rule "hs layers"
+  (condition "A.hasNetclass('PCIE_85') || A.hasNetclass('DP_100') || A.NetName == '/USB_SS*' || A.NetName == '*/P?_TX?*' || A.NetName == '*/P?_RX?*'")
+  (layer inner)
+  (constraint assertion "A.Type != 'Track'"))
+
+# 20 V vbus + battery: a little more room
+(rule "hv clearance"
+  (condition "A.hasNetclass('PWR_HI') && A.Type != 'Pad' && B.Type != 'Zone'")
+  (constraint clearance (min 0.2mm)))
+
+# board edge: 0.3 mm everywhere (board setup floor is 0.2 so the usb-c rule below can go lower)
+(rule "edge"
+  (constraint edge_clearance (min 0.3mm)))
+
+# connector bodies: the usb-c and COMe footprints have their own pegs close to pads, that's by design
+(rule "usb-c pegs"
+  (condition "A.memberOfFootprint('J1[678]') || B.memberOfFootprint('J1[678]')")
+  (constraint edge_clearance (min 0.2mm)))
+(rule "come pegs"
+  (condition "A.memberOfFootprint('J3') && B.memberOfFootprint('J3')")
+  (constraint hole_clearance (min 0.15mm)))

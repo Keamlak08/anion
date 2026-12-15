@@ -7285,6 +7285,16 @@
 			)
 		)
 	)
+	(label "P3_CTX1_N"
+		(at 66.67 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08d5cd6a-1002-5a15-b846-a88cc0c32630")
+	)
 	(label "P3_SS_EN"
 		(at 59.69 114.3 0)
 		(effects
@@ -7324,6 +7334,16 @@
 			(justify left bottom)
 		)
 		(uuid "1f408f28-1a00-5906-9e71-2bb695a1c7a5")
+	)
+	(label "P3_CTX2_N"
+		(at 66.67 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29c382f1-2c3d-5b67-99ce-da3d59618962")
 	)
 	(label "PD3_LDO3V3"
 		(at 236.22 111.76 0)
@@ -7395,6 +7415,16 @@
 		)
 		(uuid "45eb0173-0e8a-5f42-b994-ae2ef39144c2")
 	)
+	(label "P3_SSRXC_P"
+		(at 118.11 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5113fcc3-578f-581c-b530-a2f15e558af7")
+	)
 	(label "P3_CC2"
 		(at 165.1 71.12 180)
 		(effects
@@ -7424,6 +7454,16 @@
 			(justify left bottom)
 		)
 		(uuid "60e94725-3804-56ed-a016-2308aef6b9b2")
+	)
+	(label "P3_CTX2_P"
+		(at 66.67 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c845540-164c-5e9b-ae64-aeb744c2cc3f")
 	)
 	(label "P3_RX2_N"
 		(at 128.27 152.4 180)
@@ -7604,6 +7644,26 @@
 			(justify left bottom)
 		)
 		(uuid "f1fd1674-8428-5fab-b3d5-4ded6fdc2b56")
+	)
+	(label "P3_CTX1_P"
+		(at 66.67 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f333c228-39f2-5df7-960d-393d6adaa5bc")
+	)
+	(label "P3_SSRXC_N"
+		(at 118.11 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "feb5291a-c301-519f-bf8c-16a5bc35aede")
 	)
 	(hierarchical_label "PD_IRQ#"
 		(shape output)

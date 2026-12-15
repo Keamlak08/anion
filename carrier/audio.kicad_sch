@@ -3634,6 +3634,46 @@
 			)
 		)
 	)
+	(label "SPK_L_P"
+		(at 125.04 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5693486d-42c1-5fd2-acf6-6835d60f61c4")
+	)
+	(label "SPK_L_N"
+		(at 125.04 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64e7b818-7022-5cb8-9057-99d53682309e")
+	)
+	(label "SPK_R_N"
+		(at 125.04 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b32969f-c639-5167-bd66-75f71b7f1059")
+	)
+	(label "SPK_R_P"
+		(at 125.04 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dde506a3-8328-5ebc-9378-3c547d5f439f")
+	)
 	(hierarchical_label "EC_SDA"
 		(shape bidirectional)
 		(at 125.73 66.04 0)
