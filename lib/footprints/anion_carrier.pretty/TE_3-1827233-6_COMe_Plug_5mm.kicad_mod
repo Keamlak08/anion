@@ -481,5 +481,5 @@
   (pad "" np_thru_hole circle (at 28.850006 6.000001) (size 0.899922 0.899922) (drill 0.899922) (layers))
   (pad "" np_thru_hole circle (at -28.850006 6.000001) (size 1.6002 1.6002) (drill 1.6002) (layers))
   (pad "" np_thru_hole circle (at 28.850006 -6.000001) (size 0.899922 0.899922) (drill 0.899922) (layers))
-  (model "${KIPRJMOD}/../lib/3dmodels/TE_3-1827233-6.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+  (model "${KIPRJMOD}/../lib/3dmodels/TE_3-1827233-6.step" (offset (xyz 0 0 4.45)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

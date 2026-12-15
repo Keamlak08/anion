@@ -4055,7 +4055,7 @@
 				)
 				(uuid "b3545e90-f614-559f-9d31-e63f4b249bc5")
 			)
-			(table_cell "SSD0, COMe pcie lanes 0-3, gen4 x4"
+			(table_cell "SSD1, COMe pcie lanes 0-3, gen4 x4 (AB rows exit to the hinge side)"
 				(exclude_from_sim no)
 				(at 224.028 132.461 0)
 				(size 55.88 3.175)
@@ -4089,7 +4089,7 @@
 				)
 				(uuid "d6682f7d-27c8-523b-811d-867be430a0fb")
 			)
-			(table_cell "SSD1, COMe PEG lanes 0-3, gen4 x4"
+			(table_cell "SSD0, COMe PEG lanes 0-3, gen4 x4 (CD rows exit to the front)"
 				(exclude_from_sim no)
 				(at 224.028 135.636 0)
 				(size 55.88 3.175)
@@ -4327,7 +4327,7 @@
 				)
 				(uuid "b3488c61-f93f-556b-8136-b21fee513069")
 			)
-			(table_cell "m.2 sockets still to pick (no stock fp)"
+			(table_cell "TE 2199119 3.2 mm sockets, custom fp"
 				(exclude_from_sim no)
 				(at 224.028 157.861 0)
 				(size 55.88 3.175)
@@ -4437,7 +4437,7 @@
 		)
 		(uuid "131549ad-34e7-547d-8ea9-8570a4321c86")
 	)
-	(hierarchical_label "PCIE_RX0_N"
+	(hierarchical_label "PEG_RX0_N"
 		(shape output)
 		(at 90.17 49.53 180)
 		(effects
@@ -4448,7 +4448,7 @@
 		)
 		(uuid "1b5da4d4-7823-57ae-a91d-d18a5549c37e")
 	)
-	(hierarchical_label "PCIE_RX2_P"
+	(hierarchical_label "PEG_RX2_P"
 		(shape output)
 		(at 90.17 67.31 180)
 		(effects
@@ -4459,7 +4459,7 @@
 		)
 		(uuid "21406677-b306-548c-954e-28b36016b690")
 	)
-	(hierarchical_label "PCIE_TX0_P"
+	(hierarchical_label "PEG_TX0_P"
 		(shape input)
 		(at 90.17 41.91 180)
 		(effects
@@ -4470,7 +4470,7 @@
 		)
 		(uuid "26a207f7-cb7a-5913-b281-f2b75c6f2083")
 	)
-	(hierarchical_label "PCIE_RX1_N"
+	(hierarchical_label "PEG_RX1_N"
 		(shape output)
 		(at 90.17 59.69 180)
 		(effects
@@ -4481,7 +4481,7 @@
 		)
 		(uuid "3d6a6837-cefe-528c-9397-6b3d588acf01")
 	)
-	(hierarchical_label "PEG_TX0_N"
+	(hierarchical_label "PCIE_TX0_N"
 		(shape input)
 		(at 196.85 44.45 180)
 		(effects
@@ -4492,7 +4492,7 @@
 		)
 		(uuid "43a4051a-efb0-5200-912d-4726b36df6bf")
 	)
-	(hierarchical_label "PCIE_TX2_N"
+	(hierarchical_label "PEG_TX2_N"
 		(shape input)
 		(at 90.17 64.77 180)
 		(effects
@@ -4514,7 +4514,7 @@
 		)
 		(uuid "4fe21149-c02c-5521-9ea8-8ed4be0b126c")
 	)
-	(hierarchical_label "PEG_RX2_N"
+	(hierarchical_label "PCIE_RX2_N"
 		(shape output)
 		(at 196.85 69.85 180)
 		(effects
@@ -4525,7 +4525,7 @@
 		)
 		(uuid "5546f864-b8bb-5e29-a5ef-e04c8d2e6506")
 	)
-	(hierarchical_label "PEG_RX1_N"
+	(hierarchical_label "PCIE_RX1_N"
 		(shape output)
 		(at 196.85 59.69 180)
 		(effects
@@ -4536,7 +4536,7 @@
 		)
 		(uuid "57f8e116-d8e8-5093-9705-caf84d4e4f72")
 	)
-	(hierarchical_label "PCIE_TX0_N"
+	(hierarchical_label "PEG_TX0_N"
 		(shape input)
 		(at 90.17 44.45 180)
 		(effects
@@ -4558,7 +4558,7 @@
 		)
 		(uuid "651952bb-dfe1-5797-b0df-dccc0bff4b92")
 	)
-	(hierarchical_label "PEG_TX1_P"
+	(hierarchical_label "PCIE_TX1_P"
 		(shape input)
 		(at 196.85 52.07 180)
 		(effects
@@ -4569,7 +4569,7 @@
 		)
 		(uuid "66d3456d-9aeb-5ce6-9944-4029373e4d19")
 	)
-	(hierarchical_label "PCIE_RX3_N"
+	(hierarchical_label "PEG_RX3_N"
 		(shape output)
 		(at 90.17 80.01 180)
 		(effects
@@ -4580,7 +4580,7 @@
 		)
 		(uuid "674a0208-3a62-5631-951d-0b6a6ce7f5e7")
 	)
-	(hierarchical_label "PCIE_TX3_P"
+	(hierarchical_label "PEG_TX3_P"
 		(shape input)
 		(at 90.17 72.39 180)
 		(effects
@@ -4591,7 +4591,7 @@
 		)
 		(uuid "6fc42fe6-068e-5cfe-9028-dc9552427e29")
 	)
-	(hierarchical_label "PEG_RX3_P"
+	(hierarchical_label "PCIE_RX3_P"
 		(shape output)
 		(at 196.85 77.47 180)
 		(effects
@@ -4613,7 +4613,7 @@
 		)
 		(uuid "76806066-9342-53b5-a815-dbb8d06a6285")
 	)
-	(hierarchical_label "PCIE_RX3_P"
+	(hierarchical_label "PEG_RX3_P"
 		(shape output)
 		(at 90.17 77.47 180)
 		(effects
@@ -4646,7 +4646,7 @@
 		)
 		(uuid "846dc317-5f9a-5e0e-af46-b8bebe05fce5")
 	)
-	(hierarchical_label "PEG_TX2_N"
+	(hierarchical_label "PCIE_TX2_N"
 		(shape input)
 		(at 196.85 64.77 180)
 		(effects
@@ -4657,7 +4657,7 @@
 		)
 		(uuid "8f53db76-1cf7-5dd6-a6c0-a4ae1013032d")
 	)
-	(hierarchical_label "PEG_RX3_N"
+	(hierarchical_label "PCIE_RX3_N"
 		(shape output)
 		(at 196.85 80.01 180)
 		(effects
@@ -4668,7 +4668,7 @@
 		)
 		(uuid "9439f8df-2df6-5911-95ec-5e950892b7e6")
 	)
-	(hierarchical_label "PEG_RX1_P"
+	(hierarchical_label "PCIE_RX1_P"
 		(shape output)
 		(at 196.85 57.15 180)
 		(effects
@@ -4679,7 +4679,7 @@
 		)
 		(uuid "9a7d2918-e9cd-5d29-9bc4-879f1700b579")
 	)
-	(hierarchical_label "PCIE_TX1_N"
+	(hierarchical_label "PEG_TX1_N"
 		(shape input)
 		(at 90.17 54.61 180)
 		(effects
@@ -4690,7 +4690,7 @@
 		)
 		(uuid "a493abd1-0597-5784-bc42-da78c0d625b2")
 	)
-	(hierarchical_label "PCIE_TX3_N"
+	(hierarchical_label "PEG_TX3_N"
 		(shape input)
 		(at 90.17 74.93 180)
 		(effects
@@ -4701,7 +4701,7 @@
 		)
 		(uuid "a93a5091-1474-5d46-9485-e994e10bee4d")
 	)
-	(hierarchical_label "PEG_TX0_P"
+	(hierarchical_label "PCIE_TX0_P"
 		(shape input)
 		(at 196.85 41.91 180)
 		(effects
@@ -4712,7 +4712,7 @@
 		)
 		(uuid "a942ff35-6ae0-5304-91b6-43ab89560691")
 	)
-	(hierarchical_label "PCIE_RX1_P"
+	(hierarchical_label "PEG_RX1_P"
 		(shape output)
 		(at 90.17 57.15 180)
 		(effects
@@ -4723,7 +4723,7 @@
 		)
 		(uuid "af694352-f247-55ed-81b8-12fad6d3ab83")
 	)
-	(hierarchical_label "PEG_RX0_N"
+	(hierarchical_label "PCIE_RX0_N"
 		(shape output)
 		(at 196.85 49.53 180)
 		(effects
@@ -4734,7 +4734,7 @@
 		)
 		(uuid "b64a9c43-5c7b-5e12-be6b-3f6186c0f3d0")
 	)
-	(hierarchical_label "PEG_RX2_P"
+	(hierarchical_label "PCIE_RX2_P"
 		(shape output)
 		(at 196.85 67.31 180)
 		(effects
@@ -4745,7 +4745,7 @@
 		)
 		(uuid "c2a3e408-0218-5471-ab1f-48ad36d04171")
 	)
-	(hierarchical_label "PCIE_TX2_P"
+	(hierarchical_label "PEG_TX2_P"
 		(shape input)
 		(at 90.17 62.23 180)
 		(effects
@@ -4756,7 +4756,7 @@
 		)
 		(uuid "c51a0d3a-5c43-52dc-8d9e-0ef2e47d3614")
 	)
-	(hierarchical_label "PEG_TX3_N"
+	(hierarchical_label "PCIE_TX3_N"
 		(shape input)
 		(at 196.85 74.93 180)
 		(effects
@@ -4767,7 +4767,7 @@
 		)
 		(uuid "c5225e60-9f0e-51a6-a119-f0e4f14f4b56")
 	)
-	(hierarchical_label "PEG_TX2_P"
+	(hierarchical_label "PCIE_TX2_P"
 		(shape input)
 		(at 196.85 62.23 180)
 		(effects
@@ -4778,7 +4778,7 @@
 		)
 		(uuid "cb213ace-3180-5cc6-9711-756f2a39e24a")
 	)
-	(hierarchical_label "PEG_RX0_P"
+	(hierarchical_label "PCIE_RX0_P"
 		(shape output)
 		(at 196.85 46.99 180)
 		(effects
@@ -4789,7 +4789,7 @@
 		)
 		(uuid "d6dead81-ed1b-590c-a980-f7524404e319")
 	)
-	(hierarchical_label "PCIE_TX1_P"
+	(hierarchical_label "PEG_TX1_P"
 		(shape input)
 		(at 90.17 52.07 180)
 		(effects
@@ -4800,7 +4800,7 @@
 		)
 		(uuid "e656012a-8d7d-5af5-9770-1c0d5ac2b769")
 	)
-	(hierarchical_label "PEG_TX1_N"
+	(hierarchical_label "PCIE_TX1_N"
 		(shape input)
 		(at 196.85 54.61 180)
 		(effects
@@ -4811,7 +4811,7 @@
 		)
 		(uuid "ef8f41ec-6bba-5ce7-bba7-e9eb74d68ca6")
 	)
-	(hierarchical_label "PCIE_RX0_P"
+	(hierarchical_label "PEG_RX0_P"
 		(shape output)
 		(at 90.17 46.99 180)
 		(effects
@@ -4833,7 +4833,7 @@
 		)
 		(uuid "f2ffdfce-74b7-562c-9193-b99c311247c1")
 	)
-	(hierarchical_label "PCIE_RX2_N"
+	(hierarchical_label "PEG_RX2_N"
 		(shape output)
 		(at 90.17 69.85 180)
 		(effects
@@ -4844,7 +4844,7 @@
 		)
 		(uuid "f432b41a-07fe-5807-b369-6d49804386d3")
 	)
-	(hierarchical_label "PEG_TX3_P"
+	(hierarchical_label "PCIE_TX3_P"
 		(shape input)
 		(at 196.85 72.39 180)
 		(effects
