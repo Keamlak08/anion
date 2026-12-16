@@ -19,6 +19,11 @@
   (condition "A.inDiffPair('*') && (A.NetName == '*CLK?_?' || A.NetName == '*REFCLK_?' || A.NetName == '/PCIE_CLK_REF_?')")
   (constraint diff_pair_uncoupled (max 12mm)))
 
+# aux only runs at 1 MHz, its pull resistors can hang off one side
+(rule "aux skew"
+  (condition "A.inDiffPair('*') && A.NetName == '/DDI?_AUX_?'")
+  (constraint skew (max 5mm) (within_diff_pairs)))
+
 # high speed stays on the outer layers over solid gnd (L2 / L5), only via through when it has to
 (rule "hs layers"
   (condition "A.hasNetclass('PCIE_85') || A.hasNetclass('DP_100') || A.NetName == '/USB_SS*' || A.NetName == '*/P?_TX?*' || A.NetName == '*/P?_RX?*'")
