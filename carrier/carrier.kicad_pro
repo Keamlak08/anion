@@ -581,7 +581,7 @@
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.3,
-        "via_drill": 0.15,
+        "via_drill": 0.2,
         "wire_width": 6
       },
       {
@@ -600,7 +600,7 @@
         "track_width": 0.19,
         "tuning_profile": "",
         "via_diameter": 0.3,
-        "via_drill": 0.15,
+        "via_drill": 0.2,
         "wire_width": 6
       },
       {
@@ -676,7 +676,7 @@
         "track_width": 0.17,
         "tuning_profile": "",
         "via_diameter": 0.3,
-        "via_drill": 0.15,
+        "via_drill": 0.2,
         "wire_width": 6
       }
     ],
@@ -760,7 +760,7 @@
       },
       {
         "netclass": "USB_90",
-        "pattern": "/USB?_[PN]"
+        "pattern": "/USB?_?"
       },
       {
         "netclass": "USB_90",
@@ -788,7 +788,7 @@
       },
       {
         "netclass": "USB_90",
-        "pattern": "*/DN?_D[PN]"
+        "pattern": "*/DN?_D?"
       },
       {
         "netclass": "USB_90",
@@ -796,23 +796,23 @@
       },
       {
         "netclass": "USB_90",
-        "pattern": "*/P?_TX?_[PN]"
+        "pattern": "*/P?_TX?_?"
       },
       {
         "netclass": "USB_90",
-        "pattern": "*/P?_RX?_[PN]"
+        "pattern": "*/P?_RX?_?"
       },
       {
         "netclass": "USB_90",
-        "pattern": "*/P?_TX?C_[PN]"
+        "pattern": "*/P?_TX?C_?"
       },
       {
         "netclass": "USB_90",
-        "pattern": "*/P?_SSRXC_[PN]"
+        "pattern": "*/P?_SSRXC_?"
       },
       {
         "netclass": "USB_90",
-        "pattern": "*/P3_CTX?_[PN]"
+        "pattern": "*/P3_CTX?_?"
       },
       {
         "netclass": "DP_100",
@@ -824,7 +824,7 @@
       },
       {
         "netclass": "DP_100",
-        "pattern": "*/P?_DP?_[PN]"
+        "pattern": "*/P?_DP?_?"
       },
       {
         "netclass": "DP_100",

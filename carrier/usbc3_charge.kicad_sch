@@ -1691,676 +1691,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:ESD224DQA"
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -0.635 8.255 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESD224DQA"
-				(at 8.89 -8.255 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
-				(at -0.635 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/esd224.pdf"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "4-Channel Low Capacitance TVS Diode Array, DFN-10 / USON-10"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "ESD protection TVS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Diodes*UDFN*1x2.5mm*P0.5mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESD224DQA_0_0"
-				(polyline
-					(pts
-						(xy -2.54 -5.715) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -6.985)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESD224DQA_0_1"
-				(rectangle
-					(start -7.62 6.985)
-					(end 7.62 -6.985)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 5.08) (xy -7.62 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 2.54) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -2.54) (xy 3.175 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -5.08 5.08)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 5.08) (xy -5.08 -5.715) (xy 2.54 -5.715) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.445 -3.81) (xy -5.715 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.445 -5.08) (xy -5.715 -5.08) (xy -5.08 -3.81) (xy -4.445 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 2.54)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -2.54 -5.715)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -3.81) (xy -3.175 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -5.08) (xy -3.175 -5.08) (xy -2.54 -3.81) (xy -1.905 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 0 -5.715)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -6.985) (xy 0 -7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -3.81) (xy -0.635 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -5.08) (xy -0.635 -5.08) (xy 0 -3.81) (xy 0.635 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 -2.54)
-					(radius 0.2794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 3.175 5.715)
-					(end 6.35 4.445)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 5.08) (xy -7.62 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.175 3.175)
-					(end 6.35 1.905)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 2.54) (xy 0 2.54) (xy 0 2.54) (xy -3.81 2.54) (xy -3.81 2.54) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.175 0.635)
-					(end 6.35 -0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.175 -1.905)
-					(end 6.35 -3.175)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 -3.81) (xy 1.905 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 -5.08) (xy 1.905 -5.08) (xy 2.54 -3.81) (xy 3.175 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 6.35 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 6.35 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 6.35 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 6.35 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESD224DQA_1_1"
-				(pin passive line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(hide yes)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "anion_carrier:24LC512"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4614,6 +3944,636 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "anion_carrier:TPD4E02B04"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -0.635 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPD4E02B04"
+				(at 8.89 -8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
+				(at -0.635 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e02b04.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4 channel ESD diode array, 0.25 pF, 10 Gbps, pins 6 7 9 10 are nc for straight-through routing"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ESD protection TVS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "USON*2.5x1.0mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPD4E02B04_0_0"
+				(polyline
+					(pts
+						(xy -2.54 -5.715) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -6.985)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPD4E02B04_0_1"
+				(rectangle
+					(start -7.62 6.985)
+					(end 7.62 -6.985)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 5.08) (xy -7.62 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 2.54) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -5.08 5.08)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 -5.715) (xy 2.54 -5.715) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.445 -3.81) (xy -5.715 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.445 -5.08) (xy -5.715 -5.08) (xy -5.08 -3.81) (xy -4.445 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 2.54)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center -2.54 -5.715)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -3.81) (xy -3.175 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -5.08) (xy -3.175 -5.08) (xy -2.54 -3.81) (xy -1.905 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 0 -5.715)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -6.985) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -3.81) (xy -0.635 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -5.08) (xy -0.635 -5.08) (xy 0 -3.81) (xy 0.635 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -2.54)
+					(radius 0.2794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline (pts (xy 3.175 5.08) (xy 6.35 5.08)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline
+					(pts
+						(xy 3.175 5.08) (xy -7.62 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline (pts (xy 3.175 2.54) (xy 6.35 2.54)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline
+					(pts
+						(xy 3.175 2.54) (xy 0 2.54) (xy 0 2.54) (xy -3.81 2.54) (xy -3.81 2.54) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline (pts (xy 3.175 0) (xy 6.35 0)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline
+					(pts
+						(xy 3.175 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline (pts (xy 3.175 -2.54) (xy 6.35 -2.54)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline
+					(pts
+						(xy 3.175 -3.81) (xy 1.905 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -5.08) (xy 1.905 -5.08) (xy 2.54 -3.81) (xy 3.175 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 6.35 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 6.35 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 6.35 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TPD4E02B04_1_1"
+				(pin passive line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 269.24 81.28)
@@ -4990,16 +4950,8 @@
 		(uuid "017667b2-e1c9-5a76-8bab-7883c2feb85f")
 	)
 	(no_connect
-		(at 110.49 152.4)
-		(uuid "0184cfca-9468-513d-b445-96b3357b7e4e")
-	)
-	(no_connect
 		(at 64.77 157.48)
 		(uuid "0bffde79-ff67-5a2a-aa9b-9ebeaa5db6eb")
-	)
-	(no_connect
-		(at 156.21 149.86)
-		(uuid "0da2f500-6232-5279-ba5f-688de6967525")
 	)
 	(no_connect
 		(at 87.63 124.46)
@@ -5014,10 +4966,6 @@
 		(uuid "1746f16e-9fef-5479-884e-a0f9b8c382c9")
 	)
 	(no_connect
-		(at 110.49 149.86)
-		(uuid "1d7ca529-8d28-58cc-ae31-6ae76670e4e2")
-	)
-	(no_connect
 		(at 90.17 124.46)
 		(uuid "22b5f831-74e7-5354-9636-e6aa9c5f3043")
 	)
@@ -5028,10 +4976,6 @@
 	(no_connect
 		(at 105.41 124.46)
 		(uuid "2388cb47-7bed-506b-96ec-930ad5a0c6cd")
-	)
-	(no_connect
-		(at 110.49 157.48)
-		(uuid "24611eb6-05c9-5083-96db-6392e0bf9a7a")
 	)
 	(no_connect
 		(at 44.45 157.48)
@@ -5046,16 +4990,8 @@
 		(uuid "2a1917ba-f9f0-5b36-82b0-5720fd97a646")
 	)
 	(no_connect
-		(at 64.77 149.86)
-		(uuid "52e187f3-674f-5d68-a873-a25d3e8c356e")
-	)
-	(no_connect
 		(at 115.57 101.6)
 		(uuid "53f94df1-f4f0-50e4-a3fd-899b52c4ed2c")
-	)
-	(no_connect
-		(at 156.21 157.48)
-		(uuid "56c0f0a2-0bea-56c0-9a6a-76c6b3763981")
 	)
 	(no_connect
 		(at 64.77 154.94)
@@ -5078,24 +5014,12 @@
 		(uuid "96c08a54-4d54-57f0-aebb-5b56e5af9d95")
 	)
 	(no_connect
-		(at 110.49 154.94)
-		(uuid "9b43f54a-31cf-5478-a963-6ec49160ae4b")
-	)
-	(no_connect
-		(at 156.21 154.94)
-		(uuid "9d53358d-b0d6-5fab-9719-ee88513565de")
-	)
-	(no_connect
 		(at 82.55 124.46)
 		(uuid "bdc87feb-f9b3-5c7f-9ac7-63ac93d7fdf1")
 	)
 	(no_connect
 		(at 102.87 124.46)
 		(uuid "bddcfb9e-ce7c-5b2c-9a88-026c56221a72")
-	)
-	(no_connect
-		(at 156.21 152.4)
-		(uuid "c355a5b5-f8bc-5335-9dcc-47dae1da66ff")
 	)
 	(no_connect
 		(at 41.91 111.76)
@@ -5110,16 +5034,312 @@
 		(uuid "e3cc50f8-123b-57df-a4c6-aafd8014df24")
 	)
 	(no_connect
-		(at 64.77 152.4)
-		(uuid "e663f851-5f61-5239-8a78-119f12611d57")
-	)
-	(no_connect
 		(at 115.57 104.14)
 		(uuid "f47d6e57-a7c0-5e54-b554-7dc04f3cae7c")
 	)
 	(no_connect
 		(at 85.09 124.46)
 		(uuid "fc095648-5f14-5f76-a7c4-b333e732d9f0")
+	)
+	(wire
+		(pts
+			(xy 40.64 149.86) (xy 44.45 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0cdf59e-aeab-55c4-a290-2b53d844ca7d")
+	)
+	(label "USB2_P"
+		(at 40.64 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffae3c63-7688-50c2-9550-f2cbf1de5af1")
+	)
+	(label "USB2_P"
+		(at 64.77 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c650427-6e03-5056-bb3a-7c5d96940419")
+	)
+	(wire
+		(pts
+			(xy 40.64 152.4) (xy 44.45 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4acd61ce-da3e-54ab-a828-1647cb10a3da")
+	)
+	(label "USB2_N"
+		(at 40.64 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "140644cd-7faf-52a9-9c31-3267027f1b11")
+	)
+	(label "USB2_N"
+		(at 64.77 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df9ebdf3-45ee-5156-8737-6e9595d2408c")
+	)
+	(wire
+		(pts
+			(xy 86.36 149.86) (xy 90.17 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dacf7c1-8c8a-5ca1-8b4d-33a84ccb42cc")
+	)
+	(label "P3_RX1_P"
+		(at 86.36 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a170b44-6dba-53e8-8efc-85e93fa25cd3")
+	)
+	(label "P3_RX1_P"
+		(at 110.49 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce84aeb2-4a4f-5d36-9557-646525005684")
+	)
+	(wire
+		(pts
+			(xy 86.36 152.4) (xy 90.17 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7987c1-5ccb-5803-8437-ae5d0c0cc1fe")
+	)
+	(label "P3_RX1_N"
+		(at 86.36 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfc74e06-0176-5ed4-9238-a1f270da695c")
+	)
+	(label "P3_RX1_N"
+		(at 110.49 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6fd2786a-fdbb-52e7-9c3d-23260456fa01")
+	)
+	(wire
+		(pts
+			(xy 86.36 154.94) (xy 90.17 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8953c5bd-1a25-5a6e-b6bd-5833f7f813a8")
+	)
+	(label "P3_TX1_P"
+		(at 86.36 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0b1dee5b-f9b5-5790-a834-945bb2a4310a")
+	)
+	(label "P3_TX1_P"
+		(at 110.49 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6777d414-7cce-55a0-8322-80b2e8ec913e")
+	)
+	(wire
+		(pts
+			(xy 86.36 157.48) (xy 90.17 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "817f0c73-06a5-5a1f-9d9a-0984e5538ee6")
+	)
+	(label "P3_TX1_N"
+		(at 86.36 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e1032f4b-def4-5dcc-a8d8-d44d9bd94e9b")
+	)
+	(label "P3_TX1_N"
+		(at 110.49 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e5be89c-2bd5-5075-bdb6-2079554f1a78")
+	)
+	(wire
+		(pts
+			(xy 132.08 149.86) (xy 135.89 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed2bf56-61be-57dd-9ccf-954b979fcbcd")
+	)
+	(label "P3_RX2_N"
+		(at 132.08 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "29d4d3a5-a064-587c-97e1-3cbec43af0ad")
+	)
+	(label "P3_RX2_N"
+		(at 156.21 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00d1ed0d-3cf5-5437-99a0-96003219ce8a")
+	)
+	(wire
+		(pts
+			(xy 132.08 152.4) (xy 135.89 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d30aa016-aa7a-5faa-962a-b4ffb8d43efc")
+	)
+	(label "P3_RX2_P"
+		(at 132.08 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "17ec61ce-8daa-591d-9e51-2b44215b883f")
+	)
+	(label "P3_RX2_P"
+		(at 156.21 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3882881b-5e90-5539-b896-0c665b9d30d4")
+	)
+	(wire
+		(pts
+			(xy 132.08 154.94) (xy 135.89 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "495d5725-5d65-5b3f-8cd7-410c8d4f89a0")
+	)
+	(label "P3_TX2_N"
+		(at 132.08 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "75f75938-addd-52a9-ae22-4fda4528f1ce")
+	)
+	(label "P3_TX2_N"
+		(at 156.21 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "efd4e305-6fb8-595e-bef6-54e59c75dd2f")
+	)
+	(wire
+		(pts
+			(xy 132.08 157.48) (xy 135.89 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaef103c-b879-5844-b7b6-551f4b6223cd")
+	)
+	(label "P3_TX2_P"
+		(at 132.08 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e794198d-7e85-5944-8b3c-ff1e3ad97d38")
+	)
+	(label "P3_TX2_P"
+		(at 156.21 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6a7c225-51ce-5c54-882d-915b12ad3159")
 	)
 	(wire
 		(pts
@@ -5270,16 +5490,6 @@
 			(type default)
 		)
 		(uuid "11736ecc-f256-5786-a4ac-f0b413e780bc")
-	)
-	(wire
-		(pts
-			(xy 90.17 149.86) (xy 82.55 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12e5412c-8b1b-57bb-bccf-125ca99235c0")
 	)
 	(wire
 		(pts
@@ -5453,16 +5663,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 152.4) (xy 82.55 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a846304-035d-5b51-8294-3cbae24e251f")
-	)
-	(wire
-		(pts
 			(xy 210.82 104.14) (xy 213.36 104.14)
 		)
 		(stroke
@@ -5583,16 +5783,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 154.94) (xy 82.55 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47446052-6426-5a3e-a3cd-4337b194374d")
-	)
-	(wire
-		(pts
 			(xy 63.5 86.36) (xy 69.85 86.36)
 		)
 		(stroke
@@ -5680,16 +5870,6 @@
 			(type default)
 		)
 		(uuid "54db41bb-4c84-5bd6-8c1d-10c3e4b836df")
-	)
-	(wire
-		(pts
-			(xy 90.17 157.48) (xy 82.55 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54e0f8be-6ba6-5439-9e3a-190e6b32527d")
 	)
 	(wire
 		(pts
@@ -5793,16 +5973,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 157.48) (xy 128.27 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ce6d0df-17ba-5d6f-a060-e04491f59048")
-	)
-	(wire
-		(pts
 			(xy 185.42 83.82) (xy 177.8 83.82)
 		)
 		(stroke
@@ -5840,16 +6010,6 @@
 			(type default)
 		)
 		(uuid "66200ad7-9b84-5dec-b072-dd7107fae08e")
-	)
-	(wire
-		(pts
-			(xy 44.45 152.4) (xy 36.83 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "668105ea-4845-550d-ac81-e3dd49f74989")
 	)
 	(wire
 		(pts
@@ -5990,16 +6150,6 @@
 			(type default)
 		)
 		(uuid "75cac5d8-738b-5332-87aa-c8054c37db16")
-	)
-	(wire
-		(pts
-			(xy 135.89 154.94) (xy 128.27 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76b4c21e-4ca6-5256-af35-0e2e899e3a79")
 	)
 	(wire
 		(pts
@@ -6263,16 +6413,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 152.4) (xy 128.27 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c485991-2606-59cd-a330-b6f7534720a2")
-	)
-	(wire
-		(pts
 			(xy 195.58 109.22) (xy 195.58 110.49)
 		)
 		(stroke
@@ -6440,16 +6580,6 @@
 			(type default)
 		)
 		(uuid "bc466088-fc25-5691-908f-f06c08e45f8f")
-	)
-	(wire
-		(pts
-			(xy 135.89 149.86) (xy 128.27 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bed404ff-0199-50d0-8c65-324ba5a3e140")
 	)
 	(wire
 		(pts
@@ -6680,16 +6810,6 @@
 			(type default)
 		)
 		(uuid "d9817933-0b4f-5cfe-8ed7-48edaf5ff8e7")
-	)
-	(wire
-		(pts
-			(xy 44.45 149.86) (xy 36.83 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9c5834d-a14f-560c-92a1-de1ca53dc92c")
 	)
 	(wire
 		(pts
@@ -7028,7 +7148,7 @@
 				)
 				(uuid "854820cc-5e63-5b17-af42-506e402d6ec1")
 			)
-			(table_cell "tps25751d @ 0x22 on the ec bus, irq shares PD_IRQ#. drp power, dfp data (dr_swap)"
+			(table_cell "tps25751ad @ 0x22 on the ec bus, irq shares PD_IRQ#. drp power, dfp data (dr_swap)"
 				(exclude_from_sim no)
 				(at 193.294 138.684 0)
 				(size 88.9 3.175)
@@ -7266,7 +7386,7 @@
 				)
 				(uuid "32b4a8a4-6f0b-5b3a-8bf3-4a1883975d85")
 			)
-			(table_cell "gpio event names in the tps25751 TRM, REF + RNQ footprints still to draw"
+			(table_cell "gpio event names in the tps25751 TRM"
 				(exclude_from_sim no)
 				(at 193.294 160.909 0)
 				(size 88.9 3.175)
@@ -7365,16 +7485,6 @@
 		)
 		(uuid "3c923c6c-b7cd-5767-b24a-e8a449e816f5")
 	)
-	(label "USB2_P"
-		(at 36.83 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3d23541c-a30d-5b41-aebf-9b106fe868cd")
-	)
 	(label "P3_RX1_N"
 		(at 43.18 78.74 0)
 		(effects
@@ -7384,16 +7494,6 @@
 			(justify left bottom)
 		)
 		(uuid "40c3e5f0-8117-52d8-95d7-dc70eadd9f9b")
-	)
-	(label "P3_TX1_P"
-		(at 82.55 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "42e9c566-bd11-58ee-8c1c-b0053f011c39")
 	)
 	(label "PD3_LDO3V3"
 		(at 254 68.58 90)
@@ -7465,16 +7565,6 @@
 		)
 		(uuid "6c845540-164c-5e9b-ae64-aeb744c2cc3f")
 	)
-	(label "P3_RX2_N"
-		(at 128.27 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "76b1d7ff-62c6-54ab-a0de-c98c7b4c2f76")
-	)
 	(label "PD3_LDO3V3"
 		(at 165.1 91.44 180)
 		(effects
@@ -7494,16 +7584,6 @@
 			(justify left bottom)
 		)
 		(uuid "8f4771d8-ab90-5917-a8aa-dcb539712f1c")
-	)
-	(label "P3_RX1_N"
-		(at 82.55 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "95e5db7d-6d31-50fd-aec6-8b4213f2beaf")
 	)
 	(label "P3_SS_EN"
 		(at 218.44 91.44 0)
@@ -7535,36 +7615,6 @@
 		)
 		(uuid "a3ede85d-63d5-5e09-810b-27c55b9093f3")
 	)
-	(label "P3_RX2_P"
-		(at 128.27 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a541d907-c407-5ae4-9dd6-7efad8b33bc7")
-	)
-	(label "P3_TX2_P"
-		(at 128.27 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a59f0a4e-83c1-5fbb-ade7-0ce1511cde7b")
-	)
-	(label "P3_TX2_N"
-		(at 128.27 157.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b8d62ed3-5ec4-5465-b450-2c6541fe8241")
-	)
 	(label "P3_RX1_P"
 		(at 43.18 81.28 0)
 		(effects
@@ -7585,16 +7635,6 @@
 		)
 		(uuid "d1d09ad2-3d63-5bb8-b476-b67323f0a7d1")
 	)
-	(label "USB2_N"
-		(at 36.83 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "de3a19cc-1443-53f4-8deb-5ba16de8f28d")
-	)
 	(label "P3_CC2"
 		(at 49.53 60.96 0)
 		(effects
@@ -7604,26 +7644,6 @@
 			(justify left bottom)
 		)
 		(uuid "df9bd10c-a280-53ca-8a7f-8d0cc4bc9b08")
-	)
-	(label "P3_TX1_N"
-		(at 82.55 157.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e6434c84-ffdd-5dfe-b6e7-763c348a805c")
-	)
-	(label "P3_RX1_P"
-		(at 82.55 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e7740011-935d-52d2-ad14-62be8b8894e9")
 	)
 	(label "P3_CC1"
 		(at 165.1 68.58 180)
@@ -10432,7 +10452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:ESD224DQA")
+		(lib_id "anion_carrier:TPD4E02B04")
 		(at 54.61 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -10452,7 +10472,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD224"
+		(property "Value" "TPD4E02B04"
 			(at 63.5 163.195 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10462,7 +10482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
+		(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
 			(at 53.975 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10495,7 +10515,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1981316"
+		(property "LCSC" "C106794"
 			(at 53.975 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10517,7 +10537,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESD224DQAR"
+		(property "MPN" "TPD4E02B04DQAR"
 			(at 53.975 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11330,7 +11350,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:ESD224DQA")
+		(lib_id "anion_carrier:TPD4E02B04")
 		(at 100.33 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -11350,7 +11370,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD224"
+		(property "Value" "TPD4E02B04"
 			(at 109.22 163.195 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11360,7 +11380,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
+		(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
 			(at 99.695 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11393,7 +11413,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1981316"
+		(property "LCSC" "C106794"
 			(at 99.695 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11415,7 +11435,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESD224DQAR"
+		(property "MPN" "TPD4E02B04DQAR"
 			(at 99.695 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -14964,7 +14984,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:ESD224DQA")
+		(lib_id "anion_carrier:TPD4E02B04")
 		(at 146.05 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -14984,7 +15004,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD224"
+		(property "Value" "TPD4E02B04"
 			(at 154.94 163.195 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14994,7 +15014,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN-10_1x2.5mm_P0.5mm"
+		(property "Footprint" "Package_SON:USON-10_2.5x1.0mm_P0.5mm"
 			(at 145.415 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -15027,7 +15047,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1981316"
+		(property "LCSC" "C106794"
 			(at 145.415 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -15049,7 +15069,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESD224DQAR"
+		(property "MPN" "TPD4E02B04DQAR"
 			(at 145.415 166.37 0)
 			(hide yes)
 			(show_name no)

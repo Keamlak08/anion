@@ -4728,7 +4728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 115.57 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -4761,7 +4761,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C96446"
 			(at 115.57 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -4783,7 +4783,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL10A106MA8NRNC"
 			(at 115.57 22.86 0)
 			(hide yes)
 			(show_name no)

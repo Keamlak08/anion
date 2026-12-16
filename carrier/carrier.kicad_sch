@@ -21870,7 +21870,7 @@
 				)
 				(uuid "2b25ad29-736c-505f-b882-ee1d2f48ac42")
 			)
-			(table_cell "not wired yet, coin cell comes with the system sheet"
+			(table_cell "CR1220 through R86 + D6"
 				(exclude_from_sim no)
 				(at 510.794 202.057 0)
 				(size 69.596 3.175)
@@ -45621,7 +45621,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT54WS"
+		(property "Value" "BAT54XV2"
 			(at 239.522 356.108 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45632,7 +45632,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 232.41 358.14 90)
 			(hide yes)
 			(show_name no)
@@ -45665,7 +45665,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3040452"
+		(property "LCSC" "C81572"
 			(at 232.41 358.14 90)
 			(hide yes)
 			(show_name no)
@@ -45676,7 +45676,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FUXINSEMI"
+		(property "Manufacturer" "onsemi"
 			(at 232.41 358.14 90)
 			(hide yes)
 			(show_name no)
@@ -45687,7 +45687,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAT54WS"
+		(property "MPN" "BAT54XV2T1G"
 			(at 232.41 358.14 0)
 			(hide yes)
 			(show_name no)

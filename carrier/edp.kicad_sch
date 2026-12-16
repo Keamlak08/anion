@@ -2009,163 +2009,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:XC6206PxxxMR"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -3.81 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "XC6206PxxxMR"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-				(at 0 5.715 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Torex LDO Voltage Regulator Fixed Positive"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23?3*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XC6206PxxxMR_0_1"
-				(rectangle
-					(start -5.08 1.905)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "XC6206PxxxMR_1_1"
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "VO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "VI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:2N7002"
 			(pin_names
 				(offset 0)
@@ -3164,6 +3007,24 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "anion_carrier:LP5907SNX"
+			(pin_names (offset 0.254))
+			(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U" (at -3.81 3.175 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+			(property "Value" "LP5907SNX" (at 0 3.175 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+			(property "Footprint" "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm" (at 0 5.715 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lp5907.pdf" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Description" "250mA low noise LDO, X2SON-4 1x1mm, 0.4mm tall" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(symbol "LP5907SNX_0_1" (rectangle (start -5.08 1.905) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+			(symbol "LP5907SNX_1_1"
+				(pin power_out line (at 7.62 0 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin input line (at -7.62 -2.54 0) (length 2.54) (name "EN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin power_in line (at -7.62 0 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 2.54 -7.62 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 139.7 53.34)
@@ -3378,6 +3239,38 @@
 	(no_connect
 		(at 172.72 147.32)
 		(uuid "ed0a43ee-f0aa-5c17-b802-743d2a13abc1")
+	)
+	(wire
+		(pts
+			(xy 81.28 116.84) (xy 81.28 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ede5f7-1a45-5767-9e1c-66eed8b8b034")
+	)
+	(junction
+		(at 81.28 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1e2c2a9-c8db-557c-ac3c-f23709b6f7c0")
+	)
+	(wire
+		(pts
+			(xy 88.9 124.46) (xy 91.44 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fc7d833-6688-5ac7-a8b9-19aed22e1c66")
+	)
+	(junction
+		(at 88.9 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7b6c57a-dd6b-540f-b4b4-1b3ad31a31ca")
 	)
 	(wire
 		(pts
@@ -4432,7 +4325,7 @@
 				)
 				(uuid "8fef05e9-ca02-5eec-9efe-4520b4a8b7e3")
 			)
-			(table_cell "samsung ATNA40YK04-0, 14 in 2880x1800 oled, ipex 20455-040E"
+			(table_cell "not picked yet: 14 in 2880x1800 120hz oled that takes VBAT directly"
 				(exclude_from_sim no)
 				(at 218.44 28.57 0)
 				(size 66.04 3.175)
@@ -4466,7 +4359,7 @@
 				)
 				(uuid "dc35759e-f921-5dc4-8428-1af5856bcc7d")
 			)
-			(table_cell "YK04 datasheet, cable 1:1. check the cable before ordering"
+			(table_cell "still the YK04 one, redo it for the real panel before routing"
 				(exclude_from_sim no)
 				(at 218.44 31.75 0)
 				(size 66.04 3.175)
@@ -4670,7 +4563,7 @@
 				)
 				(uuid "f74868f4-3eed-5c36-aea9-100b8df764ff")
 			)
-			(table_cell "look at the panel back first: power board there = fit"
+			(table_cell "dnp. 36-40 are raw ELVDD/ELVSS on the YK04, VDD there kills it"
 				(exclude_from_sim no)
 				(at 218.44 50.8 0)
 				(size 66.04 3.175)
@@ -6454,7 +6347,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "357a5615-98b9-5e43-ba90-69a10b4dfb48")
 		(property "Reference" "R92"
 			(at 160.02 142.24 90)
@@ -6656,7 +6549,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N7002"
+		(property "Value" "2N7002T"
 			(at 91.44 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6667,7 +6560,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-523"
 			(at 91.44 172.085 0)
 			(hide yes)
 			(show_name no)
@@ -6703,7 +6596,7 @@
 				)
 			)
 		)
-		(property "MPN" "2N7002"
+		(property "MPN" "2N7002T"
 			(at 86.36 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6714,7 +6607,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CJ"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 86.36 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -6725,7 +6618,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C8545"
+		(property "LCSC" "C2844731"
 			(at 86.36 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -7362,7 +7255,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
 			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7395,7 +7288,7 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1T45DBVR"
+		(property "MPN" "SN74LVC1T45DRLR"
 			(at 88.9 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7417,7 +7310,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7843"
+		(property "LCSC" "C352970"
 			(at 88.9 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10885,7 +10778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
 			(at 127 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10918,7 +10811,7 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1T45DBVR"
+		(property "MPN" "SN74LVC1T45DRLR"
 			(at 127 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10940,7 +10833,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7843"
+		(property "LCSC" "C352970"
 			(at 127 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11170,7 +11063,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:XC6206PxxxMR")
+		(lib_id "anion_carrier:LP5907SNX")
 		(at 88.9 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -11190,7 +11083,7 @@
 				)
 			)
 		)
-		(property "Value" "XC6206P182MR"
+		(property "Value" "LP5907SNX-1.8"
 			(at 88.9 113.665 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11201,7 +11094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
 			(at 88.9 111.125 0)
 			(hide yes)
 			(show_name no)
@@ -11235,7 +11128,7 @@
 				)
 			)
 		)
-		(property "MPN" "XC6206P182MR"
+		(property "MPN" "LP5907SNX-1.8/NOPB"
 			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11246,7 +11139,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TOREX"
+		(property "Manufacturer" "Texas Instruments"
 			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11257,7 +11150,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21659"
+		(property "LCSC" "C139378"
 			(at 88.9 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -11269,13 +11162,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "98661503-7a41-5f6c-9256-2d3f9bf14959")
+			(uuid "df5fc9dc-acff-5036-9ccb-47e9f4ad683f")
 		)
 		(pin "2"
-			(uuid "5ace7523-c037-58cf-9dfa-e88527abeb27")
+			(uuid "d37ee5f1-f10d-57d7-9641-6d4401dd8ab6")
 		)
 		(pin "3"
-			(uuid "21d32f0e-c81d-59a5-bde3-2439c67ee4a2")
+			(uuid "13d9ba92-1583-524e-b887-82abf49b9a20")
+		)
+		(pin "4"
+			(uuid "cc23c154-b204-5595-9731-a704d4c52122")
+		)
+		(pin "5"
+			(uuid "e2453a75-392d-5393-ad35-be3060e08e6c")
 		)
 		(instances
 			(project "carrier"
@@ -11295,7 +11194,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "eee69aa9-550f-5bf7-b1c8-e2da3b0fcc1e")
 		(property "Reference" "R93"
 			(at 160.02 149.86 90)

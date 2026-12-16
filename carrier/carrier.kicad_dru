@@ -1,23 +1,29 @@
 (version 1)
 # anion carrier custom rules. board setup holds the jlc minimums, these add the signal stuff on top
 
-# pcie gen4 / usb3 / dp: 5 mil inside a pair, keep the uncoupled bits short
+# pcie gen4 / usb3 / dp: 5 mil inside a pair. 1 mm gap = the fan out to two 0402 caps. uncoupled adds up both connector breakouts + the skew bumps
 (rule "pair skew"
   (condition "A.inDiffPair('*') && (A.hasNetclass('PCIE_85') || A.hasNetclass('USB_90') || A.hasNetclass('DP_100'))")
-  (constraint skew (max 0.13mm))
-  (constraint diff_pair_gap (min 0.1mm) (max 0.7mm))
-  (constraint max_uncoupled (max 3mm)))
+  (constraint skew (max 0.13mm) (within_diff_pairs))
+  (constraint diff_pair_gap (min 0.1mm) (max 1mm))
+  (constraint diff_pair_uncoupled (max 8mm)))
 
-# usb 2 only needs to be within 1 mm
+# usb 2 doesn't care about a few mm, and the usb-c plug has every d+ d- pad twice
 (rule "usb2 skew"
-  (condition "A.inDiffPair('*') && A.hasNetclass('USB_90') && !(A.NetName == '/USB_SS*')")
-  (constraint skew (max 1mm)))
+  (condition "A.inDiffPair('*') && A.hasNetclass('USB_90') && !(A.NetName == '/USB_SS*' || A.NetName == '*/P?_TX*' || A.NetName == '*/P?_RX*' || A.NetName == '*/P?_SSRXC*' || A.NetName == '*/P3_CTX*')")
+  (constraint skew (max 4mm) (within_diff_pairs))
+  (constraint diff_pair_uncoupled (max 25mm)))
+
+# 100 MHz clocks are slow next to the lanes, the fan-outs can add up to more
+(rule "ref clocks"
+  (condition "A.inDiffPair('*') && (A.NetName == '*CLK?_?' || A.NetName == '*REFCLK_?' || A.NetName == '/PCIE_CLK_REF_?')")
+  (constraint diff_pair_uncoupled (max 12mm)))
 
 # high speed stays on the outer layers over solid gnd (L2 / L5), only via through when it has to
 (rule "hs layers"
   (condition "A.hasNetclass('PCIE_85') || A.hasNetclass('DP_100') || A.NetName == '/USB_SS*' || A.NetName == '*/P?_TX?*' || A.NetName == '*/P?_RX?*'")
   (layer inner)
-  (constraint assertion "A.Type != 'Track'"))
+  (constraint disallow track))
 
 # 20 V vbus + battery: a little more room
 (rule "hv clearance"
@@ -30,8 +36,13 @@
 
 # connector bodies: the usb-c and COMe footprints have their own pegs close to pads, that's by design
 (rule "usb-c pegs"
-  (condition "A.memberOfFootprint('J1[678]') || B.memberOfFootprint('J1[678]')")
+  (condition "A.memberOfFootprint('J16') || A.memberOfFootprint('J17') || A.memberOfFootprint('J18') || B.memberOfFootprint('J16') || B.memberOfFootprint('J17') || B.memberOfFootprint('J18')")
   (constraint edge_clearance (min 0.2mm)))
 (rule "come pegs"
   (condition "A.memberOfFootprint('J3') && B.memberOfFootprint('J3')")
   (constraint hole_clearance (min 0.15mm)))
+
+# 1x1 mm regulators: the pad gap is ti's own footprint, jlc does 0.09
+(rule "x2son pads"
+  (condition "(A.memberOfFootprint('U32') && B.memberOfFootprint('U32')) || (A.memberOfFootprint('U37') && B.memberOfFootprint('U37'))")
+  (constraint clearance (min 0.1mm)))
