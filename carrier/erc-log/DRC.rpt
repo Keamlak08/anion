@@ -1,0 +1,1595 @@
+** Drc report for carrier.kicad_pcb **
+** Created on 2026-12-16T20:16:31 **
+** Report includes: Errors, Warnings **
+
+** Found 417 DRC violations **
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1994 mm)
+    Rule: hv clearance; error
+    @(79.9000 mm, 139.3500 mm): Track [5V_SW] on L1.top, length 0.6200 mm
+    @(80.2744 mm, 139.6677 mm): Track [/USB-C/P1_CC2] on L1.top, length 0.0011 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1733 mm)
+    Rule: hv clearance; error
+    @(80.2796 mm, 132.0914 mm): Track [/USB-C/P2_CC1] on L1.top, length 0.0062 mm
+    @(79.9000 mm, 132.0300 mm): Via [5V_SW] on L1.top - L6.bot
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1595 mm)
+    Rule: hv clearance; error
+    @(80.2796 mm, 132.6296 mm): Track [/USB-C/P2_CC1] on L1.top, length 0.5382 mm
+    @(79.9000 mm, 132.0300 mm): Via [5V_SW] on L1.top - L6.bot
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1690 mm)
+    Rule: hv clearance; error
+    @(79.9000 mm, 132.0300 mm): Via [5V_SW] on L1.top - L6.bot
+    @(80.2752 mm, 132.0870 mm): Track [/USB-C/P2_CC1] on L1.top, length 0.3858 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1773 mm)
+    Rule: hv clearance; error
+    @(355.1472 mm, 153.1495 mm): Track [Net-(U28-I2Cc_SDA)] on L1.top, length 2.1043 mm
+    @(355.2000 mm, 152.6500 mm): Via [/USB-C 3 CHARGE/P3_VBUS] on L1.top - L6.bot
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1745 mm)
+    Rule: hv clearance; error
+    @(356.8505 mm, 153.1495 mm): Track [Net-(U28-I2Cc_SDA)] on L1.top, length 1.7033 mm
+    @(355.2000 mm, 152.6500 mm): Via [/USB-C 3 CHARGE/P3_VBUS] on L1.top - L6.bot
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1789 mm)
+    Rule: hv clearance; error
+    @(191.7700 mm, 185.1650 mm): Via [5V_SW] on L1.top - L6.bot
+    @(193.0019 mm, 185.6439 mm): Track [/EC_SCL] on L1.top, length 1.5071 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1881 mm)
+    Rule: hv clearance; error
+    @(349.1123 mm, 147.7283 mm): Track [Net-(U28-I2Cc_SCL)] on L1.top, length 2.9273 mm
+    @(346.0000 mm, 148.1800 mm): Via [5V_SW] on L1.top - L6.bot
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1821 mm)
+    Rule: hv clearance; error
+    @(352.8571 mm, 150.0359 mm): Track [Net-(U28-I2Cc_SCL)] on L6.bot, length 5.8023 mm
+    @(352.3500 mm, 152.4000 mm): Via [/USB-C 3 CHARGE/P3_VBUS] on L1.top - L6.bot
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1873 mm)
+    Rule: hv clearance; error
+    @(342.2500 mm, 149.0050 mm): Via [5V_SW] on L1.top - L6.bot
+    @(342.7373 mm, 148.4059 mm): Track [/USB-C 3 CHARGE/PD3_LDO3V3] on L6.bot, length 3.3232 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1906 mm)
+    Rule: hv clearance; error
+    @(187.9406 mm, 155.3656 mm): Track [/EDP_VDD_EN] on L1.top, length 0.5305 mm
+    @(186.7500 mm, 155.0000 mm): Track [5V_ALW] on L1.top, length 1.2250 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1901 mm)
+    Rule: hv clearance; error
+    @(79.9000 mm, 139.9700 mm): Via [5V_SW] on L1.top - L6.bot
+    @(80.2752 mm, 139.7350 mm): Track [/USB-C/P1_CC2] on L1.top, length 0.1073 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1906 mm)
+    Rule: hv clearance; error
+    @(187.3699 mm, 155.3656 mm): Track [/EDP_VDD_EN] on L1.top, length 0.0693 mm
+    @(186.7500 mm, 155.0000 mm): Track [5V_ALW] on L1.top, length 1.2250 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1906 mm)
+    Rule: hv clearance; error
+    @(186.7500 mm, 155.0000 mm): Track [5V_ALW] on L1.top, length 1.2250 mm
+    @(187.9750 mm, 155.4000 mm): Track [/EDP_VDD_EN] on L1.top, length 0.0486 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1809 mm)
+    Rule: hv clearance; error
+    @(75.2500 mm, 130.1800 mm): Via [5V_SW] on L1.top - L6.bot
+    @(73.0203 mm, 129.6991 mm): Track [/USB-C/P2_CC2] on L1.top, length 7.6788 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1847 mm)
+    Rule: hv clearance; error
+    @(60.9157 mm, 126.1847 mm): Track [/USB-C/P2_CC2] on L6.bot, length 0.1448 mm
+    @(60.5500 mm, 126.0000 mm): Via [/USB-C/P2_VBUS] on L1.top - L6.bot
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1517 mm)
+    Rule: board setup constraints hole; error
+    @(358.3361 mm, 141.7563 mm): Track [/THRM#] on L6.bot, length 5.5833 mm
+    @(358.4100 mm, 140.9000 mm): NPTH pad of J18
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1901 mm)
+    Rule: hv clearance; error
+    @(79.9000 mm, 139.9700 mm): Via [5V_SW] on L1.top - L6.bot
+    @(80.2752 mm, 139.8423 mm): Track [/USB-C/P1_CC2] on L1.top, length 0.5851 mm
+[clearance]: Clearance violation (rule 'hv clearance' clearance 0.2000 mm; actual 0.1847 mm)
+    Rule: hv clearance; error
+    @(60.5500 mm, 126.0000 mm): Via [/USB-C/P2_VBUS] on L1.top - L6.bot
+    @(60.9157 mm, 127.5157 mm): Track [/USB-C/P2_CC2] on L6.bot, length 1.3310 mm
+[copper_edge_clearance]: Board edge clearance violation (rule 'usb-c pegs' clearance 0.2000 mm; actual 0.1517 mm)
+    Rule: usb-c pegs; error
+    @(358.4100 mm, 140.9000 mm): NPTH pad of J18
+    @(358.3361 mm, 141.7563 mm): Track [/THRM#] on L6.bot, length 5.5833 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(219.6702 mm, 189.2276 mm): Track [/PD_IRQ#] on L1.top, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(358.1463 mm, 147.3498 mm): Track [/THRM#] on L6.bot, length 0.3895 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(357.8709 mm, 147.6252 mm): Track [/THRM#] on L6.bot, length 0.0470 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(62.1292 mm, 124.3748 mm): Track [/USB-C/P2_CC2] on L6.bot, length 0.0470 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(61.8538 mm, 124.6502 mm): Track [/USB-C/P2_CC2] on L6.bot, length 0.3895 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(84.6839 mm, 135.4492 mm): Track [Net-(U20-SPI_POCI)] on L1.top, length 0.1611 mm
+[track_width]: Track width (board setup constraints min width 0.0900 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(84.5672 mm, 135.5659 mm): Track [Net-(U20-SPI_POCI)] on L1.top, length 0.1650 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(219.6702 mm, 189.2276 mm): Track [/PD_IRQ#] on L1.top, length 0.0750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(219.6702 mm, 189.2276 mm): Track [/PD_IRQ#] on L1.top, length 0.0750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(219.6702 mm, 189.2276 mm): Track [/PD_IRQ#] on L1.top, length 0.0750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(211.6944 mm, 174.3319 mm): Track [Net-(U11-XTAL2)] on L1.top, length 0.0079 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(63.5000 mm, 126.0000 mm): Track [/USB-C/P2_CC1] on L1.top, length 2.4000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(356.6000 mm, 143.0000 mm): Track [/USB-C 3 CHARGE/P3_CC2] on L1.top, length 2.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(227.4125 mm, 142.6500 mm): Track [Net-(U33-VREG_VOUT)] on L1.top, length 0.0177 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(270.5000 mm, 180.1500 mm): Via [3V3_SSD1] on L1.top - L6.bot
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(271.5000 mm, 180.1500 mm): Via [3V3_SSD1] on L1.top - L6.bot
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(225.4000 mm, 142.8500 mm): Via [/CAMERA/QSPI_SD3] on L1.top - L6.bot
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(63.4000 mm, 129.0000 mm): Track [/USB-C/P2_CC2] on L1.top, length 2.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(63.5000 mm, 143.0000 mm): Track [/USB-C/P1_CC1] on L1.top, length 2.4000 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0750 mm) (L6.bot)
+    Rule: board setup constraints; warning
+    @(358.1463 mm, 147.3498 mm): Track [/THRM#] on L6.bot, length 0.3895 mm
+    @(358.4192 mm, 147.3498 mm): Track [/THRM#] on L6.bot, length 0.2729 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0750 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(84.6839 mm, 135.4492 mm): Track [Net-(U20-SPI_POCI)] on L1.top, length 0.1611 mm
+    @(84.8450 mm, 135.4492 mm): Track [Net-(U20-SPI_POCI)] on L1.top, length 1.2799 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0750 mm) (L6.bot)
+    Rule: board setup constraints; warning
+    @(61.5809 mm, 124.6502 mm): Track [/USB-C/P2_CC2] on L6.bot, length 0.2729 mm
+    @(61.8538 mm, 124.6502 mm): Track [/USB-C/P2_CC2] on L6.bot, length 0.3895 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0756 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(84.0927 mm, 135.4886 mm): Track [Net-(U20-SPI_POCI)] on L1.top, length 0.3972 mm
+    @(84.6839 mm, 135.4492 mm): Track [Net-(U20-SPI_POCI)] on L1.top, length 0.1611 mm
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0098 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(54.3000 mm, 205.7000 mm): Zone 'gnd L1' [GND] on L1.top, priority 0
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0666 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(303.4500 mm, 192.1500 mm): Via [GND] on L1.top - L6.bot
+    @(302.4500 mm, 191.0000 mm): Zone 'U4 gndb' [GND] on L1.top, priority 6
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0539 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(276.7500 mm, 192.6000 mm): Pad 17 [GND] of U1 on L1.top
+    @(54.3000 mm, 205.7000 mm): Zone 'gnd L1' [GND] on L1.top, priority 0
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0461 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(276.7500 mm, 192.6000 mm): Pad 17 [GND] of U1 on L1.top
+    @(54.3000 mm, 205.7000 mm): Zone 'gnd L1' [GND] on L1.top, priority 0
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0625 mm) (L1.top)
+    Rule: board setup constraints; warning
+    @(302.4500 mm, 189.0000 mm): Zone 'U4 gnda' [GND] on L1.top, priority 6
+    @(54.3000 mm, 205.7000 mm): Zone 'gnd L1' [GND] on L1.top, priority 0
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0088 mm) (L3.pwr)
+    Rule: board setup constraints; warning
+    @(54.3000 mm, 205.7000 mm): Zone '5V_SW plane' [5V_SW] on L3.pwr, priority 1
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.0900 mm; actual 0.0579 mm) (L3.pwr)
+    Rule: board setup constraints; warning
+    @(54.3000 mm, 205.7000 mm): Zone '5V_SW plane' [5V_SW] on L3.pwr, priority 1
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(331.0000 mm, 104.0000 mm): Segment on Edge.Cuts
+    @(330.6500 mm, 125.5750 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(331.0000 mm, 104.0000 mm): Segment on Edge.Cuts
+    @(330.9000 mm, 109.7000 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0400 mm)
+    Rule: board setup constraints silk; warning
+    @(331.0000 mm, 104.0000 mm): Segment on Edge.Cuts
+    @(330.9000 mm, 125.3000 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(331.0000 mm, 104.0000 mm): Segment on Edge.Cuts
+    @(351.6000 mm, 125.3000 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(161.0000 mm, 93.0000 mm): Segment on Edge.Cuts
+    @(160.4950 mm, 95.0000 mm): Reference field of J14
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(257.0000 mm, 91.0000 mm): Segment on Edge.Cuts
+[lib_footprint_mismatch]: Footprint 'Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm_ThermalVias' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(347.0000 mm, 135.5000 mm): Footprint U24
+[lib_footprint_mismatch]: Footprint 'QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(226.0000 mm, 145.0000 mm): Footprint U33
+[lib_footprint_mismatch]: Footprint 'Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm_ThermalVias' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(76.0000 mm, 151.5000 mm): Footprint U12
+[lib_footprint_mismatch]: Footprint 'WQFN-28-1EP_4x4mm_P0.4mm_EP2.7x2.7mm' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(211.0000 mm, 162.0000 mm): Footprint U10
+[lib_footprint_mismatch]: Footprint 'Texas_RNQ0040A_WQFN-40-1EP_6x4mm_P0.4mm_EP4.7x2.7mm_ThermalVias' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(76.0000 mm, 119.5000 mm): Footprint U16
+[lib_footprint_mismatch]: Footprint 'QFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(190.0000 mm, 188.0000 mm): Footprint U23
+[lib_footprint_mismatch]: Footprint 'QFN-64-1EP_9x9mm_P0.5mm_EP4.7x4.7mm' does not match copy in library 'Package_DFN_QFN'
+    Local override; warning
+    @(211.0000 mm, 183.0000 mm): Footprint U11
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0211 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0029 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0128 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0128 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0082 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0012 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0314 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0429 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0119 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0012 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0311 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0320 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0012 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(346.9997 mm, 106.3962 mm): Reference field of TP9
+    @(346.9987 mm, 106.1037 mm): Reference field of TP2
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(344.0000 mm, 105.0000 mm): Circle of TP4 on F.Silkscreen
+    @(343.9987 mm, 106.1037 mm): Reference field of TP3
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(348.0000 mm, 150.8050 mm): Reference field of U28
+    @(348.9122 mm, 150.3900 mm): Segment of C194 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(348.0000 mm, 150.8050 mm): Reference field of U28
+    @(348.9122 mm, 151.1100 mm): Segment of C194 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(363.3936 mm, 151.1300 mm): Segment of R79 on F.Silkscreen
+    @(363.5250 mm, 151.4000 mm): Reference field of TP12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(358.5987 mm, 149.7537 mm): Reference field of TP11
+    @(357.4000 mm, 149.2500 mm): Segment of J18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(358.5987 mm, 149.7537 mm): Reference field of TP11
+    @(357.4000 mm, 149.2500 mm): Segment of J18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0362 mm)
+    Rule: board setup constraints silk; warning
+    @(355.4700 mm, 145.9100 mm): Polygon of U25 on F.Silkscreen
+    @(354.3500 mm, 146.0900 mm): Segment of U26 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0362 mm)
+    Rule: board setup constraints silk; warning
+    @(354.3500 mm, 143.0900 mm): Segment of U25 on F.Silkscreen
+    @(355.4700 mm, 142.9100 mm): Polygon of U27 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0303 mm)
+    Rule: board setup constraints silk; warning
+    @(327.1536 mm, 198.1800 mm): Segment of R10 on F.Silkscreen
+    @(327.0000 mm, 198.0550 mm): Reference field of U2
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(350.0000 mm, 105.0000 mm): Circle of TP6 on F.Silkscreen
+    @(349.9987 mm, 106.1037 mm): Reference field of TP1
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0362 mm)
+    Rule: board setup constraints silk; warning
+    @(64.5300 mm, 143.0900 mm): Polygon of U13 on F.Silkscreen
+    @(65.6500 mm, 142.9100 mm): Segment of U14 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0362 mm)
+    Rule: board setup constraints silk; warning
+    @(64.5300 mm, 146.0900 mm): Polygon of U15 on F.Silkscreen
+    @(65.6500 mm, 145.9100 mm): Segment of U13 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0362 mm)
+    Rule: board setup constraints silk; warning
+    @(64.5300 mm, 126.0900 mm): Polygon of U17 on F.Silkscreen
+    @(65.6500 mm, 125.9100 mm): Segment of U18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0362 mm)
+    Rule: board setup constraints silk; warning
+    @(64.5300 mm, 129.0900 mm): Polygon of U19 on F.Silkscreen
+    @(65.6500 mm, 128.9100 mm): Segment of U17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0328 mm)
+    Rule: board setup constraints silk; warning
+    @(78.5000 mm, 131.3050 mm): Reference field of U20
+    @(78.1344 mm, 131.5100 mm): Segment of C156 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(182.7722 mm, 201.8600 mm): Segment of C208 on F.Silkscreen
+    @(183.6550 mm, 202.5000 mm): Reference field of J12
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0412 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0176 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0476 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0282 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0452 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(203.3000 mm, 92.8000 mm): Segment of J11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0057 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0417 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(203.3000 mm, 92.8000 mm): Segment of J11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0206 mm)
+    Rule: board setup constraints silk; warning
+    @(211.0000 mm, 177.1550 mm): Reference field of U11
+    @(210.8378 mm, 177.3600 mm): Segment of C99 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0386 mm)
+    Rule: board setup constraints silk; warning
+    @(211.0000 mm, 177.1550 mm): Reference field of U11
+    @(210.8378 mm, 176.6400 mm): Segment of C99 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(191.1064 mm, 184.1200 mm): Segment of R78 on F.Silkscreen
+    @(190.0000 mm, 184.6550 mm): Reference field of U23
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(190.0000 mm, 184.6550 mm): Reference field of U23
+    @(191.1064 mm, 184.8800 mm): Segment of R78 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0456 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0012 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0034 mm)
+    Rule: board setup constraints silk; warning
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.0500 mm; actual 0.0027 mm)
+    Rule: board setup constraints silk; warning
+    @(227.4050 mm, 128.7675 mm): Reference field of U34
+    @(227.8778 mm, 128.3600 mm): Segment of C240 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(343.9987 mm, 106.1037 mm): Reference field of TP3
+    @(344.0000 mm, 105.0000 mm): Pad 1 [/SUS_S3#] of TP4 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(348.0000 mm, 150.8050 mm): Reference field of U28
+    @(348.5400 mm, 150.7500 mm): Pad 1 [GND] of C194 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(363.5250 mm, 151.4000 mm): Reference field of TP12
+    @(362.7300 mm, 150.7500 mm): Pad 2 [GND] of R79 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(363.5250 mm, 151.4000 mm): Reference field of TP12
+    @(363.7500 mm, 150.7500 mm): Pad 1 [Net-(J18-SHIELD)] of R79 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(355.4700 mm, 148.9100 mm): Polygon of U26 on F.Silkscreen
+    @(355.4200 mm, 149.5000 mm): Pad 1 [/USB-C 3 CHARGE/P3_VBUS] of C181 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(327.0000 mm, 198.0550 mm): Reference field of U2
+    @(327.5100 mm, 197.8000 mm): Pad 1 [Net-(U2-FB)] of R10 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(327.0000 mm, 198.0550 mm): Reference field of U2
+    @(326.4900 mm, 197.8000 mm): Pad 2 [GND] of R10 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(349.9987 mm, 106.1037 mm): Reference field of TP1
+    @(350.0000 mm, 105.0000 mm): Pad 1 [/LID#] of TP6 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(67.2500 mm, 147.5000 mm): Reference field of U15
+    @(68.5200 mm, 147.3000 mm): Pad 1 [/USB-C/P1_TX2_P] of C116 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(78.5000 mm, 131.3050 mm): Reference field of U20
+    @(77.5000 mm, 131.0000 mm): Pad 1 [5V_SW] of C156 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(78.5000 mm, 131.3050 mm): Reference field of U20
+    @(79.0500 mm, 131.0000 mm): Pad 2 [GND] of C156 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(67.2500 mm, 141.5000 mm): Reference field of U14
+    @(68.5200 mm, 141.7000 mm): Pad 1 [/USB-C/P1_TX1_P] of C114 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(183.6550 mm, 202.5000 mm): Reference field of J12
+    @(182.6500 mm, 203.2500 mm): Pad 1 [Net-(U22-VREF)] of C209 on L1.top
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+[copper_sliver]: Copper sliver (L1.top)
+    Local override; warning
+[copper_sliver]: Copper sliver (L1.top)
+    Local override; warning
+[copper_sliver]: Copper sliver (L1.top)
+    Local override; warning
+
+** Found 141 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(73.5000 mm, 136.6800 mm): Via [3V3_ALW] on L1.top - L6.bot
+    @(75.1500 mm, 135.0000 mm): Track [3V3_ALW] on L1.top, length 0.6200 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(360.5500 mm, 111.6000 mm): Track [/EC / system/EC_BOOT] on L1.top, length 4.1000 mm
+    @(340.4000 mm, 124.5000 mm): Pad 4 [/EC / system/EC_BOOT] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.1000 mm, 139.3500 mm): Pad 28 [/EC_SDA] of U20 on L1.top
+    @(83.5000 mm, 140.7500 mm): Pad 2 [/EC_SDA] of R68 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(165.7500 mm, 97.8000 mm): Pad 11 [/EC_SDA] of J14 on L1.top
+    @(83.5000 mm, 140.7500 mm): Pad 2 [/EC_SDA] of R68 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.5000 mm, 186.0500 mm): Pad 19 [/EC_SDA] of U23 on L1.top
+    @(165.7500 mm, 97.8000 mm): Pad 11 [/EC_SDA] of J14 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.5000 mm, 186.0500 mm): Pad 19 [/EC_SDA] of U23 on L1.top
+    @(306.5000 mm, 200.5000 mm): Pad 1 [/EC_SDA] of J6 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(306.5000 mm, 200.5000 mm): Pad 1 [/EC_SDA] of J6 on L1.top
+    @(346.0000 mm, 155.9250 mm): Pad 8 [/EC_SDA] of U28 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(346.0000 mm, 155.9250 mm): Pad 8 [/EC_SDA] of U28 on L1.top
+    @(341.2500 mm, 124.5000 mm): Pad 5 [/EC_SDA] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.2500 mm, 97.8000 mm): Pad 10 [/EC_SCL] of J14 on L1.top
+    @(83.2500 mm, 139.2500 mm): Pad 2 [/EC_SCL] of R67 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.2710 mm, 185.4201 mm): Track [/EC_SCL] on L1.top, length 0.4975 mm
+    @(166.2500 mm, 97.8000 mm): Pad 10 [/EC_SCL] of J14 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(337.9996 mm, 160.4545 mm): Track [/EC_SCL] on L1.top, length 4.2087 mm
+    @(346.4000 mm, 155.9250 mm): Pad 9 [/EC_SCL] of U28 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(308.5000 mm, 200.5000 mm): Pad 3 [/EC / system/PB_PROCHOT#] of J6 on L1.top
+    @(343.8000 mm, 124.5000 mm): Pad 8 [/EC / system/PB_PROCHOT#] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(309.5000 mm, 200.5000 mm): Pad 4 [/EC / system/PB_CHRG_OK] of J6 on L1.top
+    @(344.6500 mm, 124.5000 mm): Pad 9 [/EC / system/PB_CHRG_OK] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(345.5000 mm, 124.5000 mm): Pad 10 [/EN_12V] of U8 on L1.top
+    @(276.7500 mm, 186.7400 mm): Pad 1 [/EN_12V] of R2 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(346.3500 mm, 124.5000 mm): Pad 11 [/EN_5V_SW] of U8 on L1.top
+    @(300.3750 mm, 191.6000 mm): Pad 7 [/EN_5V_SW] of U4 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(347.2000 mm, 124.5000 mm): Pad 12 [/EN_3V3_SW] of U8 on L1.top
+    @(341.8000 mm, 192.8000 mm): Pad 1 [/EN_3V3_SW] of U5 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(207.2500 mm, 196.7500 mm): Pad 1 [/EN_SSD0] of R24 on L1.top
+    @(208.9750 mm, 198.1000 mm): Pad 3 [/EN_SSD0] of U6 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(208.9750 mm, 198.1000 mm): Pad 3 [/EN_SSD0] of U6 on L1.top
+    @(348.0500 mm, 124.5000 mm): Pad 13 [/EN_SSD0] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(208.9750 mm, 198.9000 mm): Pad 5 [/EN_SSD1] of U6 on L1.top
+    @(207.5000 mm, 199.7500 mm): Pad 1 [/EN_SSD1] of R25 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(348.9000 mm, 124.5000 mm): Pad 14 [/EN_SSD1] of U8 on L1.top
+    @(208.9750 mm, 198.9000 mm): Pad 5 [/EN_SSD1] of U6 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.2500 mm, 153.2500 mm): Pad 1 [/EN_WLAN] of R26 on L1.top
+    @(187.9750 mm, 154.6000 mm): Pad 3 [/EN_WLAN] of U7 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.9750 mm, 154.6000 mm): Pad 3 [/EN_WLAN] of U7 on L1.top
+    @(349.7500 mm, 124.5000 mm): Pad 15 [/EN_WLAN] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.7500 mm, 142.2500 mm): Pad 2 [/PD_IRQ#] of R69 on L1.top
+    @(219.6702 mm, 189.2276 mm): Track [/PD_IRQ#] on L1.top, length 0.0750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(346.8000 mm, 155.9250 mm): Pad 10 [/PD_IRQ#] of U28 on L1.top
+    @(350.8000 mm, 123.4500 mm): Pad 16 [/PD_IRQ#] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(346.8000 mm, 155.9250 mm): Pad 10 [/PD_IRQ#] of U28 on L1.top
+    @(219.6702 mm, 189.2276 mm): Track [/PD_IRQ#] on L1.top, length 0.0750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.8000 mm, 122.6000 mm): Pad 17 [/PG_12V] of U8 on L1.top
+    @(275.7500 mm, 187.8000 mm): Track [/PG_12V] on L1.top, length 1.0600 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(331.0900 mm, 197.8000 mm): Pad 1 [/PG_5V_ALW] of R8 on L1.top
+    @(350.8000 mm, 121.7500 mm): Pad 18 [/PG_5V_ALW] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.8000 mm, 120.9000 mm): Pad 19 [/PG_5V_SW] of U8 on L1.top
+    @(299.3250 mm, 191.4500 mm): Pad 5 [/PG_5V_SW] of U4 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.8000 mm, 120.0500 mm): Pad 20 [/PG_3V3_SW] of U8 on L1.top
+    @(343.3000 mm, 192.8000 mm): Pad 4 [/PG_3V3_SW] of U5 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.8000 mm, 118.3500 mm): Pad 22 [/EC / system/FAN0_TACH] of U8 on L1.top
+    @(82.9000 mm, 108.3750 mm): Pad 3 [/EC / system/FAN0_TACH] of J4 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(336.6000 mm, 152.6250 mm): Track [/EC / system/FAN1_TACH] on L1.top, length 1.6138 mm
+    @(350.8000 mm, 114.9500 mm): Pad 26 [/EC / system/FAN1_TACH] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(240.0625 mm, 204.9500 mm): Pad 2 [/EC / system/LID_SENSE] of U9 on L1.top
+    @(350.8000 mm, 114.1000 mm): Pad 27 [/EC / system/LID_SENSE] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.0000 mm, 108.0000 mm): Pad 1 [/PWRBTN#] of TP1 on L1.top
+    @(233.9000 mm, 106.6970 mm): Pad B12 [/PWRBTN#] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(347.0000 mm, 108.0000 mm): Pad 1 [/SYS_RESET#] of TP2 on L1.top
+    @(215.4000 mm, 106.6970 mm): Pad B49 [/SYS_RESET#] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.8000 mm, 112.4000 mm): Pad 29 [/SYS_RESET#] of U8 on L1.top
+    @(347.0000 mm, 108.0000 mm): Pad 1 [/SYS_RESET#] of TP2 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(352.5000 mm, 111.5000 mm): Pad 1 [/EC / system/PWR_BTN] of C60 on L1.top
+    @(357.5510 mm, 107.1346 mm): Track [/EC / system/PWR_BTN] on L6.bot, length 11.6575 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.4000 mm, 101.2970 mm): Pad A103 [/LID#] of J3 on L1.top
+    @(349.8244 mm, 106.5997 mm): Track [/LID#] on L6.bot, length 2.8253 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.4000 mm, 106.6970 mm): Pad B103 [/SLEEP#] of J3 on L1.top
+    @(348.9000 mm, 110.5000 mm): Pad 32 [/SLEEP#] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(226.4000 mm, 101.2970 mm): Pad A27 [/BATLOW#] of J3 on L1.top
+    @(348.0500 mm, 110.5000 mm): Pad 33 [/BATLOW#] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(227.9000 mm, 106.6970 mm): Pad B24 [/PWR_OK] of J3 on L1.top
+    @(344.0000 mm, 108.0000 mm): Track [/PWR_OK] on L1.top, length 1.3384 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(344.0000 mm, 105.0000 mm): Track [/SUS_S3#] on L1.top, length 1.3773 mm
+    @(232.4000 mm, 101.2970 mm): Pad A15 [/SUS_S3#] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(227.9000 mm, 101.2970 mm): Pad A24 [/SUS_S5#] of J3 on L1.top
+    @(341.0000 mm, 106.5000 mm): Track [/SUS_S5#] on L1.top, length 2.9121 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(222.4000 mm, 101.2970 mm): Pad A35 [/THRMTRIP#] of J3 on L1.top
+    @(344.6500 mm, 110.5000 mm): Pad 37 [/THRMTRIP#] of U8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(214.9000 mm, 106.6970 mm): Pad B50 [/CB_RESET#] of J3 on L1.top
+    @(271.7750 mm, 167.5000 mm): Track [/CB_RESET#] on L1.top, length 0.9829 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(356.4500 mm, 116.3000 mm): Pad 1 [/EC / system/EC_EN] of SW3 on L1.top
+    @(339.2500 mm, 108.7500 mm): Track [/EC / system/EC_EN] on L1.top, length 1.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.7264 mm, 131.2500 mm): Track [/USB-C/P2_CC1] on L1.top, length 0.6381 mm
+    @(63.5000 mm, 126.0000 mm): Track [/USB-C/P2_CC1] on L1.top, length 2.4000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.7000 mm, 128.0000 mm): Track [/USB-C/P2_SBU1] on L1.top, length 1.8350 mm
+    @(78.9625 mm, 118.5000 mm): Pad 27 [/USB-C/P2_SBU1] of U16 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.5900 mm, 116.5000 mm): Pad 1 [/USB-C/P2_SBU1] of R65 on L1.top
+    @(78.9625 mm, 118.5000 mm): Pad 27 [/USB-C/P2_SBU1] of U16 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 118.9000 mm): Pad 26 [/USB-C/P2_SBU2] of U16 on L1.top
+    @(64.7375 mm, 117.1318 mm): Track [/USB-C/P2_SBU2] on L6.bot, length 17.2703 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.4400 mm, 133.5000 mm): Pad 1 [VDD] of C219 on L1.top
+    @(191.9625 mm, 136.9500 mm): Pad 2 [VDD] of Q3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.9625 mm, 136.9500 mm): Pad 2 [VDD] of Q3 on L1.top
+    @(190.1500 mm, 138.5200 mm): Pad 1 [VDD] of R94 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.9625 mm, 136.9500 mm): Pad 2 [VDD] of Q3 on L1.top
+    @(257.0000 mm, 205.6000 mm): Zone 'VDD entry' [VDD] on L1.top, priority 3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(346.2500 mm, 139.2500 mm): Pad 2 [Net-(U24-MODE)] of R80 on L1.top
+    @(348.0000 mm, 137.4625 mm): Pad 17 [Net-(U24-MODE)] of U24 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(345.0750 mm, 155.0000 mm): Pad 6 [/USB-C 3 CHARGE/P3_SS_EN] of U28 on L1.top
+    @(349.9625 mm, 134.9000 mm): Pad 26 [/USB-C 3 CHARGE/P3_SS_EN] of U24 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(349.2000 mm, 152.0750 mm): Pad 29 [/USB-C 3 CHARGE/P3_CC2] of U28 on L1.top
+    @(351.0000 mm, 150.7500 mm): Pad 1 [/USB-C 3 CHARGE/P3_CC2] of C195 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(356.6000 mm, 143.0000 mm): Track [/USB-C 3 CHARGE/P3_CC2] on L1.top, length 2.5000 mm
+    @(351.0000 mm, 150.7500 mm): Pad 1 [/USB-C 3 CHARGE/P3_CC2] of C195 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(353.5000 mm, 117.7500 mm): Pad 1 [Net-(Q1-G)] of R31 on L1.top
+    @(78.3750 mm, 106.0500 mm): Pad 1 [Net-(Q1-G)] of Q1 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.0750 mm, 101.0000 mm): Pad 1 [VBAT_PANEL] of R92 on L1.top
+    @(193.9000 mm, 133.5000 mm): Pad 1 [VBAT_PANEL] of C218 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.8375 mm, 136.0000 mm): Pad 3 [VBAT_PANEL] of Q3 on L1.top
+    @(196.1500 mm, 136.0000 mm): Pad 1 [VBAT_PANEL] of C217 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.9000 mm, 133.5000 mm): Pad 1 [VBAT_PANEL] of C218 on L1.top
+    @(193.8375 mm, 136.0000 mm): Pad 3 [VBAT_PANEL] of Q3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.2500 mm, 96.6200 mm): Pad 37 [Net-(J11-Pin_36)] of J11 on L1.top
+    @(172.9000 mm, 101.0000 mm): Pad 2 [Net-(J11-Pin_36)] of R92 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.7500 mm, 96.6200 mm): Pad 36 [Net-(J11-Pin_36)] of J11 on L1.top
+    @(183.2500 mm, 96.6200 mm): Pad 37 [Net-(J11-Pin_36)] of J11 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.9406 mm, 155.3656 mm): Track [/EDP_VDD_EN] on L1.top, length 0.5305 mm
+    @(201.4000 mm, 101.2970 mm): Pad A77 [/EDP_VDD_EN] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.7750 mm, 174.7500 mm): Pad 55 [/WAKE0#] of J10 on L1.top
+    @(148.2250 mm, 197.0000 mm): Pad 54 [/WAKE0#] of J8 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(206.9000 mm, 106.6970 mm): Pad B66 [/WAKE0#] of J3 on L1.top
+    @(155.7750 mm, 174.7500 mm): Pad 55 [/WAKE0#] of J10 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(271.7750 mm, 166.5000 mm): Pad 54 [/WAKE0#] of J9 on L1.top
+    @(206.9000 mm, 106.6970 mm): Pad B66 [/WAKE0#] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.6500 mm, 99.3200 mm): Pad 1 [/EDP_TX1_N] of C84 on L1.top
+    @(202.9000 mm, 101.2970 mm): Pad A74 [/EDP_TX1_N] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 150.5000 mm): Pad 27 [/USB-C/P1_SBU1] of U12 on L1.top
+    @(80.5000 mm, 147.0000 mm): Pad 1 [/USB-C/P1_SBU1] of R58 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 150.5000 mm): Pad 27 [/USB-C/P1_SBU1] of U12 on L1.top
+    @(65.5350 mm, 145.0000 mm): Pad 7 [/USB-C/P1_SBU1] of U13 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.9059 mm, 145.5935 mm): Track [/USB-C/P1_SBU2] on L6.bot, length 5.7721 mm
+    @(78.9625 mm, 150.9000 mm): Pad 26 [/USB-C/P1_SBU2] of U12 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(277.0000 mm, 174.7000 mm): Via [3V3_SSD1] on L1.top - L6.bot
+    @(274.9000 mm, 167.0000 mm): Track [3V3_SSD1] on L6.bot, length 0.6000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(350.6000 mm, 154.0700 mm): Zone 'PPHV to J19' [Net-(J19-Pin_1)] on L1.top, priority 6
+    @(350.6000 mm, 154.0700 mm): Zone 'PPHV to J19' [Net-(J19-Pin_1)] on L1.top, priority 6
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.6500 mm, 138.5000 mm): Pad 1 [1V8_PANEL] of C216 on L1.top
+    @(186.4700 mm, 135.6750 mm): Pad 1 [1V8_PANEL] of U32 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.6125 mm, 129.5000 mm): Pad 6 [1V8_PANEL] of U30 on L1.top
+    @(186.4700 mm, 135.6750 mm): Pad 1 [1V8_PANEL] of U32 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.1500 mm, 127.5000 mm): Pad 1 [1V8_PANEL] of C212 on L1.top
+    @(187.6125 mm, 129.5000 mm): Pad 6 [1V8_PANEL] of U30 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.6500 mm, 127.5000 mm): Pad 1 [1V8_PANEL] of C213 on L1.top
+    @(188.1500 mm, 127.5000 mm): Pad 1 [1V8_PANEL] of C212 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.1875 mm, 129.5000 mm): Pad 1 [1V8_PANEL] of U31 on L1.top
+    @(193.6125 mm, 130.0000 mm): Pad 5 [1V8_PANEL] of U31 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.1875 mm, 129.5000 mm): Pad 1 [1V8_PANEL] of U31 on L1.top
+    @(191.6500 mm, 127.5000 mm): Pad 1 [1V8_PANEL] of C213 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.9000 mm, 129.0000 mm): Pad 1 [3V3_PANEL] of C89 on L1.top
+    @(183.9000 mm, 130.5000 mm): Pad 1 [3V3_PANEL] of C90 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.7550 mm, 141.5000 mm): Pad 1 [3V3_PANEL] of Q4 on L1.top
+    @(190.0250 mm, 155.8000 mm): Pad 9 [3V3_PANEL] of U7 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.6500 mm, 127.5000 mm): Pad 1 [3V3_PANEL] of C211 on L1.top
+    @(186.1875 mm, 129.5000 mm): Pad 1 [3V3_PANEL] of U30 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.6500 mm, 127.5000 mm): Pad 1 [3V3_PANEL] of C211 on L1.top
+    @(183.9000 mm, 129.0000 mm): Pad 1 [3V3_PANEL] of C89 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.3300 mm, 136.3250 mm): Pad 3 [3V3_PANEL] of U32 on L1.top
+    @(184.7550 mm, 141.5000 mm): Pad 1 [3V3_PANEL] of Q4 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.3300 mm, 135.6750 mm): Track [3V3_PANEL] on L1.top, length 0.2200 mm
+    @(187.6125 mm, 130.0000 mm): Pad 5 [3V3_PANEL] of U30 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.6125 mm, 130.0000 mm): Pad 5 [3V3_PANEL] of U30 on L1.top
+    @(186.1875 mm, 129.5000 mm): Pad 1 [3V3_PANEL] of U30 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.6500 mm, 136.0000 mm): Pad 1 [3V3_PANEL] of C215 on L1.top
+    @(187.5500 mm, 135.6750 mm): Track [3V3_PANEL] on L1.top, length 0.6500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.0250 mm, 155.8000 mm): Pad 9 [3V3_PANEL] of U7 on L1.top
+    @(190.0250 mm, 156.2000 mm): Pad 8 [3V3_PANEL] of U7 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.6125 mm, 129.5000 mm): Pad 6 [3V3_PANEL] of U31 on L1.top
+    @(187.6125 mm, 130.0000 mm): Pad 5 [3V3_PANEL] of U30 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(194.1500 mm, 127.5000 mm): Pad 1 [3V3_PANEL] of C214 on L1.top
+    @(193.6125 mm, 129.5000 mm): Pad 6 [3V3_PANEL] of U31 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.7500 mm, 96.6200 mm): Pad 6 [3V3_PANEL] of J11 on L1.top
+    @(194.1500 mm, 127.5000 mm): Pad 1 [3V3_PANEL] of C214 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.2500 mm, 96.6200 mm): Pad 5 [3V3_PANEL] of J11 on L1.top
+    @(198.7500 mm, 96.6200 mm): Pad 6 [3V3_PANEL] of J11 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.7500 mm, 96.6200 mm): Pad 4 [3V3_PANEL] of J11 on L1.top
+    @(199.2500 mm, 96.6200 mm): Pad 5 [3V3_PANEL] of J11 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.3500 mm, 99.3200 mm): Pad 1 [/EDP_TX3_P] of C87 on L1.top
+    @(199.4000 mm, 101.2970 mm): Pad A81 [/EDP_TX3_P] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.2500 mm, 97.8000 mm): Pad 8 [/CAMERA/MIC_SW] of J14 on L1.top
+    @(222.5625 mm, 143.2000 mm): Pad 3 [/CAMERA/MIC_SW] of U33 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.2875 mm, 126.0000 mm): Pad 3 [Net-(U33-GPIO2)] of U35 on L1.top
+    @(222.5625 mm, 143.6000 mm): Pad 4 [Net-(U33-GPIO2)] of U33 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(227.0000 mm, 148.4375 mm): Pad 24 [Net-(U33-SWCLK)] of U33 on L1.top
+    @(227.0000 mm, 153.7500 mm): Pad 1 [Net-(U33-SWCLK)] of TP15 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.1500 mm, 137.5000 mm): Pad 2 [Net-(Q3-G)] of R94 on L1.top
+    @(191.9625 mm, 135.0500 mm): Pad 1 [Net-(Q3-G)] of Q3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.1500 mm, 137.5000 mm): Pad 2 [Net-(Q3-G)] of R94 on L1.top
+    @(189.1700 mm, 142.0000 mm): Pad 1 [Net-(Q3-G)] of R95 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.9625 mm, 135.0500 mm): Pad 1 [Net-(Q3-G)] of Q3 on L1.top
+    @(191.4000 mm, 133.5000 mm): Pad 2 [Net-(Q3-G)] of C219 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.5000 mm, 132.6500 mm): Pad 47 [/USB-C/P2_CC2] of U20 on L1.top
+    @(80.7500 mm, 129.7500 mm): Pad 1 [/USB-C/P2_CC2] of C160 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.8500 mm, 99.3200 mm): Pad 1 [/EDP_TX0_P] of C81 on L1.top
+    @(202.4000 mm, 101.2970 mm): Pad A75 [/EDP_TX0_P] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.5000 mm, 94.0000 mm): Pad 1 [Net-(J11-Pin_34)] of TP13 on L1.top
+    @(184.7500 mm, 96.6200 mm): Pad 34 [Net-(J11-Pin_34)] of J11 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.7500 mm, 96.6200 mm): Pad 34 [Net-(J11-Pin_34)] of J11 on L1.top
+    @(199.2500 mm, 99.2500 mm): Pad 2 [Net-(J11-Pin_34)] of R91 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(342.4800 mm, 158.5000 mm): Pad 1 [Net-(U28-I2Cc_IRQ)] of R85 on L1.top
+    @(350.0000 mm, 155.9250 mm): Pad 18 [Net-(U28-I2Cc_IRQ)] of U28 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(345.0750 mm, 153.4000 mm): Pad 2 [Net-(U28-ADCIN1)] of U28 on L1.top
+    @(339.2300 mm, 152.7500 mm): Pad 2 [Net-(U28-ADCIN1)] of R82 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(347.5000 mm, 157.2500 mm): Pad 1 [Net-(U28-ADCIN1)] of R81 on L1.top
+    @(345.0750 mm, 153.4000 mm): Pad 2 [Net-(U28-ADCIN1)] of U28 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.5000 mm, 143.0000 mm): Track [/USB-C/P1_CC1] on L1.top, length 2.4000 mm
+    @(79.5000 mm, 140.7500 mm): Pad 2 [/USB-C/P1_CC1] of C157 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.5000 mm, 140.7500 mm): Pad 2 [/USB-C/P1_CC1] of C157 on L1.top
+    @(79.5000 mm, 139.3500 mm): Pad 24 [/USB-C/P1_CC1] of U20 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.8500 mm, 99.3200 mm): Pad 1 [/EDP_TX2_P] of C85 on L1.top
+    @(204.4000 mm, 101.2970 mm): Pad A71 [/EDP_TX2_P] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 120.9000 mm): Pad 21 [/USB-C/PD_I2C3_SCL] of U16 on L1.top
+    @(78.3000 mm, 139.3500 mm): Pad 21 [/USB-C/PD_I2C3_SCL] of U20 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 152.9000 mm): Pad 21 [/USB-C/PD_I2C3_SCL] of U12 on L1.top
+    @(84.5100 mm, 143.6000 mm): Pad 2 [/USB-C/PD_I2C3_SCL] of R72 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.5100 mm, 143.6000 mm): Pad 2 [/USB-C/PD_I2C3_SCL] of R72 on L1.top
+    @(78.3000 mm, 139.3500 mm): Pad 21 [/USB-C/PD_I2C3_SCL] of U20 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 120.5000 mm): Pad 22 [/USB-C/PD_I2C3_SDA] of U16 on L1.top
+    @(78.7000 mm, 139.3500 mm): Pad 22 [/USB-C/PD_I2C3_SDA] of U20 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 152.5000 mm): Pad 22 [/USB-C/PD_I2C3_SDA] of U12 on L1.top
+    @(84.5100 mm, 144.8000 mm): Pad 2 [/USB-C/PD_I2C3_SDA] of R73 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.5100 mm, 144.8000 mm): Pad 2 [/USB-C/PD_I2C3_SDA] of R73 on L1.top
+    @(78.7000 mm, 139.3500 mm): Pad 22 [/USB-C/PD_I2C3_SDA] of U20 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(227.9000 mm, 113.3030 mm): Pad C24 [/DDI1_HPD] of J3 on L1.top
+    @(83.7495 mm, 141.5422 mm): Track [/DDI1_HPD] on L6.bot, length 2.4428 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9625 mm, 120.1000 mm): Pad 23 [/DDI3_HPD] of U16 on L1.top
+    @(81.8500 mm, 137.8000 mm): Pad 31 [/DDI3_HPD] of U20 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.8500 mm, 137.8000 mm): Pad 31 [/DDI3_HPD] of U20 on L1.top
+    @(217.9000 mm, 113.3030 mm): Pad C44 [/DDI3_HPD] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(194.3500 mm, 99.3200 mm): Pad 1 [/EDP_TX1_P] of C83 on L1.top
+    @(203.4000 mm, 101.2970 mm): Pad A73 [/EDP_TX1_P] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.1875 mm, 130.5000 mm): Pad 3 [/EDP/PANEL_HPD] of U31 on L1.top
+    @(200.7500 mm, 96.6200 mm): Pad 2 [/EDP/PANEL_HPD] of J11 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.4000 mm, 101.2970 mm): Pad A87 [/EDP_HPD] of J3 on L1.top
+    @(193.6125 mm, 130.5000 mm): Track [/EDP_HPD] on L1.top, length 0.7071 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.1500 mm, 99.3200 mm): Pad 1 [/EDP_TX2_N] of C86 on L1.top
+    @(203.9000 mm, 101.2970 mm): Pad A72 [/EDP_TX2_N] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.8500 mm, 137.4000 mm): Pad 32 [Net-(U20-I2C2_SCL)] of U20 on L1.top
+    @(83.2500 mm, 134.5000 mm): Pad 2 [Net-(U20-I2C2_SCL)] of R70 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.6500 mm, 99.3200 mm): Pad 1 [/EDP_AUX_P] of C80 on L1.top
+    @(198.4000 mm, 101.2970 mm): Pad A83 [/EDP_AUX_P] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.2500 mm, 97.8000 mm): Pad 6 [/CAMERA/MIC_CLK] of J14 on L1.top
+    @(219.7125 mm, 126.0000 mm): Pad 4 [/CAMERA/MIC_CLK] of U35 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.6000 mm, 107.3000 mm): Zone '12V COMe AB' [VCC_12V] on L1.top, priority 3
+    @(184.6000 mm, 107.3000 mm): Zone '12V COMe AB' [VCC_12V] on L1.top, priority 3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.7500 mm, 96.6200 mm): Pad 40 [Net-(J11-Pin_39)] of J11 on L1.top
+    @(172.9000 mm, 103.2000 mm): Pad 2 [Net-(J11-Pin_39)] of R93 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.2500 mm, 96.6200 mm): Pad 39 [Net-(J11-Pin_39)] of J11 on L1.top
+    @(181.7500 mm, 96.6200 mm): Pad 40 [Net-(J11-Pin_39)] of J11 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.6125 mm, 130.5000 mm): Pad 4 [/EDP/EL_ON3] of U30 on L1.top
+    @(188.1500 mm, 132.5000 mm): Pad 1 [/EDP/EL_ON3] of R89 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.2300 mm, 99.2500 mm): Pad 1 [/EDP/EL_ON3] of R91 on L1.top
+    @(187.6125 mm, 130.5000 mm): Pad 4 [/EDP/EL_ON3] of U30 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.2500 mm, 96.6200 mm): Pad 1 [/EDP/EL_ON3] of J11 on L1.top
+    @(198.2300 mm, 99.2500 mm): Pad 1 [/EDP/EL_ON3] of R91 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.1875 mm, 130.5000 mm): Pad 3 [/EDP_BKLT_EN] of U30 on L1.top
+    @(200.4000 mm, 106.6970 mm): Pad B79 [/EDP_BKLT_EN] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.8500 mm, 135.8000 mm): Pad 36 [Net-(U20-SPI_POCI)] of U20 on L1.top
+    @(84.0927 mm, 135.4886 mm): Track [Net-(U20-SPI_POCI)] on L6.bot, length 6.8639 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.2300 mm, 134.7500 mm): Pad 1 [Net-(U21-~{HOLD}/~{RESET}/IO_{3})] of R87 on L1.top
+    @(83.5200 mm, 127.5000 mm): Pad 7 [Net-(U21-~{HOLD}/~{RESET}/IO_{3})] of U21 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.2500 mm, 96.6200 mm): Pad 3 [Net-(J11-Pin_3)] of J11 on L1.top
+    @(224.4500 mm, 158.0500 mm): Pad 2 [Net-(J11-Pin_3)] of R88 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.1500 mm, 99.3200 mm): Pad 1 [/EDP_TX0_N] of C82 on L1.top
+    @(201.9000 mm, 101.2970 mm): Pad A76 [/EDP_TX0_N] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.6500 mm, 99.3200 mm): Pad 1 [/EDP_TX3_N] of C88 on L1.top
+    @(198.9000 mm, 101.2970 mm): Pad A82 [/EDP_TX3_N] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.3500 mm, 99.3200 mm): Pad 1 [/EDP_AUX_N] of C79 on L1.top
+    @(197.9000 mm, 101.2970 mm): Pad A84 [/EDP_AUX_N] of J3 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.9000 mm, 101.2970 mm): Pad A98 [/SER0_TX] of J3 on L1.top
+    @(249.0000 mm, 200.5000 mm): Pad 1 [/SER0_TX] of J22 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.7000 mm, 139.3500 mm): Pad 17 [Net-(U20-GPIO1)] of U20 on L1.top
+    @(80.7300 mm, 144.2000 mm): Pad 1 [Net-(U20-GPIO1)] of R74 on L1.top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(336.2500 mm, 144.5000 mm): Pad 3 [/EC / system/FAN1_PWM_DRV] of Q2 on L1.top
+    @(336.6000 mm, 153.8750 mm): Pad 4 [/EC / system/FAN1_PWM_DRV] of J5 on L1.top
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
