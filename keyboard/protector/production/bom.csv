@@ -1,0 +1,6 @@
+Comment,Designator,Footprint,LCSC Part #,MPN,Manufacturer,Qty,DNP,JLC type,LCSC stock,Unit price USD
+BQ29707,U1,WSON-6_1.5x1.5mm_P0.5mm,C2864878,,,1,,,,
+CSD16301Q2,"Q1,Q2",Texas_DQK,C140340,,,2,,,,
+330R,R1,R_0402_1005Metric,C25104,,,1,,,,
+2.2k,R2,R_0402_1005Metric,C25879,,,1,,,,
+0.1uF,C1,C_0402_1005Metric,C307331,,,1,,,,
