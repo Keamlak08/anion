@@ -22,7 +22,8 @@
 # aux only runs at 1 MHz, its pull resistors can hang off one side
 (rule "aux skew"
   (condition "A.inDiffPair('*') && A.NetName == '/DDI?_AUX_?'")
-  (constraint skew (max 5mm) (within_diff_pairs)))
+  (constraint skew (max 5mm) (within_diff_pairs))
+  (constraint diff_pair_uncoupled (max 12mm)))
 
 # high speed stays on the outer layers over solid gnd (L2 / L5), only via through when it has to
 (rule "hs layers"
