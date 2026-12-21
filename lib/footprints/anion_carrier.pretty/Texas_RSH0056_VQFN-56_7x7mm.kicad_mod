@@ -139,4 +139,9 @@
 	(pad "59" smd roundrect (at 1.05 0) (size 3.4 5.5) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.0147)
 		(solder_paste_margin_ratio -0.2)
 		(uuid "d92ca53c-e69e-41a8-ba6e-d5fcd269dc04"))
+	(model "${KIPRJMOD}/../lib/3dmodels/Texas_RSH0056_VQFN-56_7x7mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

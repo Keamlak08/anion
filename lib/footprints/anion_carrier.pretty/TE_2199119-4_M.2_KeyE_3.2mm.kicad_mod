@@ -92,4 +92,14 @@
 	(pad "" smd rect (at 10.35 -3) (size 1.2 2.75) (layers "F.Cu" "F.Paste" "F.Mask") (uuid "4a8aca69-af3c-4d73-9bbf-4ec3f99a641b"))
 	(pad "" np_thru_hole circle (at -10 1.5) (size 1.1 1.1) (drill 1.1) (layers "*.Cu" "*.Mask") (uuid "9a5186df-f212-4fa3-9265-cce60de81532"))
 	(pad "" np_thru_hole circle (at 10 1.5) (size 1.6 1.6) (drill 1.6) (layers "*.Cu" "*.Mask") (uuid "0d4a170a-1afc-479e-aea7-baeda5385b67"))
+	(model "${KIPRJMOD}/../lib/3dmodels/TE_2199119-4_M.2_socket_KeyE.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+	(model "${KIPRJMOD}/../lib/3dmodels/M.2_2230_E_S3_card.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

@@ -16658,7 +16658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
 			(at 123.19 182.626 90)
 			(hide yes)
 			(show_name no)
@@ -18333,7 +18333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
 			(at 123.19 190.246 90)
 			(hide yes)
 			(show_name no)
@@ -18448,7 +18448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
 			(at 123.19 175.006 90)
 			(hide yes)
 			(show_name no)
@@ -18700,7 +18700,7 @@
 		(fields_autoplaced yes)
 		(uuid "1642e3b9-343f-472a-905c-ba13ba21bd90")
 		(property "Reference" "J6"
-			(at 294.64 80.3655 0)
+			(at 294.64 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18711,7 +18711,7 @@
 			)
 		)
 		(property "Value" "BATTERY OUT 2"
-			(at 294.64 82.9055 0)
+			(at 294.64 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28741,7 +28741,7 @@
 		(fields_autoplaced yes)
 		(uuid "829c4e15-2b9f-4833-887a-ff7064caa064")
 		(property "Reference" "J3"
-			(at 269.24 80.3655 0)
+			(at 269.24 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28752,7 +28752,7 @@
 			)
 		)
 		(property "Value" "BATTERY OUT"
-			(at 269.24 82.9055 0)
+			(at 269.24 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33706,7 +33706,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
 			(at 123.19 167.386 90)
 			(hide yes)
 			(show_name no)

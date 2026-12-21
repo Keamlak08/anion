@@ -64,4 +64,9 @@
 		(uuid "1166d213-73f8-437e-a29e-03dbc185702e"))
 	(pad "21" smd roundrect (at -2.04 -1.375) (size 0.25 0.65) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
 		(uuid "c8e2e38d-7856-43bc-a02f-980420126101"))
+	(model "${KIPRJMOD}/../lib/3dmodels/Texas_RYQ0021A_VQFN-HR-21_3x5mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

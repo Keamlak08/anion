@@ -44,4 +44,9 @@
 		(uuid "e2ebc404-85af-41af-9123-40f6d21478c6"))
 	(pad "10" smd roundrect (at -0.93 -1.4) (size 0.25 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.2)
 		(uuid "62662cb0-3359-43ee-bb73-fda32d884ac7"))
+	(model "${KIPRJMOD}/../lib/3dmodels/Texas_RPA0010A_VQFN-HR-10_3x3mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

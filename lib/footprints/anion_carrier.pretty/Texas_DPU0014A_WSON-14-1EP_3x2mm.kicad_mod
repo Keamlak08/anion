@@ -49,4 +49,9 @@
 	(pad "15" smd roundrect (at 0 0) (size 0.9 2.5) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.0556)
 		(solder_paste_margin_ratio -0.2)
 		(uuid "398b1b68-e2f3-483f-aa9b-c34d0a244947"))
+	(model "${KIPRJMOD}/../lib/3dmodels/Texas_DPU0014A_WSON-14-1EP_3x2mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
