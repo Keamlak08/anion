@@ -52,3 +52,8 @@
 (rule "x2son pads"
   (condition "(A.memberOfFootprint('U32') && B.memberOfFootprint('U32')) || (A.memberOfFootprint('U37') && B.memberOfFootprint('U37'))")
   (constraint clearance (min 0.1mm)))
+
+# usb-c 3 moved in, its courtyard touches c181. the real parts are 0.6 mm apart
+(rule "c181 by usb-c 3"
+  (condition "(A.Reference == 'J18' && B.Reference == 'C181') || (A.Reference == 'C181' && B.Reference == 'J18')")
+  (constraint courtyard_clearance (min -0.6mm)))

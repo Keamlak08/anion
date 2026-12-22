@@ -46830,7 +46830,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingHole_4.0mm_Post_Pad"
 			(at 123.19 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -49358,7 +49358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingHole_4.0mm_Post_Pad"
 			(at 137.16 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -51246,7 +51246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingHole_4.0mm_Post_Pad"
 			(at 109.22 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -51781,7 +51781,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingHole_4.0mm_Post_Pad"
 			(at 151.13 374.65 0)
 			(hide yes)
 			(show_name no)
