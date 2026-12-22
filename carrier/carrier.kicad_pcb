@@ -27288,7 +27288,7 @@
 			)
 		)
 		(property "Value" "USB-C 1"
-			(at 0 6.109999 270)
+			(at 0 6.109999 90)
 			(layer "F.Fab")
 			(uuid "139cd01d-de3f-4072-b76a-006c449271c7")
 			(effects
@@ -27299,7 +27299,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a8b234cb-364e-475d-ad51-2949b407b6fa")
@@ -27311,7 +27311,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "76e96072-904f-48fd-aa67-dcaf88974706")
@@ -27323,7 +27323,7 @@
 			)
 		)
 		(property "LCSC" "C5415546"
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "406ca533-1296-4043-bbc8-3ce7433a9c88")
@@ -27335,7 +27335,7 @@
 			)
 		)
 		(property "Manufacturer" "Amphenol ICC"
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7cc7e28e-85a7-46e3-95bf-25dfb10c69ec")
@@ -27347,7 +27347,7 @@
 			)
 		)
 		(property "MPN" "10163259-00011LF"
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9c922eac-9be3-4116-8c2d-b2a6b6301295")
@@ -27810,13 +27810,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../lib/3dmodels/10163259-solid.step"
 			(offset
-				(xyz -4.5686 -4.389 -1.399)
+				(xyz -4.5686 -4.389 -1.66)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -72972,7 +72972,7 @@
 			)
 		)
 		(property "Value" "USB-C 2"
-			(at 0 6.109999 270)
+			(at 0 6.109999 90)
 			(layer "F.Fab")
 			(uuid "de1fc553-5926-41d1-ab05-b4aced583b56")
 			(effects
@@ -72983,7 +72983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b8786ec7-a1e0-424d-8263-9b324b6127a1")
@@ -72995,7 +72995,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b756bf7a-09df-4245-b10c-c2d62a9fc8bc")
@@ -73007,7 +73007,7 @@
 			)
 		)
 		(property "LCSC" "C5415546"
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b3994e09-500d-4764-88b8-7ba75fcf98bc")
@@ -73019,7 +73019,7 @@
 			)
 		)
 		(property "Manufacturer" "Amphenol ICC"
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4e46e058-a60a-4806-b520-67813114e04c")
@@ -73031,7 +73031,7 @@
 			)
 		)
 		(property "MPN" "10163259-00011LF"
-			(at 0 -0.030001 270)
+			(at 0 -0.030001 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "22fd0667-3477-4c7f-a232-4da0e06c0393")
@@ -73494,13 +73494,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../lib/3dmodels/10163259-solid.step"
 			(offset
-				(xyz -4.5686 -4.389 -1.399)
+				(xyz -4.5686 -4.389 -1.66)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -79364,13 +79364,13 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../lib/3dmodels/10163259-solid.step"
 			(offset
-				(xyz -4.5686 -4.389 -1.399)
+				(xyz -4.5686 -4.389 -1.66)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
