@@ -16658,7 +16658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
+		(property "Footprint" "anion_power:Cell_Pads_1x02_P2.54mm"
 			(at 123.19 182.626 90)
 			(hide yes)
 			(show_name no)
@@ -18333,7 +18333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
+		(property "Footprint" "anion_power:Cell_Pads_1x02_P2.54mm"
 			(at 123.19 190.246 90)
 			(hide yes)
 			(show_name no)
@@ -18448,7 +18448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
+		(property "Footprint" "anion_power:Cell_Pads_1x02_P2.54mm"
 			(at 123.19 175.006 90)
 			(hide yes)
 			(show_name no)
@@ -18721,7 +18721,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53048-1010_1x10_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-1071_1x10-1MP_P1.25mm_Horizontal"
 			(at 292.1 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -18754,7 +18754,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C564032"
+		(property "LCSC" "C564042"
 			(at 294.64 80.3655 0)
 			(hide yes)
 			(show_name no)
@@ -22385,7 +22385,7 @@
 				)
 			)
 		)
-		(property "Footprint" "anion_power:Wire_Holes_1x02_P2.54mm"
+		(property "Footprint" "anion_power:Wire_Pads_1x02_P2.54mm"
 			(at -1.27 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -27308,7 +27308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_power:MountingHole_2.2mm_M2_Ring_3.6mm"
 			(at 27.94 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -28762,7 +28762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53048-1010_1x10_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-1071_1x10-1MP_P1.25mm_Horizontal"
 			(at 266.7 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -28795,7 +28795,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C564032"
+		(property "LCSC" "C564042"
 			(at 269.24 80.3655 0)
 			(hide yes)
 			(show_name no)
@@ -28876,7 +28876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "anion_power:Wire_Holes_1x02_P2.54mm"
+		(property "Footprint" "anion_power:Wire_Pads_1x02_P2.54mm"
 			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -30766,7 +30766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_power:MountingHole_2.2mm_M2_Ring_3.6mm"
 			(at 17.78 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -33706,7 +33706,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "anion_power:PinHeader_1x02_P2.54mm_Horizontal_Out"
+		(property "Footprint" "anion_power:Cell_Pads_1x02_P2.54mm"
 			(at 123.19 167.386 90)
 			(hide yes)
 			(show_name no)
@@ -36298,7 +36298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
+		(property "Footprint" "anion_power:MountingHole_2.2mm_M2_Ring_3.6mm"
 			(at 22.86 100.33 0)
 			(hide yes)
 			(show_name no)

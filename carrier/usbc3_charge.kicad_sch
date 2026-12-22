@@ -11979,7 +11979,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_Amphenol_12401610E4-2A"
+		(property "Footprint" "anion_carrier:USB_C_Receptacle_Amphenol_10163259"
 			(at 30.48 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12012,7 +12012,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5119948"
+		(property "LCSC" "C5415546"
 			(at 30.48 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12034,7 +12034,7 @@
 				)
 			)
 		)
-		(property "MPN" "12401610E4#2A"
+		(property "MPN" "10163259-00011LF"
 			(at 26.67 78.74 0)
 			(hide yes)
 			(show_name no)

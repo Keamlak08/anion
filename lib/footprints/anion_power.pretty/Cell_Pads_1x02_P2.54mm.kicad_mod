@@ -1,0 +1,149 @@
+(footprint "Cell_Pads_1x02_P2.54mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "flat pads for one battery pack, 18 awg wires soldered on top, nothing under the board")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "0d16efba-71fb-44bf-b489-dae5d1022541")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Cell_Pads_1x02_P2.54mm"
+		(at 0 5.2 0)
+		(layer "F.Fab")
+		(uuid "592c51f2-18ec-4c3c-bffb-f4365947bda9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6ac0a66-308b-40f9-bacb-41ab514c2cae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f224df54-b5cd-477d-8f79-ab3eda322660")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 2.4 2)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "dc79dd91-e155-4305-b000-e894f51950b4")
+	)
+	(pad "2" smd roundrect
+		(at 0 2.54)
+		(size 2.4 2)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "4406ea83-7538-450c-810a-55d38bc09124")
+	)
+	(fp_line
+		(start -1.45 -1.25)
+		(end 1.45 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b73a3128-e2f6-4b04-8bd6-edd819b1b0a5")
+	)
+	(fp_line
+		(start 1.45 -1.25)
+		(end 1.45 3.79)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cf16cedb-29ab-4262-bd50-caa70879c874")
+	)
+	(fp_line
+		(start 1.45 3.79)
+		(end -1.45 3.79)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5a4343a9-ad73-4310-97b1-1eac6d4cece6")
+	)
+	(fp_line
+		(start -1.45 3.79)
+		(end -1.45 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d927c532-9064-44ba-89c7-34ead754a278")
+	)
+	(fp_line
+		(start -1.2 -1)
+		(end 1.2 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "119e2dd0-e770-4ec5-b806-15a6802edcd8")
+	)
+	(fp_line
+		(start 1.2 -1)
+		(end 1.2 3.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c6a23441-699a-4444-bd05-6b5597666839")
+	)
+	(fp_line
+		(start 1.2 3.54)
+		(end -1.2 3.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3b0a6161-1958-4086-81eb-c47bac40ac36")
+	)
+	(fp_line
+		(start -1.2 3.54)
+		(end -1.2 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ca0cd7f-90fe-4763-8c58-4b25f05bd969")
+	)
+	(embedded_fonts no)
+)
