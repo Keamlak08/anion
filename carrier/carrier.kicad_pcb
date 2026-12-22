@@ -27810,7 +27810,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../lib/3dmodels/10163259-solid.step"
 			(offset
-				(xyz -4.5686 -4.389 -1.66)
+				(xyz -4.5686 -4.389 -1.399)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -73494,7 +73494,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../lib/3dmodels/10163259-solid.step"
 			(offset
-				(xyz -4.5686 -4.389 -1.66)
+				(xyz -4.5686 -4.389 -1.399)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -79364,7 +79364,7 @@
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../lib/3dmodels/10163259-solid.step"
 			(offset
-				(xyz -4.5686 -4.389 -1.66)
+				(xyz -4.5686 -4.389 -1.399)
 			)
 			(scale
 				(xyz 1 1 1)
