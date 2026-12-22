@@ -22361,7 +22361,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3adf262f-a2ff-4481-a8d8-8d9fd280f2c1")
@@ -22385,7 +22385,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "anion_power:Wire_Holes_1x02_P2.54mm"
 			(at -1.27 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -28853,7 +28853,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8382b8fe-d547-4001-9df1-751c41abb529")
 		(property "Reference" "TH1"
@@ -28876,7 +28876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "anion_power:Wire_Holes_1x02_P2.54mm"
 			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)

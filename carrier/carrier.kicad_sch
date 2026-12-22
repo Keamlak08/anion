@@ -37832,7 +37832,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53048-1010_1x10_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-1071_1x10-1MP_P1.25mm_Horizontal"
 			(at 551.18 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -37876,7 +37876,7 @@
 				)
 			)
 		)
-		(property "MPN" "53048-1010"
+		(property "MPN" "53261-1071"
 			(at 551.18 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -37887,7 +37887,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C564032"
+		(property "LCSC" "C564042"
 			(at 551.18 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -40897,7 +40897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53048-1010_1x10_P1.25mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-1071_1x10-1MP_P1.25mm_Horizontal"
 			(at 528.32 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -40941,7 +40941,7 @@
 				)
 			)
 		)
-		(property "MPN" "53048-1010"
+		(property "MPN" "53261-1071"
 			(at 528.32 351.79 0)
 			(hide yes)
 			(show_name no)
@@ -40952,7 +40952,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C564032"
+		(property "LCSC" "C564042"
 			(at 528.32 351.79 0)
 			(hide yes)
 			(show_name no)
