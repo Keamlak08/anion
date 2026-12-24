@@ -1,0 +1,200 @@
+(footprint "MillMax_811-22-004-30-000101_1x04_P2.54mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Mill-Max 811-22-004-30-000101, 4 spring pins, 3.48 tall, 0.99 travel. 3D model is drawn pressed to 2.98, like in the laptop")
+	(property "Reference" "REF**"
+		(at 0 -7 0)
+		(layer "F.SilkS")
+		(uuid "554e87a3-ab00-5fe3-b9fd-6576afbaa372")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MillMax_811-22-004-30-000101_1x04_P2.54mm"
+		(at 0 7 0)
+		(layer "F.Fab")
+		(uuid "67092c29-da08-508a-b21f-ad3f29972843")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66e1da49-7c19-5864-a560-85dc610fe423")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9935315-08ed-52f8-950a-c6a15dfb5bb0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(pad "1" smd circle
+		(at 0 -3.81)
+		(size 2.05 2.05)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7cc12882-99a9-5721-a186-c98fbcca6724")
+	)
+	(pad "2" smd circle
+		(at 0 -1.27)
+		(size 2.05 2.05)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4ed8c09a-3dd6-5685-8f7d-2c26adeb410b")
+	)
+	(pad "3" smd circle
+		(at 0 1.27)
+		(size 2.05 2.05)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4d3a9c49-aa75-59dd-90c3-8ad28403a832")
+	)
+	(pad "4" smd circle
+		(at 0 3.81)
+		(size 2.05 2.05)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "aaebf2a8-17ba-5f07-82d4-b45b777561c4")
+	)
+	(fp_line
+		(start -1.4 -5.08)
+		(end 1.4 -5.08)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d561699-b339-55d0-90e3-3a8f3388668b")
+	)
+	(fp_line
+		(start 1.4 -5.08)
+		(end 1.4 5.08)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc097245-2e94-5f2b-9d26-5e386a5c19b9")
+	)
+	(fp_line
+		(start 1.4 5.08)
+		(end -1.4 5.08)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "39c47305-faed-5e2f-8c66-3f3a1fecd678")
+	)
+	(fp_line
+		(start -1.4 5.08)
+		(end -1.4 -5.08)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "156faea2-cc21-5502-82f4-19b8f8f28510")
+	)
+	(fp_line
+		(start -1.65 -5.33)
+		(end 1.65 -5.33)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a1b90aeb-454e-5246-923b-06f50972c2ea")
+	)
+	(fp_line
+		(start 1.65 -5.33)
+		(end 1.65 5.33)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "acd4b688-d2eb-540e-869a-a79b0d5e9fd4")
+	)
+	(fp_line
+		(start 1.65 5.33)
+		(end -1.65 5.33)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d793f5fd-2a76-5c19-b2eb-510db05cd33e")
+	)
+	(fp_line
+		(start -1.65 5.33)
+		(end -1.65 -5.33)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9932b322-cb7d-564e-8204-2409bbb8d9a3")
+	)
+	(fp_line
+		(start -1.52 -5.2)
+		(end 1.52 -5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be2204b0-0151-5c89-abec-30944dc8e2b1")
+	)
+	(fp_line
+		(start -1.52 -5.2)
+		(end -1.52 -3.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c953e526-7769-5652-ac67-43522f5e5f9c")
+	)
+	(fp_line
+		(start -1.52 5.2)
+		(end 1.52 5.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3d6d7a9-9d98-5ef7-af95-ce1b5adbe82a")
+	)
+	(model "${KIPRJMOD}/../../lib/3dmodels/MillMax_811-22-004_pressed.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)
