@@ -25560,7 +25560,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingHole_5.0mm_Module_Post_Pad"
 			(at 151.13 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -33684,7 +33684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingSlot_5.0x10.4mm_Module_Post_Pad"
 			(at 109.22 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -45440,7 +45440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "anion_carrier:MountingHole_5.0mm_Module_Post_Pad"
 			(at 137.16 358.14 0)
 			(hide yes)
 			(show_name no)
