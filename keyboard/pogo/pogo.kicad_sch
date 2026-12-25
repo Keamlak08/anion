@@ -566,6 +566,46 @@
 	)
 	(wire
 		(pts
+			(xy 127 88.9) (xy 144.78 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a95ffe6b-5491-4510-aa28-23257acb31c0")
+	)
+	(wire
+		(pts
+			(xy 104.14 88.9) (xy 119.38 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b05038fd-c981-443e-93e6-16b61b1a4b16")
+	)
+	(wire
+		(pts
+			(xy 127 86.36) (xy 144.78 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f3c3d6d-70ad-4b29-b290-45e282b7665f")
+	)
+	(wire
+		(pts
+			(xy 104.14 86.36) (xy 119.38 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7874151-20c7-4a11-8735-f9cc75a77a11")
+	)
+	(wire
+		(pts
 			(xy 104.14 83.82) (xy 144.78 83.82)
 		)
 		(stroke
@@ -573,6 +613,26 @@
 			(type default)
 		)
 		(uuid "fe3f226a-3ffa-57b5-8257-8288303606be")
+	)
+	(label "USB_D+"
+		(at 119.38 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "15e772ee-1c2e-42d9-b3f4-40771970c1be")
+	)
+	(label "USB_D-"
+		(at 119.38 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f39e04c3-934f-4612-9092-6dc89b300681")
 	)
 	(label "5V_SW"
 		(at 121.92 83.82 0)
@@ -584,18 +644,8 @@
 		)
 		(uuid "378a9ac5-4b72-5a96-84cb-ec92a05e9058")
 	)
-	(wire
-		(pts
-			(xy 104.14 86.36) (xy 144.78 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f95767ec-3fd3-5a3f-b8ac-74f277eee19f")
-	)
 	(label "USB_D+"
-		(at 121.92 86.36 0)
+		(at 127 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -604,18 +654,8 @@
 		)
 		(uuid "6cd627af-31d2-5bc8-8d49-797515a241bb")
 	)
-	(wire
-		(pts
-			(xy 104.14 88.9) (xy 144.78 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b825e34-8dc7-5d83-b247-8ff6bffd8784")
-	)
 	(label "USB_D-"
-		(at 121.92 88.9 0)
+		(at 127 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -666,7 +706,7 @@
 		(color 0 0 0 0)
 		(uuid "0fa3e2d5-6556-5382-9ae3-023f4b1efe07")
 	)
-	(text "pin order is the same as J2 on the keyboard (1 = vbus)\n\nwires to J13 on the carrier\n1 5v to J13 pin 6\n2 d+ to J13 pin 4\n3 d- to J13 pin 5\n4 gnd to J13 pin 1\ntwist 2 + 3 together"
+	(text "J1 has the same pin order as J2 on the keyboard (1 = vbus)\nJ2 has d+ and d- the other way around, so the wires to J13 lie flat\n\nwires to J13 on the carrier\n1 5v to J13 pin 6\n2 d- to J13 pin 5\n3 d+ to J13 pin 4\n4 gnd to J13 pin 1\ntwist 2 + 3 together"
 		(exclude_from_sim no)
 		(at 76.2 109.22 0)
 		(effects

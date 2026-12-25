@@ -1664,7 +1664,7 @@
 					)
 				)
 			)
-			(property "Description" "Framework 13 speaker plug, JST SH 4p: 1 SPK_RP, 2 SPK_RN, 3 SPK_LP, 4 SPK_LN"
+			(property "Description" "Framework 13 speaker plug, JST SH 4p: 1 SPK_LN, 2 SPK_LP, 3 SPK_RP, 4 SPK_RN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1753,7 +1753,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1771,7 +1771,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1789,7 +1789,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1807,7 +1807,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)

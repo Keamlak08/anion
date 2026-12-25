@@ -1098,7 +1098,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "cable\npin 1 + 2 go to J7 on the carrier (pin 1 = button, pin 2 = gnd)\npin 3 + 4 go to J4 on the power board (3 to J4 pin 1 = io18, 4 to J4 pin 2 = io17)"
+	(text "cable, nothing crosses\npin 1 (gnd) goes to J7 pin 2 on the carrier, pin 2 (button) to J7 pin 1\npin 3 goes to J4 pin 2 on the power board (io17), pin 4 to J4 pin 1 (io18)"
 		(exclude_from_sim no)
 		(at 50.8 132.08 0)
 		(effects
@@ -1109,7 +1109,7 @@
 		)
 		(uuid "52d2d809-fcc5-5400-8ac7-b7da96d36f62")
 	)
-	(text "light on: io18 high, io17 low. both are esp32 pins, so they can also dim it (pwm)\nit has its own 2 wires because j4 has no gnd. that also keeps the light current out of the button gnd"
+	(text "light on: io17 high, io18 low. both are esp32 pins, so they can also dim it (pwm)\nit has its own 2 wires because j4 has no gnd. that also keeps the light current out of the button gnd"
 		(exclude_from_sim no)
 		(at 50.8 142.24 0)
 		(effects
@@ -1137,6 +1137,46 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78fb9c86-46b8-539f-a1fb-f5217011a483")
+	)
+	(wire
+		(pts
+			(xy 88.9 86.36) (xy 88.9 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eacb8d0e-2999-4962-8884-4b46676d70fd")
+	)
+	(wire
+		(pts
+			(xy 86.36 86.36) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0a0eb42-349f-4962-8bb2-296a91d599e0")
+	)
+	(wire
+		(pts
+			(xy 81.28 86.36) (xy 86.36 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e85328a3-f875-4a9d-8c03-0aefcdba1c88")
+	)
+	(wire
+		(pts
+			(xy 81.28 88.9) (xy 88.9 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba0ae19d-3d07-475c-a380-931eca609c91")
 	)
 	(wire
 		(pts
@@ -1270,16 +1310,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 88.9) (xy 86.36 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bec0d03-f209-588d-9064-b75aa744fbf8")
-	)
-	(wire
-		(pts
 			(xy 111.76 76.2) (xy 116.84 76.2)
 		)
 		(stroke
@@ -1297,16 +1327,6 @@
 			(type default)
 		)
 		(uuid "ad8fba06-4f1d-5cd9-949f-d2c2ca5dabe8")
-	)
-	(wire
-		(pts
-			(xy 81.28 86.36) (xy 88.9 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aede9c1a-e309-55fc-baa0-1681d2513345")
 	)
 	(wire
 		(pts
